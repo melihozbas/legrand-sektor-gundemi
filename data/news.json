@@ -1,8 +1,95 @@
 {
-  "last_checked": "2026-11-30T06:00:11.594202+00:00",
-  "new_items": 9,
+  "last_checked": "2026-12-01T07:04:19.112466+00:00",
+  "new_items": 8,
   "errors": [],
   "items": [
+    {
+      "id": "f20c0c8f0e8440c8",
+      "title": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayınlandı - Arkitera",
+      "category": "Mevzuat",
+      "source": "Arkitera",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUm1CQThvWjdiU29VR3VLVW0xei1UNV9sN3J1SUZKQnhvbmtxd1NZZlZ4UGJvLWpSV1hDdExSaFUzakJ4M0hNakRxMnNsU1dEemstVnpiMXlzd09wRzAycnR2aWgycURDcEg0V1ZXMzNwRVE3WnVvTlpOdm13bXZKbUZlZUdWNVI4?oc=5",
+      "published": "2026-12-01T05:05:38+00:00",
+      "summary": "Bina Yangın Yönetmeliği Resmî Gazete’de Yayınlandı    Arkitera",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "d8324ef134c83700",
+      "title": "Yeni Bina Yangın Yönetmeliği Elektrik Tesisatında Neleri Değiştiriyor? - Sektörüm Dergisi",
+      "category": "Mevzuat",
+      "source": "Sektörüm Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYVREVlRLOFBMU3RIaXlpVGozbnB4dTh5akxWYWNNeEJqS3JSeFBZRGk5TU1zQVVib3FHWmhBb2RtN2JsSW5PNkVQUnowMnBxek9IUVZiTzlHZkVpYzRaTEpjWDl3dEFza3p1Sl9ZMkZQWjEyOV9IVVVBVzhxYUlsbnlZSzhwZ1lSX0V0THdGT3BQVFRZaHZiTHFXTzBfV25MY2JRYQ?oc=5",
+      "published": "2026-11-30T19:21:42+00:00",
+      "summary": "Yeni Bina Yangın Yönetmeliği Elektrik Tesisatında Neleri Değiştiriyor?    Sektörüm Dergisi",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "db5431d7fa403d99",
+      "title": "DT Cloud ve ACA, Balıkesir’de ACA Edge One’ı hayata geçiriyor - Para Dergi",
+      "category": "Veri Merkezleri",
+      "source": "Para Dergi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEszRWV1UzVLb2dLNlhfRnZEYlNta0FOZkMtQlNnU3FFVTlTSzY4V1o2SXF1R0tnUUhWaDJ4c0tQSU9tWGxiTzVoM2Q0REpva3Y1MnBYUUpSVjhpcGlCa2pFQXN1VElJVTdtUnFjcUlxVlB0T0RLa0hCRWtkeU9KYTF2YlEyWFhVUzFYeWhmaUFEYU5LanhOVkgtVnNURkVYV21sV3ZHVTA4d0t4eTJ2MjlB0gGyAUFVX3lxTE1MSzNFZXVTNUtvZ0s2WF9GdkRiU21rQU5mQy1CU2dTcUVVOVNLNjhXWjZJcXVHS2dRSFZoMnhzS1BJT21YbGJPNWgzZDRESm9rdjUycFhRSlJWOGlwaUJrakVBc3VUSUlVN21ScWNxSXFWUHRPREtrSEJFa2R5T0phMXZiUTJYWFVTMVh5aGZpQURhTktqeE5WSC1Wc1RGRVhXbWxXdkdVMDh3S3h5MnYyOUE?oc=5",
+      "published": "2026-11-30T13:17:58+00:00",
+      "summary": "DT Cloud ve ACA, Balıkesir’de ACA Edge One’ı hayata geçiriyor    Para Dergi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5007b97b76627b75",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPaEdlU1ZyME9BQTVaQjlYMlA5akYzRmlOZlAyT3MzYTk2bG1BNGdpOHNMNkt0VDFjT3g0bUZUZGRIa2RMNVlraEhaUUZudEZWNkVaQjVYU1V0QlpLMWdpYTNWN3ktSFNPb2ZwWFZzQUhYS1ZGNk52UWtOLVQ0aEJ3ZnZySS1WUXREaGo5NElDU1p1Wmd0NmlkekFpT2xmZw?oc=5",
+      "published": "2026-11-30T10:49:13+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "9696d024aed9dba7",
+      "title": "Yeni Bina Yangın Yönetmeliği Yayımlandı: Elektrikli Araç Şarjına Yeni Kurallar - Çevre Gazetesi",
+      "category": "Mevzuat",
+      "source": "Çevre Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVHVsMnRlWS1aUjRUc0dmek4zb0RvY1NfTEUxemhvNjk4MDFiR1dMX0huRlI5VTFjWjNfamRlRG5HWTZLNDBVbXd5RWM4S0hMd0J3WEtuTXR4X0tkMVNsWjRBYUQ0ZDMxaVpIRjFJb0dsUnlEd2R4a2ZwaXQ2cl9XS1dGdDY2RVpDVXo1cnMwR1A4amtMVkgzbDR2VWg3aXZnUk1ORg?oc=5",
+      "published": "2026-11-30T08:58:16+00:00",
+      "summary": "Yeni Bina Yangın Yönetmeliği Yayımlandı: Elektrikli Araç Şarjına Yeni Kurallar    Çevre Gazetesi",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "4e3b7a5c53572c62",
+      "title": "EMO Mersin'den Jeneratör Cezaları İçin İtiraz Çağrısı - Mersin Portal",
+      "category": "Meslek Odaları",
+      "source": "Mersin Portal",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaGlINS1aTnQwS1BjU1hxVVRPRnRINjNTeWU1Tk56M3E5QUNPNFZFemFfSk1WcFBEcFlFdUtpQTdnbWVVdDdCY01yVXBUVEo1VTBxUFFQVm02bENWMkJINVhzVmxfUTFWSnBnZEMtRldSbWNoMkQ5UjMxaURwMVp5OTltTUxmTllL?oc=5",
+      "published": "2026-11-30T06:21:00+00:00",
+      "summary": "EMO Mersin'den Jeneratör Cezaları İçin İtiraz Çağrısı    Mersin Portal",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "153eb6cc8eb2af1b",
       "title": "300 milyon dolarlık ‘veri’ planı - Bigpara",
@@ -628,6 +715,18 @@
       "verified": false
     },
     {
+      "id": "2abe2206543a1d85",
+      "title": "AI ve Veri Merkezleri Portekiz'in Gücüne Bağlanıyor - The Portugal News",
+      "category": "Veri Merkezleri",
+      "source": "The Portugal News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhFUGpSM1JOM3NkZUNKeTdUUXItckZqdFdWM2htaEp3X0dBTmp6Zmo3NmMwc3hPZFdLdTQ4SFU3U1Y4NXJ3WVlOSFQ3R3EzTlV4WVIxS3djQmFGa25saHB3eC0tb2xLdWtONVJvNTJpdVZvdHBQNVRpLU5oVHVmSXVINGZtaEUwT3dXUkIzVVNub3UyMWpDT2M0Qjl6Y0NmaWdLaUxleWdCTW0tZlpBcEotZTNMSzZx?oc=5",
+      "published": "2026-11-22T13:06:28+00:00",
+      "summary": "AI ve Veri Merkezleri Portekiz'in Gücüne Bağlanıyor    The Portugal News",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "9c5aefc3bcf18381",
       "title": "Zehra ÖNEY | Yeni Ekonominin Güç Savaşı: Enerji, Çip ve Veri - Ekonomi Dünya",
       "category": "Veri Merkezleri",
@@ -926,6 +1025,18 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSFNxQzF1dlNJWFFqQWxVNmZ4MmhydkZheFpVS29CSXNoUUdtUWx4ZW83VWZicjFVbzZXN2VzS0R0aHI0QVMwV09zc0hjd3ZYcVh6N04zcDZFdUhrd3FGOW4zWXF1Q2ZQODdMdV9JMDVQbTJaU1FUZ2hXQUMyZ0U5RWppMVF5ZmhmcThiZ2xibm9mT09zeEJvWXk0YlB0TjDSAaQBQVVfeXFMT0xKZUZObHNPOVRvZXo3aFhUR2tJTjlhUzQ3cHJ3ZlpGNzdDWkhyVWF1MEpoMFBRTXo3MGF2NnhabG9lZmg4MUhGNE1QTEpSOEJwaU1MTkljbjlja0NOVEVZQk40cXE2bE5FRjI4ZGdFeEFHTmVWOXp6eTdFZ1FCQjBEMWhfcjV2aG4tUG9GbnU0RDRDbktxdWxOekRoNjEzN2RwTEs?oc=5",
       "published": "2026-11-19T08:23:00+00:00",
       "summary": "Pilot olmak isteyenler dikkat: Lisans şartları değişti    Anadolu Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "34a61861ee56246e",
+      "title": "Gümüşhane’nin Güneş Enerjisi Potansiyeli Neden Yatırıma Dönüşemiyor? “Gümüşhane'nin Çatısında Hazine Var” - Gümüşkoza",
+      "category": "Enerji",
+      "source": "Gümüşkoza",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLURqelo2aXpxNWdnY0FocnAwSzloNmZaRWswZWlkYXhLcGtoZ1NjbUZvZUljLXQtMk5udHZtX3ZXV3Y4Ul9OVWtrdFV6R0w0S2dxbmI4M1lyVGpNcFdkU2wzWm1IWENLd0hmZmtwTFh3emt3U0U0Zm9Xb2trdWlNaGxSdk1RTmlyS25mSEJEYnZGY2lFSzY4NllPdUtqc2lsUURDY2xfbXdDQWR5cFdjRmFMMEwtdVNqVGZNTTlvYXdKMUpLdWwtVVY5M0ZrT1VNODFHdjE5LXRKRjU0?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "summary": "Gümüşhane’nin Güneş Enerjisi Potansiyeli Neden Yatırıma Dönüşemiyor? “Gümüşhane'nin Çatısında Hazine Var”    Gümüşkoza",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
