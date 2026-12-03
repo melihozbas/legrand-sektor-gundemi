@@ -1,8 +1,95 @@
 {
-  "last_checked": "2026-12-02T07:03:44.770858+00:00",
-  "new_items": 7,
+  "last_checked": "2026-12-03T07:15:33.159118+00:00",
+  "new_items": 9,
   "errors": [],
   "items": [
+    {
+      "id": "32c97c6132ce82ef",
+      "title": "Elon Musk, SpaceX'in Starbase veri merkezi için 10 GW güç hedefliyor - DonanımHaber",
+      "category": "Veri Merkezleri",
+      "source": "DonanımHaber",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYnkzdHhiSjA1MVdpUVJkei1nVEpoNGdZUHUwWmVwUTJSQlRhNkVfeXdqbDN5Umw0Z1l5dkJfaFVKLWlWYUVGOTZaYk1OWXlQOU4tOUxVR052QkZacTdLNF9OZHFKOUFkMDZKc3FzTXVINjFSX2I1WXZrWW14Qmp2QmJwdTNqWTBJbUduel9sVjI3cWtPUjdRZ1dlZkU?oc=5",
+      "published": "2026-12-02T19:23:00+00:00",
+      "summary": "Elon Musk, SpaceX'in Starbase veri merkezi için 10 GW güç hedefliyor    DonanımHaber",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7755abb3ca87d365",
+      "title": "Türkiye’ye 4,1 milyar dolarlık teknoloji yatırımı - Sanayi Gazetesi",
+      "category": "Veri Merkezleri",
+      "source": "Sanayi Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOelRGUDlDT000Wi1MWWNxU3otY2lkcGVmTEtGZzhxSWJlSlVRc0NQSXU0akY3dUNXNHE2bV9Wb2VUR1JGdnl4cEg1RFVOc05QTWtLWWpFMm43QnZ5ZS1pcXJzM3hmZUdud1hZb3FaMWlkTVM5TWhDRUZmY3JKWklTRXlycjNUOVY2RFZsOE1Xc3FkUFBMUk45Mk9n?oc=5",
+      "published": "2026-12-02T19:16:00+00:00",
+      "summary": "Türkiye’ye 4,1 milyar dolarlık teknoloji yatırımı    Sanayi Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ec945c9283143d8b",
+      "title": "Google'dan 17 Milyar Dolarlık Dev Veri Merkezi Yatırımı - Finans Hattı",
+      "category": "Veri Merkezleri",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWljWjVNMmVXSHZ2Ty1qT01fYnNWdEZxX0Z5THVjUXEwY2gzQ2dabXlfVGRJTlZ2VmJfaEFhRUhZY3Zmd3lKb1d6RElQNG9SYW03MEpza1VjVmw2dTdVaVJKbmZWQmNRbFVWY1R2ZU1saVlGZ25XU3dmVkppakFsUW1JQmNkWVFHZFFlRA?oc=5",
+      "published": "2026-12-02T19:15:21+00:00",
+      "summary": "Google'dan 17 Milyar Dolarlık Dev Veri Merkezi Yatırımı    Finans Hattı",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "6efc8b761843092f",
+      "title": "Google, Georgia’da Veri Merkezi Kampüsü ve Enerji Finansmanını Duyurdu - Unite.AI",
+      "category": "Veri Merkezleri",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOanJubkdjY0wwbHlrVkE3LWptdmxFdVlMdHdkS1hOemM5YkpoVndodkRUVGVSVllDV2hUVHZMUGNQUW4yeTRpaDZ2RVRHZXhYaUlabmEweDRidzZOVDEzNjRFY0NWTnVaZlRid1doSmV2d2NiOElRZWRCLTN5QTNSUkRuV1NaV1ROREFHSlN2S2c?oc=5",
+      "published": "2026-12-02T16:20:06+00:00",
+      "summary": "Google, Georgia’da Veri Merkezi Kampüsü ve Enerji Finansmanını Duyurdu    Unite.AI",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c8dc3a40e08a8ca1",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTEczUzhDV0JHUWYxVkhacjRXdGo0YUFSUU1RTXdCc1NUVk8wd1BOTmY5MjQ0bzY0YkZZRFJGT3RjanpBRXRldkF5dVQ3MElLbFJVeE1KZjlodWFKT0ZwaDRCWWd4UDFxOWVKVzZiNzlsYnFVWHpfdkUzX2hCRTV0bHMtdUlCSkRZSmg0Qm5wTUNpMW05aEU0X0lHTkJTTVJwc1hFTXh1SEM4dkhybG1iMk1jRzFXTU9pcVJ0Z004M3RIcWdwODd6VXBR?oc=5",
+      "published": "2026-12-02T14:59:27+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c5b09db52807092c",
+      "title": "Pompaj depolamalı HES için mevzuat yolda - Enerji Günlüğü",
+      "category": "Enerji",
+      "source": "Enerji Günlüğü",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUV9VYUluRnk5dE9tUlFnMHozNlpzb0xNRko3eWFFcWxIdFdpM21vRklVcjF0RXNJQ2w3Z0NGM2JkZlJBYTMyZW1TR1BQZUtESV9Ya3E5UHZZUWhIejBTTjZFSlplS3dXT1hWMDdIblozdDd3WFlxSzJZNWNFMlpaSS1odDZRU3dK0gGYAUFVX3lxTE9QcEFiS1VvQ1Z3YUNPR0RoekpjRlFkNUJPWU55LTdybm9QNDY0V0NEQTVGbVlHbDhvbGZGc2gtYlZKZVB4MjBiS0JYNFlwZkxNUThLYmFnU203dXlZNUxsZ2xtV0RuSmJWRFRxcHhQeVp3bzFUZTNRVVhaNTZ0V01YZ2p0aklPQ1RJSXU1ZnR6cnpyNkZSQ0lH?oc=5",
+      "published": "2026-12-02T14:29:24+00:00",
+      "summary": "Pompaj depolamalı HES için mevzuat yolda    Enerji Günlüğü",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "bafc471a916e6072",
       "title": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor - Şantiye Dergisi",
@@ -64,6 +151,18 @@
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAtbGU1elhrU0NfdXhRaF8tbE8wb0psb1dyMVRFT1RETkdtNjF5bkliUEhpYUpxZWRQdTluVi1Xa0NMNkFEUTZPeDV1QnJGbjRaNFptcTNDRjl6VnQyVFVRbUVHQS15Y05rREg2UzlKd3VtM1RnMjFxU3MwbEVWZw?oc=5",
       "published": "2026-12-01T09:45:18+00:00",
       "summary": "Her 4 işverenden 3’ü nitelikli mühendis bulmakta zorlanıyor    İndigo Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7cbd3e199637b5e5",
+      "title": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor - Bolu Havadis",
+      "category": "Mevzuat",
+      "source": "Bolu Havadis",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQM1Jsc1ZsMjBHcXYtWnhWMUE2NjBmNG5Pa19XVTVscVduUkZRU2RuQzZVTTVXeEtVcDlyRHYwcHA3UDNPcjNSQnhKUUx6VERwUTMxVTBLalBlTFhUeHVFRkN4cm5FNHZyNy1pdzVCUmZmenpYb0dqTzMtUlBBV3dPOFVLVUNsdW9qZ045cHRRTUNaU253NExYcEJlVFZtYTc4?oc=5",
+      "published": "2026-12-01T08:31:00+00:00",
+      "summary": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor    Bolu Havadis",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -164,6 +263,23 @@
       "published": "2026-11-30T06:21:00+00:00",
       "summary": "EMO Mersin'den Jeneratör Cezaları İçin İtiraz Çağrısı    Mersin Portal",
       "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "d712f3404d7063f7",
+      "title": "Av. Gökhan BİLGİN: Yeni Bina Yangın Yönetmeliği: Değişen Kurallar, Sorumluluklar ve Geçiş Süreci - Hukuki Haber",
+      "category": "Mevzuat",
+      "source": "Hukuki Haber",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVWk0bUdTQlBTLW81dHdfRGFLUHhsNG0ydmZhUEs0N2drVklIaDFPb1M0RmdBVW00V0FpWFVDb2hUcDdXdjY4b1NyVGwzZmFQSHJvOE9IZkJmOExzcG9XNXVzNkdmVndUS2VXaGNJaXpuT1VaS2Q4czN1eEFZTTRtSnRXR2ZYQzVTN2VlVFhDZFI0Z2tPUWs2d0YwbDFIbE1JUkhVQ0tn?oc=5",
+      "published": "2026-11-29T20:14:30+00:00",
+      "summary": "Av. Gökhan BİLGİN: Yeni Bina Yangın Yönetmeliği: Değişen Kurallar, Sorumluluklar ve Geçiş Süreci    Hukuki Haber",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -526,6 +642,18 @@
           "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
         }
       ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c7c47ad991ded3aa",
+      "title": "Elektrikli araç sahipleri dikkat! Şarja yeni kural geldi! Artık resmen yasaklandı! - Haber7",
+      "category": "Mevzuat",
+      "source": "Haber7",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXBlTExURW9lX2x0OVZIRzJOOWlkY3ZQZWgtQkFadXhjV3dkazJUZnBNUUNzc0NlYjlIeFNxZDlMOGZmdVhfMGEwalhZUDR6bVRFR0hlYzhHX1VGX1hneHhiMERwQjk2VUtlMmhKUnJhd1BJMnFxSTU3eVZUeTNaSG5WelNheTVGcGtIcEF3NUhPc25BX0wwZ1JwWkV2V1RDeE03S1c1WnpLSGxUZkQ4dFlBUHBpZ0tFaW0yTGV0VGU5VWZqLTlj0gHKAUFVX3lxTE5zTmdyLUpDRXpKcVkxVWh5OW1JOHhkVWJYcVlwUWxTMTNDOUVZUGRCWmJpUGxJNUNDcktrQnpsNE0zaUViMHdhMFJpT2E4dkpoMWxFaGs3bmgzcVhkNG0ybHlfY3JfUGZsQi1XWUZXNENQYWVHcS1EaXZON29jTmVJUExKRUg4cGktbmFqb3FjZm9NNFpEa1ZZV3hkUE5FYklENXJYdDVXVUpTelhWSUFxT3JtNG45OW5TVk5UZ2ZWZ1VGSEprbGtGSHc?oc=5",
+      "published": "2026-11-27T07:17:09+00:00",
+      "summary": "Elektrikli araç sahipleri dikkat! Şarja yeni kural geldi! Artık resmen yasaklandı!    Haber7",
+      "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
