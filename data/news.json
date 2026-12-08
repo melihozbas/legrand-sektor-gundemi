@@ -1,8 +1,61 @@
 {
-  "last_checked": "2026-12-07T05:59:19.146349+00:00",
-  "new_items": 6,
+  "last_checked": "2026-12-08T05:52:11.592330+00:00",
+  "new_items": 12,
   "errors": [],
   "items": [
+    {
+      "id": "0e1f1893dc597bb7",
+      "title": "EPDK elektrik piyasası kararları Resmî Gazete'de: 1 Ocak 2027'de neler değişiyor? - Sabır Gazetesi",
+      "category": "Enerji",
+      "source": "Sabır Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWG9Gbk1ZNkFGSE5NN2JkeVVqcUN4Um1GLVNlZ1lVOW55dC15Sm9heERiZVBCVllxQ24yMFgteUZZbUZQNVd5QkkyVnpoWEttb1pjVjB4WktfdWs3TFpKX2xYdVJkTXE4NGpBeV9Sd2tmbmRhNWJ3ZWw4V2hqaTk3VkU3M1VwYXZ3?oc=5",
+      "published": "2026-12-07T09:18:00+00:00",
+      "summary": "EPDK elektrik piyasası kararları Resmî Gazete'de: 1 Ocak 2027'de neler değişiyor?    Sabır Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ab8ac484126ad8b4",
+      "title": "Enerji Devleri Ve Yapay Zeka: Veri Merkezi Yatırımları - Finans Hattı",
+      "category": "Veri Merkezleri",
+      "source": "Finans Hattı",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYzRHc3RTXzNaaWw1a1ptZkRtbThuSFk4QXFWcEdCXzJYYi1tbjNHLWxUWnNVMEx6cHdScUtONWdRM0ltTVBHdllhWVdFMHZOdU1rMkF1Z0huY00wekFjUG1KdE93QXZSYkU4WFdhRWZRcWRRb3g1bV9qeTVqZGlqTjU0NUhaYm9Gc19VTlZEc0NnZE0?oc=5",
+      "published": "2026-12-07T08:15:45+00:00",
+      "summary": "Enerji Devleri Ve Yapay Zeka: Veri Merkezi Yatırımları    Finans Hattı",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c57293d67c5ff236",
+      "title": "Enerji devleri veri merkezlerine elektrik satıyor - Bloomberght",
+      "category": "Veri Merkezleri",
+      "source": "Bloomberght",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlFPdGNHNDQ4VWFnMi1iSUpHWk5hS0YzNnNxSXN2dmZTRmVmVWpBV1RLQ2lmNzZUR2FMZEkzNnlXMURaLWNrd1M1UnU3MldUbGkxQW1JcFlUaDB5RzBJbEVDcUVHanZDWnRWdnpjb1c0M3ZRdHJEMDk3R0FQamw4QVhtVzVVUjFmXzNVNThKQXRDZEwwSkp1YmZtTTB0REpoREcxYUh5Yw?oc=5",
+      "published": "2026-12-07T07:51:48+00:00",
+      "summary": "Enerji devleri veri merkezlerine elektrik satıyor    Bloomberght",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "3e82856c20db9160",
+      "title": "Adıyaman Sofrası Muzaffer Şef, Michelin Rehberi 2027 seçkisine girdi - Yorumla",
+      "category": "Enerji",
+      "source": "Yorumla",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTGNWdnEtRWhCMFRsbldCLW5mZUFWSi1lOWJWR3pnaFNqaXFUVmdHeGxaSFplTThBbGx0MXJJUTJRbU9aR0hhbDJIa0wzeGtIYzhzMEhiN29FVkdtbm9PZm41Y2QwWGJKOHNJUnJEYzdGdW9KRVFvMzdDbF9TdGJTZlhJN2FWUk9Fd29FRDAwTjFXbHpuRldOUEZGajJYV3BHZUFXTzQ1aC0?oc=5",
+      "published": "2026-12-06T22:29:36+00:00",
+      "summary": "Adıyaman Sofrası Muzaffer Şef, Michelin Rehberi 2027 seçkisine girdi    Yorumla",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "c5777c03ec0581ce",
       "title": "EPDK elektrik piyasasında dengeleme ve geçiş sürelerini güncelledi - Yorumla",
@@ -76,6 +129,18 @@
       "verified": false
     },
     {
+      "id": "3203522efbfc07eb",
+      "title": "Bakan Şimşek'ten ekonomi mesajı: Enerji ithalatına 1,1 trilyon dolar ödedik - Sabah",
+      "category": "Veri Merkezleri",
+      "source": "Sabah",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPR1pkWUY3WVdiYUxkNm0xR01UV1NTVThJbnRrLUFxSjd5dkxHY2FoWG1tSkxBNzVqVndGb3htajJzYkNfZTRvdFVIb2F3TnhMQVdGM1NjeHFtM1BnZVdYWHhISTM4S0NodUFEaldxVGs4a3ZDWUZ4WTloeVRSZWlwT3NnMGdrN1VKWE9MYzNpX1k4b1NjbnZxMDVSdE5BT2Vsb3VjZjRQeXdJb0FsbHVxekk0ONIBtgFBVV95cUxQT010eVJ1MzVya3hueFVIWGNOU0NnUHMtdU9Yb1p4OTZSOEdvZkl2UTRrVl9IQkg2enhEdU5rZlh4QWJGR2t4LW9oRF83R0k5NTN0NXBnNHlueWJCNzJ0NFpybE1wX3padU9OaXRkenNwYVZYVFYzLWJ0dFhzaFEwRDRaRE13VWVtX21meFFxSU1QU1lieFJfWGdUTFVkTmRUME8ydjBtaFM1ckxTeHd5QU5WeDg3QQ?oc=5",
+      "published": "2026-12-05T12:44:05+00:00",
+      "summary": "Bakan Şimşek'ten ekonomi mesajı: Enerji ithalatına 1,1 trilyon dolar ödedik    Sabah",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "93b15196756826a2",
       "title": "Elektrik piyasasında yeni düzenleme: İki önemli tarih ertelendi - İlke Kocaeli",
       "category": "Enerji",
@@ -142,6 +207,18 @@
       "source": "Adapazarı Akşam Haberleri Gazetesi",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNajl1UHZ0WHNXQndydWRFUi1JT2w1OGthWHFxM1gzd2VpTDFMMzZvaV9XbEJYQk5kN3BLaldpZk5GcEFTdmpBR3BxUEdBOFAydTAxZFNjN003NU9ySHk5eDgtZTBmUGxyTWpST2xXUHdtcEtOcWxpMktNWVNlXzhmTTIzTmRUc3I0WFBfQU1hZTJfUEd5OHl6aXBoWmdnbFJqQVgxYXYtbndpNjN3dVp6Mmt6RHFsQWsxa0J0enBqMNIBxAFBVV95cUxNWDNPS0dBTEhiLURUejhXYnIwTi0xVW5RbWw0VnlHdWhtRjRBdHJtSHBxaGhsaE9FZzRSUGh6Rmp3VFFEQTRBMTJod3hoWmFLbTRnSmhwazRVOGRZbGJQOE9wZElmMzltTHlrUkNUam9YbVowc0RDWlQ1YmctMWFCVkExRkdQcEh1RkdYZ0tlMTFMa3BVb0pNazJYenVCeXNEbnN2Wm5kZEd6U2o4NDZmV0xwSXppTzlrMzN5S3lQTUhXLWho?oc=5",
       "published": "2026-12-05T04:10:12+00:00",
+      "summary": "EPDK'dan Elektrik Piyasası Yönetmeliğinde Değişiklik: Geçici Tarihler Uzadı    Adapazarı Akşam Haberleri Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e65956808a516038",
+      "title": "EPDK'dan Elektrik Piyasası Yönetmeliğinde Değişiklik: Geçici Tarihler Uzadı - Adapazarı Akşam Haberleri Gazetesi",
+      "category": "Enerji",
+      "source": "Adapazarı Akşam Haberleri Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNajl1UHZ0WHNXQndydWRFUi1JT2w1OGthWHFxM1gzd2VpTDFMMzZvaV9XbEJYQk5kN3BLaldpZk5GcEFTdmpBR3BxUEdBOFAydTAxZFNjN003NU9ySHk5eDgtZTBmUGxyTWpST2xXUHdtcEtOcWxpMktNWVNlXzhmTTIzTmRUc3I0WFBfQU1hZTJfUEd5OHl6aXBoWmdnbFJqQVgxYXYtbndpNjN3dVp6Mmt6RHFsQWsxa0J0enBqMA?oc=5",
+      "published": "2026-12-05T04:10:00+00:00",
       "summary": "EPDK'dan Elektrik Piyasası Yönetmeliğinde Değişiklik: Geçici Tarihler Uzadı    Adapazarı Akşam Haberleri Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
@@ -507,6 +584,23 @@
       "verified": false
     },
     {
+      "id": "543de507cc101ba8",
+      "title": "Google, Georgia’da yeni bir veri merkezi yerleşkesi için 17 milyar dolar yatırım taahhüdünde bulundu - Securities.io",
+      "category": "Veri Merkezleri",
+      "source": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVTEwZWNGU0t3b1pZcmU5UUhTVzVsWU9QVGE2V0NYVjlmdkNyVEtSN014NVpKVG91Z3NXaEZsb0RNb3dzTFA5Q3JobDIycHR5ZUI5VFdmM0ZhN1BzTlR0QnhhQTgtU0VIeDVLY0IyNHZFNF9RV1BFQ01yVm9ZMHlYeXVLLXlTMnVtZ0ZNOUg1NGlfSG8?oc=5",
+      "published": "2026-12-02T16:28:03+00:00",
+      "summary": "Google, Georgia’da yeni bir veri merkezi yerleşkesi için 17 milyar dolar yatırım taahhüdünde bulundu    Securities.io",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "6efc8b761843092f",
       "title": "Google, Georgia’da Veri Merkezi Kampüsü ve Enerji Finansmanını Duyurdu - Unite.AI",
       "category": "Veri Merkezleri",
@@ -673,6 +767,18 @@
       "verified": false
     },
     {
+      "id": "45e970352790337c",
+      "title": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor - Para Dergi",
+      "category": "Mevzuat",
+      "source": "Para Dergi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcm5JbnYzSk5VSVo3N3ZSQzFqVzJ4QnhsaTFMRjRIVkJhbTdKZnFaamJqZGN5bnExd0FhV0hkZW1xQkE4X050SG9vaDBTa3BvYUk3TlE5dXI0MkxPYWdGYXh2SDU0RVQwN0c3SEpGMFM2SElOZXJiNS03VGl3U0dkaXkzbks5bHFDR2VYM3dNWDhNQjdWRktHRDYxX1o0bnAzUWtPZ2ZWQU14OVhNUjcwWm5uZ2R5ZWV1N1R1eHdB?oc=5",
+      "published": "2026-12-01T08:34:33+00:00",
+      "summary": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor    Para Dergi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "7cbd3e199637b5e5",
       "title": "Apartman ve Sitelerde Ev Tipi Prizle Elektrikli Araç Şarjı Yasaklanıyor - Bolu Havadis",
       "category": "Mevzuat",
@@ -772,6 +878,18 @@
       "verified": false
     },
     {
+      "id": "2d52ea0f67442f21",
+      "title": "AVM Otoparklarında Yeni Düzenleme! LPG’li Araçlar da Girebilecek İşte Şartlar… - Mall Report",
+      "category": "Mevzuat",
+      "source": "Mall Report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWF9LenZWX3NqNXE3Wld3U3poTGFRRkhxbWx5dGtWY3kzelgxQ3J3VjR4UHpXWmkxR05lRS1KTUo4X3hhUGd0cnBJY0ttUXEtZXhJVE12WW1Sb2RjR1JEZjRPUTJzLUROVGtGQTB3Z1RrZ2N6Y0ZhMXlDOFVzQnQzTnozNFpOVHdnY0xCaUtsb0VWcG9tc3FiWmJjYXBJNGM0ZWhNNQ?oc=5",
+      "published": "2026-11-30T06:47:35+00:00",
+      "summary": "AVM Otoparklarında Yeni Düzenleme! LPG’li Araçlar da Girebilecek İşte Şartlar…    Mall Report",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "4e3b7a5c53572c62",
       "title": "EMO Mersin'den Jeneratör Cezaları İçin İtiraz Çağrısı - Mersin Portal",
       "category": "Meslek Odaları",
@@ -814,6 +932,18 @@
           "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
         }
       ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b67a2ed568c72a01",
+      "title": "MİMDER Başkanı Kenan Peker’den Mersin İçin Nitelikli Yapılaşma Çağrısı - Mersin Time",
+      "category": "Mevzuat",
+      "source": "Mersin Time",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXpVU0RmU0M0cFpsdlhHV2ZQSHBfSHdYaVVmbkUxVzIwZGVlVGkwdElsRFo2UV8zNWNJc1gtTC1LdU1qbFNOejJqQXdIYzZ6cnVveFZBUWhGOTUyTGx0X2JicDlxRGVScnRVMkNObTlCWEJjTnhrM1JsM3ZPU3EwMmFrVzc0LWdrSEJTMms2V2llUXlmZG55X0F4ZjE?oc=5",
+      "published": "2026-11-29T17:12:00+00:00",
+      "summary": "MİMDER Başkanı Kenan Peker’den Mersin İçin Nitelikli Yapılaşma Çağrısı    Mersin Time",
+      "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -1176,6 +1306,30 @@
           "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
         }
       ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "8fbabc8b747ea0b1",
+      "title": "Apartmanda elektrikli araç şarjı değişiyor: Ev tipi prize yasak - DonanımHaber",
+      "category": "Mevzuat",
+      "source": "DonanımHaber",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNeXFyc1gtRlZTLV9hcTdfREF1S0VpNzV4ZzRjSHBhUklka0Q0RTBWR3REeW5qclEyZjVXWXlCV0V2VDJtR1NDYVdWekpHVlJxY3p4U0VWTUtYVzB0MVlGWkNUeXd1U1JhdlcwTDNXUFBOWFg5cFBhY2lLZUhPWXBTcGRKZ1BGNjVXb2kxWDhObU9WZm5HUEsxeGp2eVd6NUZY?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "summary": "Apartmanda elektrikli araç şarjı değişiyor: Ev tipi prize yasak    DonanımHaber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "06ee73946f267f9f",
+      "title": "AVM Otoparklarında LPG’li Araçlara Şartlı İzin; Yeni Kurallar Belli Oldu - Batman Gazetesi",
+      "category": "Mevzuat",
+      "source": "Batman Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdXVBN1ZqUk9MNWNkdnlVRElyemRHS291QVhjb2FDODJqcnBIdi1lYjNEMnNJa1diZGMtNVBDdzJxUzg2ejBfMDdDNTVsa2o5Z29hM18wRnNpMU1ya05RN2pKUFU1MUd3S3NrSzJibk1QcHMxdHNPOXhHUkZhazNENzVqSm5ZcXNjYmk3TG1ndnE5eFFMWGJoQXYyN1ZpVGVoVTFTY2piandsOEhZMjdpMlZHWFo3MkhpMVN0Y3ZhUQ?oc=5",
+      "published": "2026-11-27T07:27:00+00:00",
+      "summary": "AVM Otoparklarında LPG’li Araçlara Şartlı İzin; Yeni Kurallar Belli Oldu    Batman Gazetesi",
+      "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
