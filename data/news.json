@@ -1,8 +1,49 @@
 {
-  "last_checked": "2026-12-09T06:29:56.081186+00:00",
-  "new_items": 6,
+  "last_checked": "2026-12-10T06:38:29.896775+00:00",
+  "new_items": 7,
   "errors": [],
   "items": [
+    {
+      "id": "238cf8b035ba485f",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQ1llMlBMbXpsSU01SXo4OFk1akFFOG12a3V5aHh6Q3FlenFIaDZPclpPVzBTbFUycG8xYVZISzFsX0hiOGswUUhIS0pxZm1xNk1OTFA4cEpHMlplZF85REZDZHUxS0V1Y0dFaG5YT2haTGhfcE9sTUpCZXpGbm8yRmpGTklGWFZJREpGWmVKallwRDY2RHM1LTZUR1NQN2xyNTdla3pRdUNXWDdoVjhUVFJhUHJpaVEy?oc=5",
+      "published": "2026-12-10T05:03:50+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b4f0583e1adb90a6",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0hBQkVtWWlBVW9DRnE2RFpLV3NrMlpYM3g4dTJNdFR1RFYyQUZMRUxvcVdxaHhEdEhXRGx1RURaWUQ1RnFNTkNSMGp3akFuaFJ3eWNyaEs1Z05hX2ZLVXhLbVVWSWFCaTdxLWdUZUpieVFjUk9uUVJDYV9iNEh5MGxfeVc0M0t5b1RnQVBzTVYtLXpjbXc1Q0FvdUltR0RrcW1mdFpn?oc=5",
+      "published": "2026-12-09T16:12:43+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "218d55a6d5918e75",
+      "title": "EdgeConneX, Finlandiya Vaasa'daki veri merkezi kampüsüne 3 milyar avro yatırım planlıyor - Euronews.com",
+      "category": "Veri Merkezleri",
+      "source": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVE50RkI3YXBDU09KemNfcWFYTHh2QlFRbjA1ZENJRmZVMFltZFFzUTFOOW5ZeGJ5T3BQanF3TFNCRENQVG8xbDJiWjc5bFZsUFo4c3ROazlqM3ZwVmNCcXNsUXYtemRrbEhnUnJlaWt5SXBaWE1oNlkzUi0waTZjRGViZ2N2aUJkRXdGeGgtLWhSN2xLWjhGZmNiQWRMcm1HWnNUWG9HRVBaYWNLODhWNmJyR0FXVWwyT3ZjVXNB?oc=5",
+      "published": "2026-12-09T09:51:50+00:00",
+      "summary": "EdgeConneX, Finlandiya Vaasa'daki veri merkezi kampüsüne 3 milyar avro yatırım planlıyor    Euronews.com",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "947d2d8789f908f6",
       "title": "EMO Samsun Şube Başkanı Korkmaz’dan doğal gazda kademeli tarifeye tepki - Gazete Arena",
@@ -350,6 +391,18 @@
       "verified": false
     },
     {
+      "id": "8a5366d613b7eb69",
+      "title": "5 Aralık 2026 Resmi Gazete kararları yayımlandı - Konya'nın Sesi",
+      "category": "Enerji",
+      "source": "Konya'nın Sesi",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOakp2ZWthalBpcGp4R2ZwejNGSEVYRHFRWWhHcTM1TGswZjdxNnNBWWx6UWZOa2ViTUJEYWZ3N0hBTVAzaHhBcFphcE1XRE5Db2w0MFczcm9oTEduREo0WlZ0QlNibmNBdUtxUlBQM2xuWU9tYVZsSTlSWWRLUVpid0htV2JxSlM3SzBZUUdfTHI?oc=5",
+      "published": "2026-12-04T21:17:08+00:00",
+      "summary": "5 Aralık 2026 Resmi Gazete kararları yayımlandı    Konya'nın Sesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "13ffec5b22abb490",
       "title": "Elektrik piyasasında kritik değişiklik! Bazı süreler ertelendi - Çanakkale Kalem Gazetesi",
       "category": "Enerji",
@@ -509,6 +562,18 @@
       "verified": false
     },
     {
+      "id": "96adecc0e42bbae0",
+      "title": "Resmî Gazete 4 Aralık 2026: TOKİ sosyal konut düzenlemesi - Mihrap Haber",
+      "category": "Enerji",
+      "source": "Mihrap Haber",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWS03bkFhQlVVT1QxSWwzMWlLWll5MzRVOWNnRTJWcUo1bnhBVmhzbk9FWFRLcFd0ZWNUUGNVWTZHbG9QNEp5M0FsSmpsNG5aa2hzR0hBM0ZjbTkxRlVYU1l1RnMtb25tZjF5amdnNjA4S0ZwYjd3WVZrUmFkMk9IbUFFaE9VUjdING45ekxJMGJfbE00TFVnSGhHTnJFS1XSAaQBQVVfeXFMT19uQVRheVdSb081azF3eWw3blVTWHhQQnM2enZrbkJBNnF6NkNSLW5TMlA2U2hwWUpXNGZqMTdSeWpka1hTZDRJVXYzMTRsNUVPXzhhQTZ5Z1dKdFpXYVI2R09tbkV3RW55MC1vcTNNUExENTYzUUpCQUcwYnQyanV2NFlMVHNrdFBZSHZPTm0yODJvQTdibmNobHM3T0FPWHNCTVU?oc=5",
+      "published": "2026-12-03T21:15:00+00:00",
+      "summary": "Resmî Gazete 4 Aralık 2026: TOKİ sosyal konut düzenlemesi    Mihrap Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "4b499621ac383880",
       "title": "4 Aralık 2026 Resmi Gazete kararları! TOKİ sosyal konut yönetmeliği yayımlandı - Türkgün",
       "category": "Enerji",
@@ -528,6 +593,18 @@
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcVhxM0d1VFhhdDZsUUJrZENpc0ZkdTIweG5YVC1vZFRUam1pU3prd0NfNUxSOWc0bDZQeEJjTkQ4S2F1SGRTNTl6UEdtazdTVUxWUXVIQV9aR0FqOW9kazdVTk9ZMGVERldGS3hDWS03TzJnR3ZlNDhGeXBLR0VEbGJvRDZnVWI5VE00?oc=5",
       "published": "2026-12-03T21:06:00+00:00",
       "summary": "4 Aralık 2026 Resmi Gazete Yayımlandı! Bugün Hangi Kararlar Alındı? TOKİ, HSK ve EPDK Kararları Dikkat Çekti    politikam.com",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "855b47a74ee74a3c",
+      "title": "4 Aralık 2026 Tarihli ve 33450 Sayılı Resmî Gazete - Çanakkale Kalem Gazetesi",
+      "category": "Enerji",
+      "source": "Çanakkale Kalem Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZF9wTWp1Ml9RbVB0aUFpU2duSEJqTGY3R1R4dnR3d1pXNVlWLXJmMjFOdnNVbV8tUkg5SEdwNW5OcXd2YTBBZXdUSU5XSHVfT0RydTBXWnpQTEd4UGEtWWpReThqdzRGZ3E2blZ4TUV4dldFMURXMmtGVE5iUjZkNUI2d2V5bHAtZGtiZEVTQWxiRWl0emhXS3B0YlY?oc=5",
+      "published": "2026-12-03T21:00:00+00:00",
+      "summary": "4 Aralık 2026 Tarihli ve 33450 Sayılı Resmî Gazete    Çanakkale Kalem Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1471,6 +1548,18 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2ExMnZPNGdjWENxOS1lc1EwUGRoelNWTnh2RjBVdDlLajNDMVEtdGNxc1F5dW1GTUZWM3dublZ4WVFsY29DQ1h1TWFBaWFrMnN4RjJCTEZndHJmSTY4NFlEYWo4OFowOEtmdFgwNkFWQlVISVdTUUxSOTFGd0djQmIwRzRSTUxLT3ZvQnJVU09DVlJxTV93T2J2YTBVRHpRNnc0S0lXbE1uX3lL0gGyAUFVX3lxTE1WeE5hRWRZbEVRdUc3M0ZoQ2RLOEd0VEtpYWh2YXRKOGg3aVZCSmZ3YWxWZ0xWaEZpdmJQTVVFNVd1LTJWYWV1U3ppWWYweWNmNGl3dFN5S1BVb2swSWxaaWpSNEVXSmtSOUM0MC1qZEpaMm9MQlI3UGdpd09MMHVadHBPUGRVYUYzOW9mU3B6UVFFUEktQUhwN2FFRjJQTGVRM1AxakR0emFWZDg3TVVPMmc?oc=5",
       "published": "2026-11-27T06:45:51+00:00",
       "summary": "Otoparklardaki şarj istasyonlarının tümü değişecek. 2 yıl süre verildi    NTV Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "4b664e7e9767163c",
+      "title": "LPG'li araç sahipleri dikkat! AVM otoparklarına girişte yeni dönem: 6 şart açıklandı - Uzmanpara",
+      "category": "Mevzuat",
+      "source": "Uzmanpara",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWZ5SldQdm5nUnYwNEFrX2hWdTJReGVHMExTOVo3Q2FFVDlHQzFzMmM3NGU0VWp4cHNyY0t0TzhWRkt5ZU1IQ1p0aERIa3FVUG5BTjZCTGhEcUQwOHNCeDBSSUJTOHZ4cmxKSHpPZHA2OHp5NGdkXzBlbDZTNjFFcWJiU3E1V0hpUGdBcEQ2SXVUNXJZNDU4aGRzNUIzWjlaN0ttYzVOZDc3T1F4VXlUSkRYWkxCZVJWWHJJUGxpaTRVTlRNZHBmMzUtd0pNZw?oc=5",
+      "published": "2026-11-27T06:41:00+00:00",
+      "summary": "LPG'li araç sahipleri dikkat! AVM otoparklarına girişte yeni dönem: 6 şart açıklandı    Uzmanpara",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
