@@ -1,8 +1,114 @@
 {
-  "last_checked": "2026-12-10T06:38:29.896775+00:00",
-  "new_items": 7,
+  "last_checked": "2026-12-11T21:38:46.884025+00:00",
+  "new_items": 15,
   "errors": [],
   "items": [
+    {
+      "id": "4e834b8fb24f1393",
+      "title": "Türkiye’nin Elektrik Altyapısı - Sektörüm Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Sektörüm Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4WjJxanBhbnhnbE5acXdteXE0dVMwLWRsYlZERkR6OEVtdVFQSGRYaEZsck5LanVxel9Dd0o2ekY0N0l6X3NCM2dUNkJMSm5FcDBSWFhZRzhlblN1VzItZ2puUXY0MDFqRHRQQkotcw?oc=5",
+      "published": "2026-12-11T19:28:20+00:00",
+      "summary": "Türkiye’nin Elektrik Altyapısı    Sektörüm Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "44a8644a7a199cac",
+      "title": "Konut Gerilerken Veri Merkezi Yatırımları Yükseliyor - https://www.ticarigm360.com/",
+      "category": "Veri Merkezleri",
+      "source": "https://www.ticarigm360.com/",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcjJfSHZzOEtrWU9taUVhTHdfbUEyVGVEeUZhMmFQV1AzYThGeHhPY3B3MF83QzhIbGd0Rl8ySWZ1dWRLeHRvdUpwWXBqdkRWQUdIQU1xX0RjOWtnWFVPRlRtYU9USlgxV2RTNVhfTW9VWjdZT2ZZYktKUlNBVjlsVU0yd29HYkY5?oc=5",
+      "published": "2026-12-11T18:26:41+00:00",
+      "summary": "Konut Gerilerken Veri Merkezi Yatırımları Yükseliyor    https://www.ticarigm360.com/",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "f923cfc1c01994e2",
+      "title": "Teknoloji Devlerinin AI Borcu Kredi Piyasasını Zorluyor - FintekWins",
+      "category": "Veri Merkezleri",
+      "source": "FintekWins",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNUMyMkowdVdwM1RXYXBzNjh0c1NLanFpX0RiT09xYnd3RDdWSDdJWFdjdVAzaTV0QTZ1eFVEYzh0U3VWaXhXNEpYLUx5d1pCa2JadFpzR0RWWE1sZHUtTW9JaU5BVWtCT3kwNDhNem52RmJ0NWNoYmRfZzA0czIyN3JsZ04ySUkzSDJV?oc=5",
+      "published": "2026-12-11T12:38:37+00:00",
+      "summary": "Teknoloji Devlerinin AI Borcu Kredi Piyasasını Zorluyor    FintekWins",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5225717625160770",
+      "title": "Binalarda yangın güvenliği kuralları değişiyor| Haberler - Gazete Kadıköy",
+      "category": "Mevzuat",
+      "source": "Gazete Kadıköy",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR2pZRG0ydHJJUG5jSENNc3hPT3REa1BKUW5yVVpBNkZQcFZhUzBwUWxPTkZwN1g1M1dIdHduXy1wUDVWZm9UeTlYY2owcDUzbTFEYldyempoRWRyeGwzTFVNX1hWZGJOYmRCR2VwVDRzekFjZkhVc3F4VkM5Q2wyMkx3TFJtS29sQW02aXRVdw?oc=5",
+      "published": "2026-12-11T06:01:20+00:00",
+      "summary": "Binalarda yangın güvenliği kuralları değişiyor| Haberler    Gazete Kadıköy",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "4221dfcd488951a0",
+      "title": "Enerjide tarihi süper döngü \"Türkiye enerji teknolojilerinin küresel üretim üssü olabilir\" - Ekonomim",
+      "category": "Veri Merkezleri",
+      "source": "Ekonomim",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNY21TVXpxNDBRMHkyUVlucWlaNlp1RHQ2VVl1cHhRLVhNb1NjMHpfNVhKVTRqMWh5WTZuMlBxRkU0SkZ4MndETFNlbEVoNHA4LU9kbDNwcTlwb3Z2UkphMXFpVXQzOHF5RmdtZkE0RnJaS1AtM2lyc24tZGwxaFhaMXc3Qk9SaWlQUjgzUk1FUnRKeThocmJNU0VpNG53ZEJFb2ZPTU5wNzBnR3NDaTYyeTdpNThQQXFmY1BtR0dxY2hwbGRMLTFHM0Y1cW8?oc=5",
+      "published": "2026-12-10T21:04:00+00:00",
+      "summary": "Enerjide tarihi süper döngü \"Türkiye enerji teknolojilerinin küresel üretim üssü olabilir\"    Ekonomim",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "0f231492d3b1512d",
+      "title": "2027 İş Dünyası Trendleri: Un/Even Work, Dönüşümün Eşitsiz Dengeleri - Oggusto",
+      "category": "Veri Merkezleri",
+      "source": "Oggusto",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Ta2tWSjBYbGN5Qm9ZSXFfYmYyNXAyWExxTG12cy15VUpnZWNoOENNZ1c2dklQb0had3N2SmVJa3YycWRubEtZejdzZHF6Y2hzSmRtSzl2bzBKWjBTOEMxQnZpaUlkMkVMV0E?oc=5",
+      "published": "2026-12-10T13:33:59+00:00",
+      "summary": "2027 İş Dünyası Trendleri: Un/Even Work, Dönüşümün Eşitsiz Dengeleri    Oggusto",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5c9b3b6be1fdc98c",
+      "title": "Beebop, Dağıtık Enerji Koordinasyonunu Genişletmek İçin A Serisi Yatırım Turunda 20 Milyon Dolar Aldı - Unite.AI",
+      "category": "Veri Merkezleri",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONXhGdi1KTkt2cERLS3Fsd1JDZzZfRktraVY5X0JUWi1aRTM5azlSMDhGOFRCb0JRclRxdi10S1BRSzhuNzRQdHNibjlCWGhYM3RGdlYtcy1PVDFTTm5CSUotLURsbnhlUUpMYnZFUUtNMmk2bXBVcklCRklRS1gwUTFHcXV5SnE5cF9tQ0FxcVJta1laWGxhaXJ3?oc=5",
+      "published": "2026-12-10T12:14:04+00:00",
+      "summary": "Beebop, Dağıtık Enerji Koordinasyonunu Genişletmek İçin A Serisi Yatırım Turunda 20 Milyon Dolar Aldı    Unite.AI",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "50fd901cb9658097",
+      "title": "Apartmanlarda elektrikli araç sahiplerini ilgilendiren karar! Prizden şarj yasaklanıyor - CNN Türk",
+      "category": "Mevzuat",
+      "source": "CNN Türk",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRk0yRW1mSEFtb01yX1haSlRISmtwMlhYZVkwb3o5NlVmWHViZjBRWm83eTctdzBrYUlSNUl2OVFTenVBMWREWmNJa2hpUC1TLTBRdDVYUnQ1WExRUzUwN0JyMVVfQ3FxV21nb3ZvSmhUT1BRT05Ed1M3SU9EMFR5cnpSWVBLSWFkUUNvdnJnU3kxQlpXQU5nc052cDZSOVJibjE5a2ppd000ZDN1WVdDMUR1cUVkbXlUTllaQWFzZkxWRDBu?oc=5",
+      "published": "2026-12-10T07:14:00+00:00",
+      "summary": "Apartmanlarda elektrikli araç sahiplerini ilgilendiren karar! Prizden şarj yasaklanıyor    CNN Türk",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "238cf8b035ba485f",
       "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
@@ -187,6 +293,18 @@
       "verified": false
     },
     {
+      "id": "3fc2cbc63c4d0a07",
+      "title": "Bu Hafta Gözler Türkiye’nin Davos’u Erzurum Palandöken Ekonomi Forumu’ndaydı - Investing.com Türkiye",
+      "category": "Veri Merkezleri",
+      "source": "Investing.com Türkiye",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOb0NnSGlLaHVJVjhWWW4ySzVTcmpVbmZvTWRkTzBZQkhGb3FEN1JxakFIek80N3lQTE9NZU9NQVRnbUxZTF9RZ3lrRDNWU3RVN3Zlb1FRZmVwZ2cxTjVzUzhCX0F4ZE5KVTBSZUw1ZEJOQ3NCQUdyY0dEN0kwLUxFQjVYREo4Zl8wMGJ5UVdKcFhQcWNNUGQ0V21JWGxENm4zX1VKS2dIUkY4R3I1Vm52SGJacFpvbEE?oc=5",
+      "published": "2026-12-06T08:00:00+00:00",
+      "summary": "Bu Hafta Gözler Türkiye’nin Davos’u Erzurum Palandöken Ekonomi Forumu’ndaydı    Investing.com Türkiye",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "33d49874b6d096e9",
       "title": "EPDK yönetmeliğinde değişiklik: Geçiş süreleri 2028 ve 2029’a uzadı - Haber Ege",
       "category": "Enerji",
@@ -206,6 +324,18 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlNKRDU2bXowNFFELW5wa2pfSll0eXUtcm96cWxoSUFyaTNmU1Zwcnl4NUpsU1V1bWZvdm0yNm5mRTNOTDJQSGxRak1uVVhORUxoamdsUldNQzJGVk9wZXVucHZpV2J6VUpia1gxUVZFelhKNG05QzYzbVMwVDFmMDNKclhYajVIbnI2YXAxVWxwUWEzeHAta0Rid2pSSk84elVXekFGZzg0MDhsYW5TYnpJbEtvSDhsb2Y4aQ?oc=5",
       "published": "2026-12-06T06:45:42+00:00",
       "summary": "EPDK Elektrik Piyasası Uzlaştırma Yönetmeliğinde Kritik Değişikliklere Gitti    ajansturkhaber.com",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5a6f40e4fc885ef6",
+      "title": "EPDK Elektrik Piyasası Uzlaştırma Yönetmeliğinde Kritik Değişikliklere Gitti - https://www.ajansturkhaber.com/",
+      "category": "Enerji",
+      "source": "https://www.ajansturkhaber.com/",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV2NXY3FHbWtBMjF1Qjc3MEtxbnpZMHBoNTB0VUtiMWM4V1B3OEFWeFAySGxGMTdTdXdweE5mcldMZ1E1UlNla2M3MzNLUzVfeFQ2S0JrYUowV25VaEQ4WFhNRXVVeFlDLUlUcGZCLWZ1UEY0aktTT0xuaHFRSUk4VlVoaGROWmtmSV9FVVN2TjV5WkV2MWp0R0Y4ZTF1dG9USFFWVE96c3JKTG55YVNrMlU1Mk5wbU0?oc=5",
+      "published": "2026-12-06T06:45:42+00:00",
+      "summary": "EPDK Elektrik Piyasası Uzlaştırma Yönetmeliğinde Kritik Değişikliklere Gitti    https://www.ajansturkhaber.com/",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -295,6 +425,18 @@
       "verified": false
     },
     {
+      "id": "fc301bafab405eec",
+      "title": "Kafe ve restoranlarda yeni dönem! Hepsi yasaklanıyor! Resmi Gazete'de yayımlandı - Haber7",
+      "category": "Mevzuat",
+      "source": "Haber7",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlEzTUlJMGpiOVdsSGJiclFyOUhHM2d6X3RDeWVtUVg4SzRiVWtHUFYzbHZBUzBqQjh3b2poVEsyeWJyd0hCMFVfYXo2OUpxVktnMmhyTjkxeU1hT09xR0Jlc0VGUlN0MmVyZjE0ZnJBTS1XZHdDRDlHYzZPNjh6OU5IbFRRY05JNTh1WnVtUzBjY1NERzFJTFJpMHptS1NaRjN6Z3ZPdEwyaGtZY2pnS3pMUGNwamU0cTV6eF9n0gHGAUFVX3lxTE81dkhyeEk5Rjc0SG50aE10YXpad0RqdVJrQjRaU2xmOGtjb1VKNVFac2VydzFsVi1FdGIzRlZKdk04SUl2bkN1WkRsOGVMNzdwaTBncjM1aG4tTVB4bEtMWmpaRFZtdXRnVG45Yl9wdU82VHpMcFNUMjRTREZGbC0wQjBlRUVrTUlFX3RGYUliWU1SMVViYzgxOVFOcHY1WTRUSFIxQXVVVkpzS0I2TGZlUHdpakdjSTlEUFNWWXFSVnFUUnF5Zw?oc=5",
+      "published": "2026-12-05T06:47:00+00:00",
+      "summary": "Kafe ve restoranlarda yeni dönem! Hepsi yasaklanıyor! Resmi Gazete'de yayımlandı    Haber7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "2a550503b557ed96",
       "title": "EPDK 3 yeni Kurul Kararı yayınladı 'Konu elektrik' - Enerji Ekonomisi",
       "category": "Enerji",
@@ -374,6 +516,18 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80UTNCMlphb092S1pLdTJRQ3p5MlF3SzlldHpWd0NOalVRYnY3NjZNNjV2MmR5UVJhbm9tbFozTldoY1dGSG9MMTIyY01QUVRvM3k1UVJJa2tXdDFvMUJBWmh2VGUtOU4xM1h5TkxQU1ZscXNPNWhvRXAtRTM2RlU?oc=5",
       "published": "2026-12-04T21:33:05+00:00",
       "summary": "5 Aralık 2026 Resmî Gazete Kararları Açıklandı    Karaköse Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e78b7a45a92b9379",
+      "title": "Resmi Gazete bugün: 5 Aralık 2026 Resmî Gazete kararları neler? - Türkgün",
+      "category": "Mevzuat",
+      "source": "Türkgün",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdGRVTW45dG5DaG81cDAwMkhWbHRWRUFiMkM2Z2FVWHc1OWNBUjRPZXFKNS1TVjZScHJHdFZEcUlDYXJ2QVVXMjZhNlVERXF6TF9vNGpZY2JsWG9RbFNVVHR0bkJ4XzRReE9EZ29zd2Y1aHprUTVJdG5LdFJGbW15OTIzYlUzd2Rv?oc=5",
+      "published": "2026-12-04T21:22:14+00:00",
+      "summary": "Resmi Gazete bugün: 5 Aralık 2026 Resmî Gazete kararları neler?    Türkgün",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1073,6 +1227,18 @@
       "verified": false
     },
     {
+      "id": "73ff9b3383263882",
+      "title": "LPG’li araçlar AVM otoparkına girebilir mi? Şartlar neler? - Haberci TV",
+      "category": "Mevzuat",
+      "source": "Haberci TV",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakdxSEsteTljNHlIZXFBQ1lfdnlhQ252ZWN1aEFQbGI5bEpoTDJkMkUwT19hc0VIcWZ6SlhNbGlBc1B0ZWFEQUtlSC1NNlFXSFFIMDNWNUt6ZWMxSmpaOGoySGszWXBweDNRVTBNUG42dkkyOWtESV9pRk5xSmtGSmxfVXpVMVQ0bTJ1eA?oc=5",
+      "published": "2026-11-30T05:52:00+00:00",
+      "summary": "LPG’li araçlar AVM otoparkına girebilir mi? Şartlar neler?    Haberci TV",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "d712f3404d7063f7",
       "title": "Av. Gökhan BİLGİN: Yeni Bina Yangın Yönetmeliği: Değişen Kurallar, Sorumluluklar ve Geçiş Süreci - Hukuki Haber",
       "category": "Mevzuat",
@@ -1162,6 +1328,35 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONXBlTExURW9lX2x0OVZIRzJOOWlkY3ZQZWgtQkFadXhjV3dkazJUZnBNUUNzc0NlYjlIeFNxZDlMOGZmdVhfMGEwalhZUDR6bVRFR0hlYzhHX1VGX1hneHhiMERwQjk2VUtlMmhKUnJhd1BJMnFxSTU3eVZUeTNaSG5WelNheTVGcGtIcEF3NUhPc25BX0wwZ1JwWkV2V1RDeE03S1c1WnpLSGxUZkQ4dFlBUHBpZ0tFaW0yTGV0VGU5VWZqLTlj0gHKAUFVX3lxTE5zTmdyLUpDRXpKcVkxVWh5OW1JOHhkVWJYcVlwUWxTMTNDOUVZUGRCWmJpUGxJNUNDcktrQnpsNE0zaUViMHdhMFJpT2E4dkpoMWxFaGs3bmgzcVhkNG0ybHlfY3JfUGZsQi1XWUZXNENQYWVHcS1EaXZON29jTmVJUExKRUg4cGktbmFqb3FjZm9NNFpEa1ZZV3hkUE5FYklENXJYdDVXVUpTelhWSUFxT3JtNG45OW5TVk5UZ2ZWZ1VGSEprbGtGSHc?oc=5",
       "published": "2026-11-28T10:08:51+00:00",
       "summary": "Elektrikli araç sahipleri dikkat! Şarja yeni kural geldi! Artık resmen yasaklandı!    Haber 7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "155c3b901c6e5131",
+      "title": "Yeni Bina Yangın Yönetmeliği 2026: Hangi binalara yangın alarmı zorunlu olacak? | Gayrimenkul & Konut Haberleri - Yeni Şafak",
+      "category": "Mevzuat",
+      "source": "Yeni Şafak",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTkJtM0lnYzJ0VWZXVF81ZHNCRlJOTkNIaUxqYmJ1dGYyaHZ1VDRTV21BVVBBVU5kdXgtTW9mVjA3WFVYVkhZU0JFeXczb2Q3VUVPeWQtMGdDNU9UczE3ekRlYzJRTmNra1pzckRDWE1zNzNibGxnamhRZVgtMEJkdG4xcXR6S1VFc0V4YzRWanBEX1h2TzFhc3lKdFR4Z0gtSjRhZml2eTNUaHNwUE9LWHg5QWcyRWZOWVI0?oc=5",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Yeni Bina Yangın Yönetmeliği 2026: Hangi binalara yangın alarmı zorunlu olacak? | Gayrimenkul & Konut Haberleri    Yeni Şafak",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "816b0e5f043007ed",
+      "title": "Yavuz Bingöl'den 12 gün sonra haber geldi - Gün Haber",
+      "category": "Mevzuat",
+      "source": "Gün Haber",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORVJoSnV4UDRsM2FRUW1YdGFaeHoyZWxVN1JXQW9ZSURWc1dmVmQ3UHRvSEJyZmRQc1o5dW5EZWRvTk10bV8xNFliazY1QjU4Wk1ZdnF1UzY5TGpHcF9waklFUmpKSUJudmtFYkZWLUdqcHVJTTNvSF95RzlseGNOLXVlSGZUZmlHUWc?oc=5",
+      "published": "2026-11-28T08:00:00+00:00",
+      "summary": "Yavuz Bingöl'den 12 gün sonra haber geldi    Gün Haber",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
