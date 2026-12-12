@@ -1,8 +1,32 @@
 {
-  "last_checked": "2026-12-11T21:38:46.884025+00:00",
-  "new_items": 15,
+  "last_checked": "2026-12-12T20:20:20.244291+00:00",
+  "new_items": 8,
   "errors": [],
   "items": [
+    {
+      "id": "82543305e84c741d",
+      "title": "Invest Europe: Altyapı Fonları 300,2 Milyar Avro Kaynak Topladı - N24",
+      "category": "Veri Merkezleri",
+      "source": "N24",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPczlXNkxJMDFEVjhQUjJKblNnSm1KN2RGNFJrV0RRczdzcUdFeUVXZmpnMUI4UTRQTXNSa1h6YmV1eWxqbUxaRTVRU1ZhUHJsYm1mVE9Ic2p3TzQtOVNsRFA2ZF9iSncyWTNrOWQtSHdvc1haaTVuaFNtS3RQMnAtZUpWUzFzb1lUU3Z1S0F1Mk0zWm1ocmZr?oc=5",
+      "published": "2026-12-12T15:20:16+00:00",
+      "summary": "Invest Europe: Altyapı Fonları 300,2 Milyar Avro Kaynak Topladı    N24",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "53ca3d348460d63b",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Mevzuat",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPbVBldWlkUDB0LTlncFhab3pQVUpzYnVVdUduZkhiMHpUcGVtd0RoOEN3eUxJMWd0cUI1Z3NwTW1NS2FvMlJoZzhJWkRmcWtfWkk4S3dybHNPeFJuM0kzY1RWRmRiVTdzdUlZd1kxU09WSHpYME1QM3VEUGtXNlBvam9PQjlZc1k3WTNScWFzN2pmNm1wWmN1OE1GZzlUQmF4MWprMkhwbmlVXy1YUW05WmFjdVpwTjg0a01jTDhMUlFVTkdISEc3cmZZeDFFdjNaM2tv?oc=5",
+      "published": "2026-12-12T09:29:33+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "4e834b8fb24f1393",
       "title": "Türkiye’nin Elektrik Altyapısı - Sektörüm Dergisi",
@@ -41,6 +65,23 @@
       "published": "2026-12-11T12:38:37+00:00",
       "summary": "Teknoloji Devlerinin AI Borcu Kredi Piyasasını Zorluyor    FintekWins",
       "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "59faf53245f559a2",
+      "title": "Nscale, Anthropic’in dev veri merkezi inşaatını askıya aldı - İstanbul Ticaret Gazetesi",
+      "category": "Veri Merkezleri",
+      "source": "İstanbul Ticaret Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWDE2QXhValk3QUlQQ1BEVDJmVFBsZmtBU3Y4ZjNEa1ppUEJ6RDBKak8zUDJqVTA0dktzSE55N2xtcXBpU0MyRk5HX1FlSnB6cTJZTkdmUURfSzNmNGFZZjhLbVBUbXBFZ0ZMaVQ4YVJIbnZnLXM4Y2JIRXAzTW84VDZPam9zSWpzbW9SdVBtQUJZZnNzUHpnYg?oc=5",
+      "published": "2026-12-11T08:36:33+00:00",
+      "summary": "Nscale, Anthropic’in dev veri merkezi inşaatını askıya aldı    İstanbul Ticaret Gazetesi",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -293,6 +334,18 @@
       "verified": false
     },
     {
+      "id": "3666f507ae8cb6fc",
+      "title": "EPDK’dan elektrik piyasasında dengesizlik hesabı ve geçiş takvimi düzenlemesi - Ankara Haber",
+      "category": "Enerji",
+      "source": "Ankara Haber",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONmt1dnNKMnlGc2liUDB0aThXSEZzdFhiZjQzWW1nZFlUZVBhMl9sWDdDdlAzREFOVWRWbGdJc3poeVBHa1BnekdEU2VTRERiZU56WEYzbkttRUF5Y1BOR3FYeTFLNHlnU0xwNVY1OEVtZFBPSUZXOHFIZ1dCbHZTb0ZOUElVZkRxeUVnd25USXNnd1JRYWYwUXpSZ0hsTC1WX29rdHZUUDlmLWR3VnJTSW1qdW13RWFlUEpodVZn?oc=5",
+      "published": "2026-12-06T17:23:17+00:00",
+      "summary": "EPDK’dan elektrik piyasasında dengesizlik hesabı ve geçiş takvimi düzenlemesi    Ankara Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "3fc2cbc63c4d0a07",
       "title": "Bu Hafta Gözler Türkiye’nin Davos’u Erzurum Palandöken Ekonomi Forumu’ndaydı - Investing.com Türkiye",
       "category": "Veri Merkezleri",
@@ -413,6 +466,18 @@
       "verified": false
     },
     {
+      "id": "f066b0ddb8a27714",
+      "title": "Polis ve bekçi kıyafetlerinde değişikliğe gidildi! Yeni düzenleme Resmi Gazete'de! - Haber 7",
+      "category": "Mevzuat",
+      "source": "Haber 7",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmNKVUNlVW1XOW96a2FILWlzNElwcm53bWZpWFVqNEFQdlZIRXNGSUpOZDFqNW0zUFpSQ29VZXBXbWFIU3FkQXBDRTNRRXVkLWh5YU1tbVlkMzY5b2NyUE1HRXhxaU05bjBiemdUUlk4ZkM1N2xESVFvbXp1WHB4NXJ4VlJFRG5DNGNXMGswaWJmcVRva0YwU29xSGM1MHM1bTk1Q1VyWDdIY2JOTjJLOEw2aUtkNWVlWV9KUnlvenrSAcgBQVVfeXFMTzBfbjI2eUV2M1RJSEo5SlNRM0dxU1c3NzZ3RlhnTGtwZmlVMy1IbTlTcDlWWTE2dkpsN21uYnhCQms2UXNqbENORmhSYTA4Wm9pX3lTUzB2QlEzSXJQRFBOY0t2MVJpZkdIM3psSGF4aUZjUl81b1YzMjF6Tkd6RExMd2ZZV3J4aXNXUE9PSEV6WWRTbzNscS1LMDRWMWtJS0hQVzlzR2NXdHhUR3VfODBmNkYxVjkyNjlNVUpJbGFsZ2JsVnNaY3M?oc=5",
+      "published": "2026-12-05T09:32:00+00:00",
+      "summary": "Polis ve bekçi kıyafetlerinde değişikliğe gidildi! Yeni düzenleme Resmi Gazete'de!    Haber 7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "ba83686006d2b1f0",
       "title": "EPDK'dan elektrik piyasasında yeni düzenleme! Uzlaştırma hesapları ve geçiş tarihleri değişti - Sabah",
       "category": "Enerji",
@@ -432,6 +497,18 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlEzTUlJMGpiOVdsSGJiclFyOUhHM2d6X3RDeWVtUVg4SzRiVWtHUFYzbHZBUzBqQjh3b2poVEsyeWJyd0hCMFVfYXo2OUpxVktnMmhyTjkxeU1hT09xR0Jlc0VGUlN0MmVyZjE0ZnJBTS1XZHdDRDlHYzZPNjh6OU5IbFRRY05JNTh1WnVtUzBjY1NERzFJTFJpMHptS1NaRjN6Z3ZPdEwyaGtZY2pnS3pMUGNwamU0cTV6eF9n0gHGAUFVX3lxTE81dkhyeEk5Rjc0SG50aE10YXpad0RqdVJrQjRaU2xmOGtjb1VKNVFac2VydzFsVi1FdGIzRlZKdk04SUl2bkN1WkRsOGVMNzdwaTBncjM1aG4tTVB4bEtMWmpaRFZtdXRnVG45Yl9wdU82VHpMcFNUMjRTREZGbC0wQjBlRUVrTUlFX3RGYUliWU1SMVViYzgxOVFOcHY1WTRUSFIxQXVVVkpzS0I2TGZlUHdpakdjSTlEUFNWWXFSVnFUUnF5Zw?oc=5",
       "published": "2026-12-05T06:47:00+00:00",
       "summary": "Kafe ve restoranlarda yeni dönem! Hepsi yasaklanıyor! Resmi Gazete'de yayımlandı    Haber7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "be6d554d7df98987",
+      "title": "Kafe ve restoranlarda yeni dönem! Hepsi yasaklanıyor! Resmi Gazete'de yayımlandı - Haber 7",
+      "category": "Mevzuat",
+      "source": "Haber 7",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWlEzTUlJMGpiOVdsSGJiclFyOUhHM2d6X3RDeWVtUVg4SzRiVWtHUFYzbHZBUzBqQjh3b2poVEsyeWJyd0hCMFVfYXo2OUpxVktnMmhyTjkxeU1hT09xR0Jlc0VGUlN0MmVyZjE0ZnJBTS1XZHdDRDlHYzZPNjh6OU5IbFRRY05JNTh1WnVtUzBjY1NERzFJTFJpMHptS1NaRjN6Z3ZPdEwyaGtZY2pnS3pMUGNwamU0cTV6eF9n0gHGAUFVX3lxTE81dkhyeEk5Rjc0SG50aE10YXpad0RqdVJrQjRaU2xmOGtjb1VKNVFac2VydzFsVi1FdGIzRlZKdk04SUl2bkN1WkRsOGVMNzdwaTBncjM1aG4tTVB4bEtMWmpaRFZtdXRnVG45Yl9wdU82VHpMcFNUMjRTREZGbC0wQjBlRUVrTUlFX3RGYUliWU1SMVViYzgxOVFOcHY1WTRUSFIxQXVVVkpzS0I2TGZlUHdpakdjSTlEUFNWWXFSVnFUUnF5Zw?oc=5",
+      "published": "2026-12-05T06:47:00+00:00",
+      "summary": "Kafe ve restoranlarda yeni dönem! Hepsi yasaklanıyor! Resmi Gazete'de yayımlandı    Haber 7",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1263,6 +1340,30 @@
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSXpVU0RmU0M0cFpsdlhHV2ZQSHBfSHdYaVVmbkUxVzIwZGVlVGkwdElsRFo2UV8zNWNJc1gtTC1LdU1qbFNOejJqQXdIYzZ6cnVveFZBUWhGOTUyTGx0X2JicDlxRGVScnRVMkNObTlCWEJjTnhrM1JsM3ZPU3EwMmFrVzc0LWdrSEJTMms2V2llUXlmZG55X0F4ZjE?oc=5",
       "published": "2026-11-29T17:12:00+00:00",
       "summary": "MİMDER Başkanı Kenan Peker’den Mersin İçin Nitelikli Yapılaşma Çağrısı    Mersin Time",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b18f54a5cddcb135",
+      "title": "Elektrikli araç sahipleri bu habere dikkat! Yeni yönetmelik neleri değiştiriyor? - A Gazete",
+      "category": "Mevzuat",
+      "source": "A Gazete",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUjh1T25DS2tUbFBFeHpiWWZDakVHOWdVMHVXd05UWlgwME9aTF92bEh1d1ZWVWduejRBZHZibndTelgxeHhEclB1NlJFMmV6ZGFLWDhzRWhVdkhwZlVrRE5JYURIWGpLY2dNVTNsSnRhdl81ektmQVFLb201ajJ0bkZZel9pa1BSaDlRMjU4MXVTVDVFeGJXLVZaa0hreFFETFg3NmJlUld2TE13WUdIZ1JwV203RGN0Sjcw?oc=5",
+      "published": "2026-11-29T09:24:32+00:00",
+      "summary": "Elektrikli araç sahipleri bu habere dikkat! Yeni yönetmelik neleri değiştiriyor?    A Gazete",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ea412143bfdd9953",
+      "title": "Elektrikli Otomobil Sahiplerine Yeni Kural: Apartmanlarda Ev Tipi Prizden Şarj Yasaklanacak - Uşak Haber Gazetesi",
+      "category": "Mevzuat",
+      "source": "Uşak Haber Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQLXNWVDU2aVBXeXh6M3VIeGZ1cmdMQ1R1LTRRV242SDBpaGFrQ2hLS0IzNXRHU2x0a2VIVENHSkxrVGl1RUdRZy1TZDVrOFNUcWVJUTloTF8teHd4VWxrTlJGQmRPSFZmbjdkMGhvMGtPb0dwdk16bjUxeUZ4empOQUJZQ21FNm00eDVaTS1rNmkzMWdhUVJlZ09NM1ZmX3liMTlZdk1MRVd1Z0ltNFNaUnFSYVZJZFlLOWRXVzQ2ZUY5YkdaVXc?oc=5",
+      "published": "2026-11-29T08:00:00+00:00",
+      "summary": "Elektrikli Otomobil Sahiplerine Yeni Kural: Apartmanlarda Ev Tipi Prizden Şarj Yasaklanacak    Uşak Haber Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
