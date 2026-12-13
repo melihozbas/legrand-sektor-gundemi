@@ -1,8 +1,20 @@
 {
-  "last_checked": "2026-12-12T20:20:20.244291+00:00",
-  "new_items": 8,
+  "last_checked": "2026-12-13T19:40:04.004560+00:00",
+  "new_items": 12,
   "errors": [],
   "items": [
+    {
+      "id": "e75fc3657e1ba54a",
+      "title": "Uşak’ta Elektrikli Araç Şarjında Yeni Yasak Geliyor - Yeşil Sivaslı Gazetesi",
+      "category": "Mevzuat",
+      "source": "Yeşil Sivaslı Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTlBZWVo3Sl9VcC01dHVNVFhtOHhwLVVIc1NsYXFZNHFYamdkcUVMZnVuTGZuZ2RJSWxLNHI4bVYtVnYybUFsRl9oMnZsTm1lUE5GUXJfOEtGU1RyLXFYYy1fRTdTWkFoeFYzTGZpU1c0VlVtWnFPNHVlODluZzdSMkVpcFhGUlZaTGU5VEM3REV5eC05?oc=5",
+      "published": "2026-12-12T19:00:00+00:00",
+      "summary": "Uşak’ta Elektrikli Araç Şarjında Yeni Yasak Geliyor    Yeşil Sivaslı Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "82543305e84c741d",
       "title": "Invest Europe: Altyapı Fonları 300,2 Milyar Avro Kaynak Topladı - N24",
@@ -86,6 +98,18 @@
       "verified": false
     },
     {
+      "id": "8f747e254421ec44",
+      "title": "SEDDK yönetmeliğiyle hasar dosyaları elektronik ortamda takip edilecek - Son Dakika",
+      "category": "Mevzuat",
+      "source": "Son Dakika",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYTIzOUVsZ0xkZFhqcW9HVmdTc3NMaFpYN0Zvb2I0YWdQMFdsMFZ3cmptSUt5YUVjRG5sRkY3OGFLcUpOaWZTaXhqSUdPNU14NjVwNjZNRkdScG5ld3RTNXpjQkN2cTRMM1JxSGI5TmhiSnB1Yl85MXZyaG04Y0hTVEJEUmE5LS1xUXJlQUdjRzBHMUgzYkdZSmczUDRRWmRUWlHSAZwBQVVfeXFMTW5fV3lJMWpNQmhENVVGWG4zTWZTejllTktOVHFjMTIyNXBIZE9qb3U5WjdjUlE2YmlEMFRPVU16bTc3NUxTc1JTMlZWU3NxOE5LcjREUmhWeWVmV1c2UGEyVVd2czFLZkQyOVpSZ2dhazQxWkR1blQtNFV2N1JqOU5Mcmd0d3plT1lIa0EwZmhhX0VOaVJKNWhXbU9L?oc=5",
+      "published": "2026-12-11T07:34:43+00:00",
+      "summary": "SEDDK yönetmeliğiyle hasar dosyaları elektronik ortamda takip edilecek    Son Dakika",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "5225717625160770",
       "title": "Binalarda yangın güvenliği kuralları değişiyor| Haberler - Gazete Kadıköy",
       "category": "Mevzuat",
@@ -163,6 +187,18 @@
       "verified": false
     },
     {
+      "id": "f5a1c0e4c31d9cc9",
+      "title": "Resmî Gazete kararları 10 Aralık 2026: 7599 sayılı Kanun yayımlandı - Mihrap Haber",
+      "category": "Mevzuat",
+      "source": "Mihrap Haber",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZENzMmsxYWhfY3ZOZG5ITzFsb1ZfOTEwYzB1UjFONThTZ2VmMWlRY1VtQUZuZVh1R283LXVjUURkOGhvMDhpNTZKcE9HcXVOb0tvMVl5eDRTSl9mRVZkQl9sQ2ZwNi1pQWVUa3l0bjBfaUhPTlFmRnBVenBWNUxaTUNoR3c2S3V5aG0zRGZMaG5LR0xBU3hXZm9NbkYtVW9hZjg1ak1FWEZqZ0Q40gGyAUFVX3lxTE1kRkxnWHU3YWhuWS02a0tFRnRFRmlidWxJdFJKcmp1LXFoMF9KVm9KZ0RnVkxnVDlYVmNfNm1DZDFUN2cyNEtkV3l0R21qXy1pZElZc1VydEJuSmJYUzZuZUt6blQ5NnNpOFJKQ1hMWnZYUjktRmw2QjVBcURHdjB2a3c4UTY1NS1hM2FFaVFpY2JlekMzemNNLXpkRXJxa1lfQXVhenZmd3dpRDdCYVRScFE?oc=5",
+      "published": "2026-12-09T21:36:00+00:00",
+      "summary": "Resmî Gazete kararları 10 Aralık 2026: 7599 sayılı Kanun yayımlandı    Mihrap Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "b4f0583e1adb90a6",
       "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
       "category": "Veri Merkezleri",
@@ -170,6 +206,18 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM0hBQkVtWWlBVW9DRnE2RFpLV3NrMlpYM3g4dTJNdFR1RFYyQUZMRUxvcVdxaHhEdEhXRGx1RURaWUQ1RnFNTkNSMGp3akFuaFJ3eWNyaEs1Z05hX2ZLVXhLbVVWSWFCaTdxLWdUZUpieVFjUk9uUVJDYV9iNEh5MGxfeVc0M0t5b1RnQVBzTVYtLXpjbXc1Q0FvdUltR0RrcW1mdFpn?oc=5",
       "published": "2026-12-09T16:12:43+00:00",
       "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c0e4f4b47e7a46e9",
+      "title": "Goldman Sachs'tan 2027 öngörüsü: Şirket satın almalarında yeni dalga geliyor - Foreks.com",
+      "category": "Veri Merkezleri",
+      "source": "Foreks.com",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPeS1IcWYwMkFCS2FkaTBySkpoZnJyeUZKQnNpNHA0OC15bmhzZm40R2dDUzZFNFpYSEtNME5MaFBtNlU2aklfS3BYcnFYdWtDOTdScTJNVEJrdEJ4YTBiRjZBQmpweXRHR2JnRURUaVVqUzZ0dHlDX3FXd1B5MUZTYzRHY2ZmLUdGd0VTcmRnRXZvZHRpcWJXakU2RUZuVzE3SDkyZFlZWUlWakxLc1JZNUdySXlpSmU1WkZuZE5Pd3hWeHlNa1dmeTRYXzFXbkJOWjBsTmg1OGxZajNsN2NjbHU2MnFpb3FmaXdKTA?oc=5",
+      "published": "2026-12-09T14:37:09+00:00",
+      "summary": "Goldman Sachs'tan 2027 öngörüsü: Şirket satın almalarında yeni dalga geliyor    Foreks.com",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -211,6 +259,18 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVnM1VXRaVmU4RG5lcnVpR2tCdHpCc3A5SDI5VVFuNHNlXzI5SEg1c2dfNEdhc2RQODlZYjR5NzBQX2UyMXpLczVpeHpUR0k0bHJzb2FTMV9LSDJaQU9lMW5jQXN5d1k1NEdxaXlpZ1FtVHNESmxUSmJRTmZVSXFMdWwtLU1YUm40ZXFOaEgxT3hXbGFZLWRhYXpzOVQtVE04?oc=5",
       "published": "2026-12-08T18:55:38+00:00",
       "summary": "Bakan Bayraktar: Önümüzdeki 15 yılda 500 milyar dolar yatırım hedefliyoruz    DHA | Demirören Haber Ajansı",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7a2422c859856771",
+      "title": "Ekonomist Sertaç Ekeke foreks.com için yazdı: 2027'nin kritik virajları - Foreks.com",
+      "category": "Veri Merkezleri",
+      "source": "Foreks.com",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSE16X0oxdU9DM2hsaWFSeEQtMDVPeXVZUUtacG45cmp6bkpsRjBNR05BUVNfbVVTTzBzOTFHNVVHX1FyNTFtZFlJU3VUNnhkVGNpRVVBR2ZTbW9TTTVvSFhuS1dYbEtueG5OcUZjYlU1TnF2UFh4OW9hbnVZS2ZNQkxfc2J6U2dJMFA1eldWS3Q5TE5kb2NfajBBVjJkRjFPVFZUWnR6XzBzTzh1VXNld1NhamRtUzFubmUwaXI0elZSQXJBQkRPeTJmRnFObFdLQWVFMldzcnRvM2NOVkQwWW1Qd3E?oc=5",
+      "published": "2026-12-08T14:08:39+00:00",
+      "summary": "Ekonomist Sertaç Ekeke foreks.com için yazdı: 2027'nin kritik virajları    Foreks.com",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -430,6 +490,18 @@
       "verified": false
     },
     {
+      "id": "9f8d869fc04e00cc",
+      "title": "Polislere Sakal ve Bıyık Serbest mi? Yeni Emniyet Kıyafet Yönetmeliği Resmî Gazete'de Yayımlandı - Haber Gazetesi",
+      "category": "Enerji",
+      "source": "Haber Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNa3N0R3lZdmoxcEdTWDZsd1J5VUJUOE4xeEdMMFJUeXJjdkxpSlc4OWhTOExxd1lhT0tCN0VoNGxDY1UxQ21ETFBsYl84X1NUNDhVRkNDcXpiMDBRNkZ3ckxpNDZyaGdMRHJlRy1GcDktMGg5d1hqaDlub0l3a2FJRFNfTTZVaWRqVVVUdENzTnFFNmZLR0lEQ24yckRsY01GNXJMZVZOT3BIS2FJNHMwbzFLYm56NFkyYkdWR2hDY3dLMEVzdGc?oc=5",
+      "published": "2026-12-05T13:10:00+00:00",
+      "summary": "Polislere Sakal ve Bıyık Serbest mi? Yeni Emniyet Kıyafet Yönetmeliği Resmî Gazete'de Yayımlandı    Haber Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "3203522efbfc07eb",
       "title": "Bakan Şimşek'ten ekonomi mesajı: Enerji ithalatına 1,1 trilyon dolar ödedik - Sabah",
       "category": "Veri Merkezleri",
@@ -473,6 +545,18 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSmNKVUNlVW1XOW96a2FILWlzNElwcm53bWZpWFVqNEFQdlZIRXNGSUpOZDFqNW0zUFpSQ29VZXBXbWFIU3FkQXBDRTNRRXVkLWh5YU1tbVlkMzY5b2NyUE1HRXhxaU05bjBiemdUUlk4ZkM1N2xESVFvbXp1WHB4NXJ4VlJFRG5DNGNXMGswaWJmcVRva0YwU29xSGM1MHM1bTk1Q1VyWDdIY2JOTjJLOEw2aUtkNWVlWV9KUnlvenrSAcgBQVVfeXFMTzBfbjI2eUV2M1RJSEo5SlNRM0dxU1c3NzZ3RlhnTGtwZmlVMy1IbTlTcDlWWTE2dkpsN21uYnhCQms2UXNqbENORmhSYTA4Wm9pX3lTUzB2QlEzSXJQRFBOY0t2MVJpZkdIM3psSGF4aUZjUl81b1YzMjF6Tkd6RExMd2ZZV3J4aXNXUE9PSEV6WWRTbzNscS1LMDRWMWtJS0hQVzlzR2NXdHhUR3VfODBmNkYxVjkyNjlNVUpJbGFsZ2JsVnNaY3M?oc=5",
       "published": "2026-12-05T09:32:00+00:00",
       "summary": "Polis ve bekçi kıyafetlerinde değişikliğe gidildi! Yeni düzenleme Resmi Gazete'de!    Haber 7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c81494866ea7cb2f",
+      "title": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de - Haber Global",
+      "category": "Enerji",
+      "source": "Haber Global",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYXhjM21pcWtOc2lFUEljamFhckMtUkx1N1lyU2VYZ2xLRDByU2lPdmZGZFNzaXI1a3VRT0ZMckt3dnVzalFfMU1KaV9mdUdrNkROc2xJVFBRWWw5YjhqWHI3aThoMkY2TFhoQ2Y2YjBVX3p4dWV1OEMxOEp4eWtyNFBlR05lWEJ0Ri0yb05WQkJ6TjFhQ2lxX09GVGVKNUo0?oc=5",
+      "published": "2026-12-05T07:38:00+00:00",
+      "summary": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de    Haber Global",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -598,6 +682,18 @@
       "verified": false
     },
     {
+      "id": "a59a6c335538c60e",
+      "title": "05 Aralık 2026 Resmi Gazete Yayımlandı - Afyon Türkeli Gazetesi",
+      "category": "Enerji",
+      "source": "Afyon Türkeli Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTDFpRW5UTVFINGN5alNiUVItbzdsT2RQUzlqUGZmWGRrcXI3c2ozbHhpVk81THNjQXQ2eU5SYjdYMC1aYzFkc2FUa00ycF95ZU1ia2JRYnBoTnRNaHhSc0t6UGR1eDZuWkZtc1JuNnRXYUJHRlN4MXo1NzFsS193eUQxOGE3ckdrcXc?oc=5",
+      "published": "2026-12-04T21:32:13+00:00",
+      "summary": "05 Aralık 2026 Resmi Gazete Yayımlandı    Afyon Türkeli Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "e78b7a45a92b9379",
       "title": "Resmi Gazete bugün: 5 Aralık 2026 Resmî Gazete kararları neler? - Türkgün",
       "category": "Mevzuat",
@@ -653,6 +749,18 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOenNoTWs5Y0Z6aWJlMkNlOWxocHhXVEJ5eGozLUFYaTRFX2hSb29MNnZxUkplTms1WVRwXzdoRFVXS05CVExJR0xRbXBGVVRMSlhoQ0Z0Q1g3R1hMSENCeW51dWR3WXlLR1M0bWtDWGdBdm1EYnBwN3BoRlRjbFlfZjUyOEhRT1RkWnNIRlZTYUVGZUwyRmhENzEtcV9FbGlkN3hYRTVacExaZkEwVnYzaWlOQQ?oc=5",
       "published": "2026-12-04T21:14:40+00:00",
       "summary": "EPDK elektrik piyasası dengeleme yönetmeliğini güncelledi    Gazete Memur",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "a1b9d00fe9dad019",
+      "title": "5 Aralık 2026 Resmi Gazete kararları yayımlandı - Manşet Haber",
+      "category": "Enerji",
+      "source": "Manşet Haber",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQzI0MlpDdi1vOWxCajVhcnZLWncxNTV6Mkg4REdDdmJWcGx4c2pQUFctS1JMY2s5TzJVX1pRQXA3UkYybTdFMmtSREJ3RXM1VWtoMk5EWC1iMEtXZUMzSXFXbGwxU195R1hyWWFCNjMyNVZha2hLLWdxRjAxMjlpek5MUGQ?oc=5",
+      "published": "2026-12-04T21:08:00+00:00",
+      "summary": "5 Aralık 2026 Resmi Gazete kararları yayımlandı    Manşet Haber",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1193,6 +1301,18 @@
       "verified": false
     },
     {
+      "id": "2e2ca0bdd1bb2eff",
+      "title": "Elektrikli Araç Şarj İstasyonu Yönetmeliği değişti! Ev tipi prizlere 2028 yasağı geliyor - Taşınmaz Haber",
+      "category": "Mevzuat",
+      "source": "Taşınmaz Haber",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdzI1VTZPSldhajBweVl6VEFncC1YQU1aMUZ3c0ZqX3g5REc0TjlEZGxZcDJtei1aOTVlaEFiUndoTHVTLWppQVowaWg4eGE0SVRweUpKS1dmc210NXdGMThIeEdGVURzak9idGZOXzlIMkxpUG8tbXp4Q0d5SVFlRnk0Y2VoRVlLdW9DQlZqRUNFMEpjZDgyS1lHa3AyVkttNG1tS3Byb19vZHpKdzNXMXd1d2w?oc=5",
+      "published": "2026-11-30T19:45:54+00:00",
+      "summary": "Elektrikli Araç Şarj İstasyonu Yönetmeliği değişti! Ev tipi prizlere 2028 yasağı geliyor    Taşınmaz Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "d8324ef134c83700",
       "title": "Yeni Bina Yangın Yönetmeliği Elektrik Tesisatında Neleri Değiştiriyor? - Sektörüm Dergisi",
       "category": "Mevzuat",
@@ -1206,6 +1326,18 @@
           "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
         }
       ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b542570cb27f4f70",
+      "title": "Elektrikli araçları evde şarj etmek yasaklanıyor mu? Resmî Gazete'de yeni düzenleme - Referans Gazetesi",
+      "category": "Mevzuat",
+      "source": "Referans Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRWFhbDZGN0JPQmMyRDBwQ0szeFlRdDJhblk5c2owNHZuQzhBaU9BVFhPbGVmOXVvTlpSYk9zZm1DUkJjSnZnQ21WblFWYnUwQVl0c2piOEIzWjk4YmhQQlJxbktkV3F0cFZXeTJWaFJDc1dSWmpWMWpYc0tzNVNsWXBMdjhSeV81UWs3ZHRlS1JERlR0cHFqLXJxd3NCVXRWTGRJZnczVzF3ckJ5RDVTWE4zV0tHSXRw?oc=5",
+      "published": "2026-11-30T15:45:00+00:00",
+      "summary": "Elektrikli araçları evde şarj etmek yasaklanıyor mu? Resmî Gazete'de yeni düzenleme    Referans Gazetesi",
+      "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -1270,6 +1402,18 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWF9LenZWX3NqNXE3Wld3U3poTGFRRkhxbWx5dGtWY3kzelgxQ3J3VjR4UHpXWmkxR05lRS1KTUo4X3hhUGd0cnBJY0ttUXEtZXhJVE12WW1Sb2RjR1JEZjRPUTJzLUROVGtGQTB3Z1RrZ2N6Y0ZhMXlDOFVzQnQzTnozNFpOVHdnY0xCaUtsb0VWcG9tc3FiWmJjYXBJNGM0ZWhNNQ?oc=5",
       "published": "2026-11-30T06:47:35+00:00",
       "summary": "AVM Otoparklarında Yeni Düzenleme! LPG’li Araçlar da Girebilecek İşte Şartlar…    Mall Report",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e1884cafa184cff5",
+      "title": "Elektrikli araç şarjına yeni kurallar geliyor: Artık kullanımı yasaklandı! - Alanya Türk",
+      "category": "Mevzuat",
+      "source": "Alanya Türk",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZF92WE9TMmpqaTZLY3FwZm56b0RWMXNiTDY2S3JuVkc1b01RWW9JZFlRc2pNZlJ3VmkzeC1nXzdFZ2RJVkVRZ1k4VlBXbWpjVmY1ZElmWGwtNVQzamtZVl9fdDI0ZUtxb0REM2dZTGVYaWN3c28yRndwUTZkOGVZSkFwM05kR0pYcFAzSDNmMVN0SUxOUlFramJsZ1JzYzZ5?oc=5",
+      "published": "2026-11-30T06:39:00+00:00",
+      "summary": "Elektrikli araç şarjına yeni kurallar geliyor: Artık kullanımı yasaklandı!    Alanya Türk",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
