@@ -1,8 +1,37 @@
 {
-  "last_checked": "2026-12-16T15:44:10.332716+00:00",
-  "new_items": 3,
+  "last_checked": "2026-12-17T11:24:17.790252+00:00",
+  "new_items": 8,
   "errors": [],
   "items": [
+    {
+      "id": "7d357fdbfa79d11c",
+      "title": "Rize’de yeni bina yangın yönetmeliği için bilgilendirme semineri düzenlendi - Çay Haber",
+      "category": "Mevzuat",
+      "source": "Çay Haber",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZmhlbFdWcFlIU1lzajMtNndIR0IyUlRtV1pWU3hIbXRmMW5MUE41STF0YUVDb1lFNGtZcmpGdk5xaFpVZWZJeEhWTWFfOU9zYzU4SVd3Y1ZZaHdCMmNkUlZBLWxwbm83VXlUeHpJZGNEcFp0MjlESHlpUGs0NWVDOVZ6YmNaaVpId01GTlIxVG03Y0RBLVVjZE4tWGxWZGRY?oc=5",
+      "published": "2026-12-17T08:07:00+00:00",
+      "summary": "Rize’de yeni bina yangın yönetmeliği için bilgilendirme semineri düzenlendi    Çay Haber",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "472120c817714c46",
+      "title": "Yüksek teknoloji yatırımlarını çekmek için elektrik şebekesini modernize etmek. - Vietnam.vn",
+      "category": "Veri Merkezleri",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQVUQ2eFExMEQ3UDdicEdQc0pRYzMxdDB5czNuNE5UbnJtR3dnRkNZU2l3V3RqM2tvTGlxay12dGxKQnVMRERwSjBCOGo5R2YxaWh3dzdPb09HZnF4bGVBaHNYMGhOVnFzZFV2UEVXVzZfdXhFMldEME16VjNCdV8tZzZSRWpBM1ljaFE?oc=5",
+      "published": "2026-12-17T04:29:26+00:00",
+      "summary": "Yüksek teknoloji yatırımlarını çekmek için elektrik şebekesini modernize etmek.    Vietnam.vn",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "cd414b29021e4af3",
       "title": "Enerji, Vergi Ve İstihdam Alanlarına İlişkin Yeni Kanuni Düzenlemeler Yürürlüğe Girdi - Legal 500",
@@ -124,6 +153,30 @@
       "verified": false
     },
     {
+      "id": "5c221d444fac3aed",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbVdZdTc1cER1Y21meTZjeDZxb2RXaTVoWS05UU9OV0ZUTXVIcldHZW5ZZlFiRnVPV2taVGZQdVZ5REVFTk1qeFhhV3NFZm5FcDJMLWVpY180WFE5Y21pTEQteHBNM2xPeUJoM0wxSGlkZTJ5dEo1OVcyMFNTZFhITm1ZOEc5RzlScllBbWo5NDBpUy1BNkdEaHRNR2hkcGNzX1RZQk5fRndWc1h4ZUQ0OXlHeG5EM3hCZjhlYldOUUtOUmdMQ1pXSEJ2NFQ?oc=5",
+      "published": "2026-12-14T09:33:58+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "93a0c777a49c428c",
+      "title": "Neocloud hisselerinde hikâye bitti mi? Hangi şirketler öne çıkabilir? - Midas",
+      "category": "Veri Merkezleri",
+      "source": "Midas",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczJucnpUMkMxaEpvSnhFS2haaXpndnhTeTJULVFFTUdMTGI2NWVtWFFXaFY4bkRFX2h1Tnk2Z2lILTZ2QXM0SjVreVJud1pSQXFnbndUS2pzNUl4czRJVkp2Yk14YnRvWnVMX1VSR0J4UmpKUERPZDlkRy1yNkk2bXkySkw1TWZtdm9MRUQ4NGNzMUZ4UXJxTmRxN0dvR0ZUT3VDM3M3MWRpLXFQeXhKTDhwdjFjT000MFRB?oc=5",
+      "published": "2026-12-14T09:19:46+00:00",
+      "summary": "Neocloud hisselerinde hikâye bitti mi? Hangi şirketler öne çıkabilir?    Midas",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "5d2bec364dad7b28",
       "title": "Depremde gaz için kural var, ya elektrik? - Memurlar.Net",
       "category": "Mevzuat",
@@ -191,6 +244,18 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY2E3MHVlNzgzeEhxbWpRZUl5ZC0tLXVKaEhOenlBMFU1Y2ZOOW1vV2hPVDdOempscEJtQXdjbGxoS0JFeUNYZy1fNmFiYjFRdHZlR01teEhfcm9XMlVTZ3BLcjVnemF2MDNpX2pqbktGVXNvczZmNUpfRzFPM1gxSGhya3FyeVVIUlR3Zw?oc=5",
       "published": "2026-12-12T13:16:00+00:00",
       "summary": "Elektrikli araçlar için apartmanlara şarj istasyonu müjdesi    Haber 500",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "0adfce51534ede26",
+      "title": "Elektrikli araçlarda yeni dönem: Şarj istasyonları apartmanlara da kurulabilecek - Haber Antalya",
+      "category": "Mevzuat",
+      "source": "Haber Antalya",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaU50dFU2RFQ5Wk5NNF9fbnZ5ME9oTy1RVHNiQUJYcGxuUVFyOGFxN3ZzNDFRLVR3MXVCeEdvZGgxYzRfNFpNUmU2QlIzR21EaVdSVm9wOUVrVGhNZ01nRzNtNXMzMWFTOUU0Q2xYNWN6RnN5YWlwdkU2T3ZLWkJRSFdlcGdmSVhBcWlYcnlaeGlyYURYQ3U4MWQ5dURfNjVhYWliVTRLRGZHbEZ4RVRoYmdXOWsxQdIBuwFBVV95cUxPRWZJblJqSTZNeng1bVp1VXRaSUp3cFpMR0ZFTUJyTmVaMHpNRnhjN2xPbDlIV3JkbEN3YWZ0VVlTOHFBNVVPUnBobmlmc2huSmp6Q2l3M0U0M3k2REtKUmJfWE9MbzRxX0NnclJlaGdlakpQd09ydHlScUhocExuaVF3UXBYMmxaNTZxQUQ4b1ExYTZmOGNvRHJQbWdoNFUxU3lOb1FfdUEzdFlaTE9FLUVXaWgtOW9JTmJB?oc=5",
+      "published": "2026-12-12T10:53:46+00:00",
+      "summary": "Elektrikli araçlarda yeni dönem: Şarj istasyonları apartmanlara da kurulabilecek    Haber Antalya",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -391,6 +456,18 @@
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSDlsM1A2MF91SlFNQmwtWVVVbnhadXMwVzFiS3p3d3NtTkFMLTVNNDllUkhpdEhNLWFYVnlRRDFJeGhzRWgtazFtd3IzY2J3cVR2WXh4bDNJV0xXNzlwWnRvVW9lTHJ6ekJzUzdZMHFHSm1sT0Z6d0U1Q0hiWnNFem9GMDFDMGdnS2NGZkFxNktCNW9kNGVuaEFiMGNjSVgzU283Q28za3ZtU3p5WUZsN190dFhTQ0tCSlZmOHh0WQ?oc=5",
       "published": "2026-12-10T21:55:00+00:00",
       "summary": "Karayollarında denetim sistemi değişti! Tehlikeli yollar tek tek belirlenecek    Çanakkale Kalem Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "48e8c6c7fa54a01a",
+      "title": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik - Alomaliye",
+      "category": "Mevzuat",
+      "source": "Alomaliye",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQlZtUzZIZGR5a3ZTX3Q1bDVUMzhYVUMzV1Z2YWF2cGY2b0xwZTBET3NZd2Jrbk9HTzJHZEZONWI5Wk9iNkdDb2ZaeUZMdVlSZHBYOXlIZmpTWEh3LXF4dkxabFdmVXdWc21fVUNsaUNrOUprLU1Dc1pfd29SZ3NCcU1UdmdzWlJ1QTd2X1E4dHpvcUozNkpRd1VRdV83QU8ydkV4bVo1bC1lOEU3TW1WTE9nZEQ?oc=5",
+      "published": "2026-12-10T21:26:11+00:00",
+      "summary": "Motorlu Araç Sigortalarında Hasar ve Tazminat İşlemlerine İlişkin Yönetmelik    Alomaliye",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -675,6 +752,18 @@
       "verified": false
     },
     {
+      "id": "63e822910bc96c3a",
+      "title": "Enerji devleri veri merkezlerine elektrik satıyor | Son dakika ekonomi haberleri - Bloomberght",
+      "category": "Veri Merkezleri",
+      "source": "Bloomberght",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNlFPdGNHNDQ4VWFnMi1iSUpHWk5hS0YzNnNxSXN2dmZTRmVmVWpBV1RLQ2lmNzZUR2FMZEkzNnlXMURaLWNrd1M1UnU3MldUbGkxQW1JcFlUaDB5RzBJbEVDcUVHanZDWnRWdnpjb1c0M3ZRdHJEMDk3R0FQamw4QVhtVzVVUjFmXzNVNThKQXRDZEwwSkp1YmZtTTB0REpoREcxYUh5Yw?oc=5",
+      "published": "2026-12-07T07:51:48+00:00",
+      "summary": "Enerji devleri veri merkezlerine elektrik satıyor | Son dakika ekonomi haberleri    Bloomberght",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "3e82856c20db9160",
       "title": "Adıyaman Sofrası Muzaffer Şef, Michelin Rehberi 2027 seçkisine girdi - Yorumla",
       "category": "Enerji",
@@ -886,6 +975,18 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSnNEbDNLMUYtZGVlUGkxME5UMUFfRU0yQktPMC1nblRlaFNTR2xhYVdja2Q5R3F0eXpDS2xMejM1SGpLMWY1TGpEbklXMVFscXdFVmt3VFFUaExrcGJCV2MwYlhxS1BITGhvTngwN2tVeG16NGx0WFlKamVMakQ2dkh4Wko0WXRKbXVXN3pXcVN2a2ZxUWJKN3NvcHhTbnJpNXVUX3ZUcEhKMGM?oc=5",
       "published": "2026-12-05T07:37:00+00:00",
       "summary": "EPDK'nin elektrik piyasasına ilişkin kararları Resmi Gazete'de    Ekonomim",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5dad69ebd0d654b8",
+      "title": "ÇAYKUR Açık İhale Usulüyle 245 Kalem Malzeme Satın Alacak - 2 Mart Gazetesi",
+      "category": "Mevzuat",
+      "source": "2 Mart Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWjlJMWZpc0htUzFkOXNLcnI4RVA3WWxUWDc5Y3dWNEM3eDdnU19xNUNkUHpqSlRvSlFMWkwtakNwSnRjYU5hdWJFdXNWMEJ3VU9ydmMzQU9UQmI0MUFabFM3bDNBcXNXNUVaYWxZa2pMZUFqclNmc1JnbTF2WUpyMlBTZlkzR2ZZRFFmSWJCX2pfVDhaNEV1NUM2WdIBqwFBVV95cUxPaGtNM3Bjam4zV1VsdmVIUG9CVGFLaXVpLWlZUTBLNnh2TFBNR21lWjNXODd1QzNWenBoOGkyM3BJR2toNGJVNkh2UnZJMjFoUTBqa0QtekNONEtmQ2NBZ3RUV1cxckdZbWN6b0Z5RjFNWFdKWmtsSDExODV2R1pGT2JvOWNkcUFpaGc3WWo1MTBfekNPdHphd29YNU51Uzg4X3pRMmxtcmZoaUE?oc=5",
+      "published": "2026-12-05T07:07:00+00:00",
+      "summary": "ÇAYKUR Açık İhale Usulüyle 245 Kalem Malzeme Satın Alacak    2 Mart Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4353,102 +4454,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaHZMR3Q4cTd2eWdjTmp1Y0VFcElIUEQyRndTTkRNMDE0MkJfRGlvZk9rRVJ0NWxRZm13cTRwTTBpeFBOc01CclV3Ry1qblpmWTFoZmEteE9sVU5DZzgyaTY3LXVmZWdscnBrU21kSktRVHQ5TlgwS3Q0bnFkQUtTQlJlbUx5ejhUTDQ5SVUtc09Ybm5DYkNuTDh3Ym5YTW9EMEpSc0kwSGJ4YTFpb0MzdFBSdTFzVHZjdF9HTG82cjdEOU1feFZGd0gxczdyMUZpb2ZIakVzVktxM2Uz?oc=5",
       "published": "2026-11-05T08:00:00+00:00",
       "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "034e270f79c23883",
-      "title": "Yapay Zeka Veri Merkezlerinde Kritik Düzenleme Riski - Finans Hattı",
-      "category": "Veri Merkezleri",
-      "source": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcktkQzVPQnk2eE1IcEctQV90MHpnUzVHbVhJV1R6dUx6STdqYmZpT3B2RnVhVkp5TFNzX3E0SFpDTk9qSnk4YUR2NE9GM3Y2cUcxTHhYaTdVNUkwdTJaR09RWkN6Z3Q0M1RRVU5HWGxMZVRIYXdxak5oS0szcndnZ2tBaktfaXlqdkN4MWdlR0I?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Yapay Zeka Veri Merkezlerinde Kritik Düzenleme Riski    Finans Hattı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "1247df1c8f3d74d7",
-      "title": "Elektrikte sessiz zam tartışması! 250 kWh sınırı milyonlarca haneyi nasıl etkileyecek? - Yeni Ankara",
-      "category": "Meslek Odaları",
-      "source": "Yeni Ankara",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNzRtTEI0OWlyQVNDUEt0b1hTU2NLZ2lTLWVFWUtaZTg3WVZNZk5zVW13X1Jqb180R3lGcnNfUHZNbEVqWGtZNThITFQxa3loWHE4ZzVQa0ZHLUp2RnlNRW1yQ29iNHpwQTgxc21wMmZxR3gzYl9BaFhnS05hLUtmbHJjd3pWeF9pR3BTN0NsdFBWSDBSRFZUS0NNaURtX1VGS1BFQ0QxYl8zZXhCRS1iMXRaRFNRWGJSX1JENlF0aXQzblA3VjZidg?oc=5",
-      "published": "2026-11-05T07:59:00+00:00",
-      "summary": "Elektrikte sessiz zam tartışması! 250 kWh sınırı milyonlarca haneyi nasıl etkileyecek?    Yeni Ankara",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "0e5070529762c2bd",
-      "title": "Hava haberleşmesi, seyrüsefer ve gözetim sistemlerinin mania kriterleri belirlendi - Anadolu Ajansı",
-      "category": "Mevzuat",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZmJjcjVPbG00cjYwOFNTaUVWdkFpT1JhQVlSMXl6Ql9LYlVDZ2ZwTHJtcDU4aEM5aGY0eWxHU0hiNWtrZGVtMlZxdHBYM3AwTHV6TUl4a01vM0JwVW1DQWZaY2F3WkdUTGV5eVYydldkSEpWNkZMaVMtYnF1dlZCWlpNWXkyMk1mRGU5VmRWcHlncE1YZEFhWUFHaG1FQXh4R04tR0w3cmxyelB0aW5GOElnN3FkMDRrY3NnR3J0NA?oc=5",
-      "published": "2026-11-05T07:15:53+00:00",
-      "summary": "Hava haberleşmesi, seyrüsefer ve gözetim sistemlerinin mania kriterleri belirlendi    Anadolu Ajansı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "5ec26989a5f97bfd",
-      "title": "Havaalanları çevresindeki yapılaşmaya yeni düzenleme: İhlal edenlere para cezası - Türkgün",
-      "category": "Mevzuat",
-      "source": "Türkgün",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNUNzRUw4MjZmYUQxZ1R6a0x4ajdJTXlyYkZ5d3hLdXU0MWJnOGJqX2tpbmg4ZllJczJsNlZHN09sdUpJdDZDdHBsYnNsaHBLUk14Y2FPbVItbXBvR2kyd2hEWGhPUHZ3ZE9YY2JKdndVOHFVNVZrd3FfMUxMbDR2VEliM1VwcDJOODNtOG9lTlFoWjJBQVp5WUJFanY5U3VCeVozLU43V29UT3F1clFEN25LUUEtRkJj?oc=5",
-      "published": "2026-11-05T07:09:00+00:00",
-      "summary": "Havaalanları çevresindeki yapılaşmaya yeni düzenleme: İhlal edenlere para cezası    Türkgün",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4441a49bb01c604b",
-      "title": "Resmi Gazete’de yayımlandı: CNS sistemlerini etkileyen yapılara sınırlama getirildi - 24 Saat Gazetesi Ankara",
-      "category": "Mevzuat",
-      "source": "24 Saat Gazetesi Ankara",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXhlYmEwaFo3QXQ1U0trWWVRdHgwMlcxQ3Q5N2FRNG44REtmWjRLeE5NOWVBb1NLTUZxNnBJNkRKVlI5WWhCUWEyZTdIX3FBZkg3Rk5nSVdOTXFuanFPSERLWGsxS0FJMXV3U2FBSDloQ3FfY2lGcWtKMGkxaEloby1NY05LdzFwVXRMM3JveW1qdE5CdzJ4elI2M0h2aHpRV3NqUzBMWE1hNnE4QVZPYVhn?oc=5",
-      "published": "2026-11-05T07:06:00+00:00",
-      "summary": "Resmi Gazete’de yayımlandı: CNS sistemlerini etkileyen yapılara sınırlama getirildi    24 Saat Gazetesi Ankara",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "e954fc17fec2337d",
-      "title": "CNS sistemleri için mania kriterleri belirlendi - https://www.ensondakika.com.tr/",
-      "category": "Mevzuat",
-      "source": "https://www.ensondakika.com.tr/",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNYlZCa2NtNGlSeEZURkF6MGIxanhrNHJNem5QV2d5WG55SW5va05XMFcxcE1DcFNCOTFJdGw1U1BmVkpULW51aEE3REpScDNZQUgxZEFOOUFqb3g4VVJ3MDJBcnZmdWJhb2NKYkczTTNZeEhTYkpvM2sxUVBTcHc4R0tlMHlmbENxMUstVG8xNA?oc=5",
-      "published": "2026-11-05T06:42:39+00:00",
-      "summary": "CNS sistemleri için mania kriterleri belirlendi    https://www.ensondakika.com.tr/",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "b03eacc432aea0ac",
-      "title": "5 Kasım 2026 tarihli Resmi Gazete’de Alınan kararlar - Kenthaber27",
-      "category": "Mevzuat",
-      "source": "Kenthaber27",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT3FUWTFsUndrVTFNR1VUeHl2aWZQVjA2VWVTNWl6UXNCMEh5RXZZYWNIcHFvT2JOU0dNc2RvUnRRY2t3a2xqakRyRWhrWHEyR2ZwVXNVUU5DZDZ4NHV6OElvY3NNU0hhUGxJbTRGZERKREtrTlltaE9BUDBtN2pzOENMbUFSYWhvbi1GNDI2NTZRYnZPaUJ6TG80b0NWVUgx?oc=5",
-      "published": "2026-11-05T06:41:00+00:00",
-      "summary": "5 Kasım 2026 tarihli Resmi Gazete’de Alınan kararlar    Kenthaber27",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "e4ef0a7e3b397be8",
-      "title": "Resmî Gazete’de Dikkat Çeken Karar: 100 Metreyi Aşan Yapılar İçin Yeni Kural - Malatya Söz",
-      "category": "Mevzuat",
-      "source": "Malatya Söz",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjBJSTFZa3Y1ZzhmUEdzLWhNMXNzRkR6N3dVMXE3ZnpIUUZFYWxaeHV4NmZtbUhIQnBncUtnMkRCSlZwS0tNVFR2azNfSFhzcFg0eU5lSC1zSVI2cFIwZG9kb0h1RUhubi1ySnM0X3lzcUJ4NExFcTY3bzhJZXQwUDJjbmNBM3F0bW9hRloyUUZKdTNaX1NtaGZZYTgwWVNoVngw?oc=5",
-      "published": "2026-11-05T06:16:00+00:00",
-      "summary": "Resmî Gazete’de Dikkat Çeken Karar: 100 Metreyi Aşan Yapılar İçin Yeni Kural    Malatya Söz",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
