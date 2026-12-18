@@ -1,8 +1,97 @@
 {
-  "last_checked": "2026-12-17T11:24:17.790252+00:00",
-  "new_items": 8,
+  "last_checked": "2026-12-18T10:54:34.126744+00:00",
+  "new_items": 10,
   "errors": [],
   "items": [
+    {
+      "id": "b7e1be3a9a65e032",
+      "title": "Yapay zeka çağında şirketlerin yeni sınavı: İklim krizi ve rekabet - SuperHaber",
+      "category": "Veri Merkezleri",
+      "source": "SuperHaber",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZmE5Q3Q2UDkxYXIzaEkzWXd5cmNvLTNycjF2YVVFUlhoU2VSbHJFM3Y4VUg2MlhrTzdhYUxXZkU2TktuTmRGZFYwVXMxX29SbXJzek5jVnBxYUpJUVQ1eFdNajNfRE1MRHVqQnlrR3Rzb3paNlNzSUhrY0FPd0JWbWRJOHJGcENISnB2UnRhRU9EZ2hZdTMxWmlDODg0eWN4aWd5ejZB0gGmAUFVX3lxTFBmYTlDdDZQOTFhcjNoSTNZd3lyY28tM3JyMXZhVUVSWGhTZVJsckUzdjhVSDYyWGtPN2FhTFdmRTZOS25OZEZkVjBVczFfb1JtcnN6TmNWcHFhSklRVDV4V01qM19ETUxEdWpCeWtHdHNvelo2U3NJSGtjQU93QlZtZEk4ckZwQ0hKcHZSdGFFT0RnaFl1MzFaaUM4ODR5Y3hpZ3l6NkE?oc=5",
+      "published": "2026-12-18T09:31:00+00:00",
+      "summary": "Yapay zeka çağında şirketlerin yeni sınavı: İklim krizi ve rekabet    SuperHaber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b6dacb28754c255a",
+      "title": "Enerji – yapay zeka ve yarı iletken sektörlerine yatırım çekme yarışında yeni bir avantaj. - Vietnam.vn",
+      "category": "Veri Merkezleri",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVGRYbmpRVk1tT2I2bUFiRTVnajhld2pXWTJEcjB6bWhwM09CblVNeThEOS0wUG5BdnRkeUhJa09KVUdYTTlzME9aSjBzSFA3NUl6T2tla3NkRDhmTm9PSDloR0ZJdExsRTZaV0lmVmMyOUVvYXQydTRlSkJGWG1sRExNNjRYeEJrNlNyRzBR?oc=5",
+      "published": "2026-12-18T08:42:02+00:00",
+      "summary": "Enerji – yapay zeka ve yarı iletken sektörlerine yatırım çekme yarışında yeni bir avantaj.    Vietnam.vn",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7f1a6805b94f9af3",
+      "title": "Tohumluk üretim beyannamesi değişikliği Resmi Gazete'de - Ekonomi Gazetesi",
+      "category": "Mevzuat",
+      "source": "Ekonomi Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFFvajNJdk5Jb3hJTFdHakx2RllibWdxSUM4ZGpuLTNvRzg3WVpNaVdIMUxpVFNXV1BxTThtYTh4UTBDc1c3a3dXNW1XUU5CdnZib3NrM2ozakdCOHFfcnNfSnVYTi1ZUEJSQUlrOE91OEV1UF9CSkw3Ykk2UzEtT0lZTVFsQ0NXSHBYU0dEci1XNERyV1dlNTNXd0gybHRBR2hxYzJvTW4xa3J1c3c?oc=5",
+      "published": "2026-12-18T08:40:15+00:00",
+      "summary": "Tohumluk üretim beyannamesi değişikliği Resmi Gazete'de    Ekonomi Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "33ac28c8da97a2fb",
+      "title": "İzmir’de çarpıcı denetim tablosu: 13 okulda yangın sistemi eksik! - Ege'de Sonsöz",
+      "category": "Mevzuat",
+      "source": "Ege'de Sonsöz",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMFpQbWp5WmNmTm80NXlkVHdPVDYzMFZQWXB3UXZjOU8waXp3Q0VTX08zaURBTktZWHRtaG5neVJPVjFpb0owMUl6b1I0SU1qazd4bUg3OTV6cFBzYXVibFdtRlMyS09NZ2h0UFpFTTBuOEZFd2F5cUI3WnU3Y0xEcDdHM1I1ZU8tOVJxVDlKMnlndUFh?oc=5",
+      "published": "2026-12-18T07:37:00+00:00",
+      "summary": "İzmir’de çarpıcı denetim tablosu: 13 okulda yangın sistemi eksik!    Ege'de Sonsöz",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "1b4234564b460d0e",
+      "title": "Teknolojik bağımsızlığın yeni denklemi: Elektrifikasyon - İstanbul Ticaret Gazetesi",
+      "category": "Veri Merkezleri",
+      "source": "İstanbul Ticaret Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVZ6OGxEQVJtazYzQXBxS3dhZ2NaRGlzZnNWUXhWWm9GT21PRjFaNF9hc3l0Wm1zbmE3YzlNZEdpajMtZkNyUEo4SDRXZEI5OEozczJPYW1KbjhxQ3pUdzZkRE5yLTlhRE1IS3pqdEZaNlF5dFFyaWh2WHdQZ0xtbWlaejV0RzlnaXVrRnlkb3d5dmMy?oc=5",
+      "published": "2026-12-18T06:55:26+00:00",
+      "summary": "Teknolojik bağımsızlığın yeni denklemi: Elektrifikasyon    İstanbul Ticaret Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "485302d2681ada15",
+      "title": "Colovore, yapay zekâ veri merkezleri için 600 milyon dolara kadar imtiyazlı öz sermaye yatırımı sağladı - Unite.AI",
+      "category": "Veri Merkezleri",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdVJhNmdqTm5Cd0M2VzdUc19qcjJJVFllX2J2bW5oU3YteHZnbW9jc1ZQaTk4QzZvLUR1MXNuQXpZRjZpaDZ3NzZDRGVCU2JTZG5seFdZY21xSEhITnBiSlJQX2RfV3ZqdVNCb2JaN1hqREw0alZPem1sUVpaRHhRWFRtcVZoeG1LM2hFeElfLTY5Q0E?oc=5",
+      "published": "2026-12-18T00:36:01+00:00",
+      "summary": "Colovore, yapay zekâ veri merkezleri için 600 milyon dolara kadar imtiyazlı öz sermaye yatırımı sağladı    Unite.AI",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "1b2318f47df446ce",
+      "title": "Bugünkü Resmî Gazete'de neler var? 18 Aralık 2026 kararları açıklandı - Kurtalan Gazetesi",
+      "category": "Mevzuat",
+      "source": "Kurtalan Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUk56a1U4Nlp0SXdVY2N3RVlfUFJzeUxxNjVtY1haVF8tRkl5WDlNQW9yVW9nbEtnYWtHZUk3V1FZWjVTVmdsUVhBRDlEMjY1WjFuczNBZ1NYeER6U1QzOXJZTVBYTHBVZTB0Y0pYcTFXODFtNng0N3Q1alYtYkFiTFZWUk9BSjVWVUVNZ2lKYWtzdWRkX2kzSmVablM3ZHU4MEVFVml0ZjlMOF9iMUtRQlh2OGF6cDAySWhV?oc=5",
+      "published": "2026-12-17T21:04:00+00:00",
+      "summary": "Bugünkü Resmî Gazete'de neler var? 18 Aralık 2026 kararları açıklandı    Kurtalan Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "7d357fdbfa79d11c",
       "title": "Rize’de yeni bina yangın yönetmeliği için bilgilendirme semineri düzenlendi - Çay Haber",
@@ -29,6 +118,23 @@
       "published": "2026-12-17T04:29:26+00:00",
       "summary": "Yüksek teknoloji yatırımlarını çekmek için elektrik şebekesini modernize etmek.    Vietnam.vn",
       "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "a2ec3e1384a9a099",
+      "title": "Ev ve iş yeri sahipleri dikkat: Yangın güvenliği şartları belirlendi - EKOTÜRK",
+      "category": "Mevzuat",
+      "source": "EKOTÜRK",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMEFLMzNjMHBkZi1sTWZQNGhBRDdJaDhwaDJlcGtvUlVjbGNMcDVXdVVwLVpnTWx5RVMxY0VTLU1xYXhUZVhGTzEwc2thdlNmOEpZX00xdHh5MTFLUllUOFFaVlliVFpwMkJsX3hDdzJRNi1lVlkweWhsOFpWQTZlR0JQYmVPU3FwLUVwVDRRMjNHUGkwTm43TUo1aGZHTU0?oc=5",
+      "published": "2026-12-17T00:01:05+00:00",
+      "summary": "Ev ve iş yeri sahipleri dikkat: Yangın güvenliği şartları belirlendi    EKOTÜRK",
+      "products": [
+        {
+          "name": "AFDD / DX³ Stop Arc",
+          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
+        }
+      ],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -196,6 +302,18 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVTRFWDBTOUhZeXhkUnhOMnBwanRwX0xNbFpMSmdGRDFoNXpueTZqYzZ5Nmx6OEZGN0pjWjVJMlFHUEpUX3NKblFvMjNYbG01Mzg3WGh0UzdQNmdGdHBrS1Q1NTNpeXFxYjhkQnNFZWgwSUNoaEdZQ29SLUJ4QWJQUWYwd3gtX1VoX3pmLXMyajlXczBHSTBKVkZRb0FtaDM4aXFnbUFTZFBuemVTMTduMm9WNEkyaWpWWV9Lby1vaGFOZmplM1Y3MTVYa1_SAc8BQVVfeXFMT0g4bXItY1d2eE42QVdoMWF5amlPUEFHUVFCdk1JVlpqcURRNXh4dGNpWDNEMFRheHdBUGtQTlRnN2lBaXBpYkN6djJvT1RMaHR4eGVWd2t5S3pDdnRnaGg5c0o5cDZZRUxTQ0hqeXVhMEt3blU1VkphMWVCOFJidFhCMW5zbk9YVzZwSmx3WC04MW5Icy10QkV2UVpwS3BqemxXcEhqTjhBYUxKYlpfd3NINFBKQjZOX1RiZXo5bUZsc0ZOTTh5anVmdTZkZXRn?oc=5",
       "published": "2026-12-14T03:21:10+00:00",
       "summary": "Başkan Erdoğan kritik zirvede temaslarda bulunacak! G20’nin gündemi enerji, yatırım ve teknoloji    Sabah",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "168618325f68465d",
+      "title": "Siber Güvenlik Başkanlığı 255 personel alacak. İşte başvuru şartları ve gerekli belgeler - Nefes Gazetesi",
+      "category": "Mevzuat",
+      "source": "Nefes Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTDE3OGZrM1lDU1FJdTJhMmpycHBHWFV0TGhHcjhYSWZhcmJQQ3BrX3VvM0ptLW5GeEc0OUppbE1pRnZGYWhVU0ZsMmltYllGY0JCcTBpUWFxNGpkbFN0MTJZZDZiazVVck1Bc2lKWUpiQ3dlbnZtNGQ4OEltal8zZUhhcHFJMUl3X3k4MW8tZ25TSkRUS1lfaXhkYmlUcm5LV2pMSHBoSEJTVUxTZDBEWWtEd3llcVh1MTBZ?oc=5",
+      "published": "2026-12-13T21:44:00+00:00",
+      "summary": "Siber Güvenlik Başkanlığı 255 personel alacak. İşte başvuru şartları ve gerekli belgeler    Nefes Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -951,6 +1069,18 @@
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNT1QxSjhfWlBtVzVEVDE2MTNPeHpnaVBKamtTT2g3TkNvNHFWV1ZoZDVIU3JHQU9Jd3ZUMHk0NFFrY3pLdjNlTnhjTW9wWE9XenBhOWhvOXdHcGpkb044eWRaSEctMFd3WTlRVXM2aWlNVnJxajVDSV9IbkRZc25mdXhBdWxuWE9DN1Z0V291ZVBYVUIwbUVzb3pmc1NsWHpEM3pJZ2d5UENGQkJIN3p6ay1rYWE?oc=5",
       "published": "2026-12-05T08:00:00+00:00",
       "summary": "Elektrik piyasasında dengesizlik sınırı düzenlemesi: Resmi Gazete'de yayımlandı    BirGün Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ca44db66d6b4f74e",
+      "title": "Elektrik piyasasında yeni düzenleme: Bazı uygulamaların tarihi ertelendi - 24 Saat Gazetesi Ankara",
+      "category": "Enerji",
+      "source": "24 Saat Gazetesi Ankara",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcmdRWTFocml5US1VLVFBSFNHSk54QVF1WXo2SkNCQmFGYVNNVnVrNkczcWVweDdsY2ZVOUtjSjlqTVlCTFI4UExNZzluSlVfMXdTYThYMGJFbG9PUDJRbmY1eFhURTBuRlo2MURkSnp5M2M1eTJCMW16N003aGNRQWI3VHBoWHNFNl94aGhNaEhvTXE0YzlsNDJWXzZLVXU2Y1ZlVGgtbmlsRHkwM251cF8zU2liWk0?oc=5",
+      "published": "2026-12-05T08:00:00+00:00",
+      "summary": "Elektrik piyasasında yeni düzenleme: Bazı uygulamaların tarihi ertelendi    24 Saat Gazetesi Ankara",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4329,131 +4459,6 @@
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNFh2M1p2cFVwS1ltT0c2SGFwSjBTMDIzbXBNcklLeFFTN29BWml6cVYtS3ZFUzZmbXVPYUxEM0dIcFUtRk1kSVZlSGRUOUxyWU50M1FMZU1NVWE0b2lDdUtuVUlkU2JaYWNxdXpFNzY4YkM1Z2l4M3JoZWZTR1d2TnIwN1ZENUhTVkd1VmRiakFWSFJXeVJIUWF2RGxybXlrcVUxaVBlN2llVnBZLTdnVlRDRzFidExwaDB3dA?oc=5",
       "published": "2026-11-05T14:20:47+00:00",
       "summary": "Bayraktar: Türkiye 2040'ta yüzde 36'lık bir elektrikleşmeye ulaşacak    Ekonomi Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "cb3652dae04c4bd3",
-      "title": "Demokratların veri merkezi itirazı yapay zeka hisselerine yarar sağlayabilir - Invezz",
-      "category": "Veri Merkezleri",
-      "source": "Invezz",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSm9LTVdTeXZsTFJUcnlHcnZWbVl5eTVxZWU3WjlNNldoek9pTDh2OWRGR2JIUjh4blA1dG5YMnlKQWVGdWxYZ05sQS1nZ2ZiSmFlLWkxYm5UeUVYR2IzREVVV2ZFYVpLOUl1NURqTkg4aHJHcjE1MlZSNnJWeW5HYjM2X1RUeTBJRWY0dkxfemNPOVdqZHRNbHl1TEVob2hxN2FXbHN1SnZlRDNFR1E?oc=5",
-      "published": "2026-11-05T12:59:04+00:00",
-      "summary": "Demokratların veri merkezi itirazı yapay zeka hisselerine yarar sağlayabilir    Invezz",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "0e25668474cf5aff",
-      "title": "NGN ve Orange Business, Star of Bosphorus için 22 MW hedefliyor - quasa.io",
-      "category": "Veri Merkezleri",
-      "source": "quasa.io",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEwyM0Q5OUJMX2RzdFZ1OFpnOXdnUHh1dWVObFVxSUdFaGQzOTN1Z0kxZVBqRFZqc3I2UkE0Yzd1dDVjbkVkbnFFV1NCMU9fdHpiR2l3LXJSY1ExTUJmUDBlOF9HY0xWVGdDa0lKSnNHNER0MURNVXhtQUQtOFduLWYwMWtsWjFtMXhYMlctWEVnUVk?oc=5",
-      "published": "2026-11-05T11:57:00+00:00",
-      "summary": "NGN ve Orange Business, Star of Bosphorus için 22 MW hedefliyor    quasa.io",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "86bc59f721f506eb",
-      "title": "Gelecek nesil teknoloji yatırımlarına yönelik altyapıyı hazırlamak. - Vietnam.vn",
-      "category": "Veri Merkezleri",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY2hwbU9GN2NpUU9WRE45R2lHSGlfYWFDQ2NUYWtQb2M5Y1ZyQWNSYkpNX21lTVUxbDRQb3E4Rkxlb2VzYnR1UExrQWFkd1BaZ0N1dUFvQXgxa19QZXN3UHh5cG1ocVFVUkVLb3A4N1AxWHdkRldKYzBjYmtDaWVqV0o4Qk5jeTUyTlN3?oc=5",
-      "published": "2026-11-05T10:07:22+00:00",
-      "summary": "Gelecek nesil teknoloji yatırımlarına yönelik altyapıyı hazırlamak.    Vietnam.vn",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "90c00e2f4474a4f7",
-      "title": "Türkiye’den enerjide 100 Milyar Dolarlık yatırım hamlesi! 2040 ve 2049 hedefleri açıklandı - https://www.ticarigm360.com/",
-      "category": "Veri Merkezleri",
-      "source": "https://www.ticarigm360.com/",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUE5kc3h4d201emNjeGxVLXhEY0xYZFRINTJYdThQMDZ2VWpGSFpwNTdhanlfRGVJbDF6c2M3LTY1a2hYMmJaQ3BmcGxkeHQxYXhqWV9TUW5SQnphdVhNUktjdVMzeUx2b3RNZGpjTlVOR3d3LURLUzdFdG1xM3NEbmk4ck5xdzNCSmZaYlhXS1VZQk5DNjJyOWZzR29aV29VUHkzeVk4SEpJZ0FSelNhOEw4S1pINnZs?oc=5",
-      "published": "2026-11-05T09:38:05+00:00",
-      "summary": "Türkiye’den enerjide 100 Milyar Dolarlık yatırım hamlesi! 2040 ve 2049 hedefleri açıklandı    https://www.ticarigm360.com/",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "3a5cb70160d9decf",
-      "title": "Bakan Bayraktar Milli Enerji 2040 yol haritasını açıkladı: Türkiye'nin enerji hedefleri neler? - EHA Medya",
-      "category": "Veri Merkezleri",
-      "source": "EHA Medya",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQUVhWNkEyWUE4eld0ZmZDQ0x6YVVOeG5vT3IxQkR0R1IzYzRwMTkxcDB6cGtZa2FaUy01Rk1TVmFHSFVRZm5QQVgwN0dIaHhlOXRVOFFOemxnYWJ0cmtqSmFQUlVXSmNXUk1nOXdIdU5Gbk9YUkVuYzMtRVRfVmo2TVU2b2tTT0hmUVE5NEQxUEI0Ymh3TkpWVXZsZmJWWmRGOVFyWHI4b283NHVDRC1IeVJfNWJjZTh2bEJoM3Z3?oc=5",
-      "published": "2026-11-05T09:27:36+00:00",
-      "summary": "Bakan Bayraktar Milli Enerji 2040 yol haritasını açıkladı: Türkiye'nin enerji hedefleri neler?    EHA Medya",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "44a07bb23e2fa9a8",
-      "title": "İnşaatlarda Yeni Dönem Başladı! Resmî Gazete'de Yayımlandı - Bugün Kocaeli Gazetesi",
-      "category": "Mevzuat",
-      "source": "Bugün Kocaeli Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHJIejFUdXA1dnhqcHpsWGZ0MDFhdEdObm9iNVVkcXdmVzJzTFE3bGt0aUVNQi1peHloemhVN1FZRlB2NFRsM2IwWHVpdUJ5anl1ejdQZFpQcXFFcDhSeWMxWWowYzVWS3NEczBtdHpWLThPUnVDTDZ5bTdoVlQwMFVCaEY3WnZFamNnVVQ3dUc1UQ?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "İnşaatlarda Yeni Dönem Başladı! Resmî Gazete'de Yayımlandı    Bugün Kocaeli Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "95194265602a53c5",
-      "title": "Türkiye'nin 2040 enerji yol haritası açıklandı: İşte tüm detaylar - DonanımHaber",
-      "category": "Veri Merkezleri",
-      "source": "DonanımHaber",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNVBsNXgzcHl6SjQwUXZqcl9nWEZ1aHFxUjNWQVlRTWZTbWNlU205dGRrTXBhSGRaZ2phTWxBcGlWSlVMMVVIcnAyZEoyRDN1d1NKeGJOc1ljb1lOVDBFd29qVWhfOE5fM1Nhcng2SGpOTENqblR6NjZ5bGpGeHBIOWtEa1ExQ1Z0dFpqMzFoYVkwc2xUVUFWRVY0dVFUSFdSSllV?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Türkiye'nin 2040 enerji yol haritası açıklandı: İşte tüm detaylar    DonanımHaber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "851aa70d34cebbbc",
-      "title": "Resmi Gazete'de Bugün (05.11.2026) - Akdeniz Gazetesi",
-      "category": "Mevzuat",
-      "source": "Akdeniz Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMTVY0QXV4UldzeEFmaWpXOWhYNkZJYzdIMDhIVWRmSGdKMGdDLTFyUDQ4UVVrNUNMeGNPZW9ENXRaVUctSFNOd2oteWdodVB6bHlSdTZDVTB5SG1rQWtHQmQzZjFLMER6WTVhRDh3?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Resmi Gazete'de Bugün (05.11.2026)    Akdeniz Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "555c115bf66f027b",
-      "title": "Resmi Gazete’de yayımlandı: CNS sistemlerini etkileyen yapılara sınırlama getirildi - 24 Saat Gazetesi",
-      "category": "Mevzuat",
-      "source": "24 Saat Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORXhlYmEwaFo3QXQ1U0trWWVRdHgwMlcxQ3Q5N2FRNG44REtmWjRLeE5NOWVBb1NLTUZxNnBJNkRKVlI5WWhCUWEyZTdIX3FBZkg3Rk5nSVdOTXFuanFPSERLWGsxS0FJMXV3U2FBSDloQ3FfY2lGcWtKMGkxaEloby1NY05LdzFwVXRMM3JveW1qdE5CdzJ4elI2M0h2aHpRV3NqUzBMWE1hNnE4QVZPYVhn?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "Resmi Gazete’de yayımlandı: CNS sistemlerini etkileyen yapılara sınırlama getirildi    24 Saat Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "1d756c1e6ca184d5",
-      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
-      "category": "Veri Merkezleri",
-      "source": "Yatırımlar Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQaHZMR3Q4cTd2eWdjTmp1Y0VFcElIUEQyRndTTkRNMDE0MkJfRGlvZk9rRVJ0NWxRZm13cTRwTTBpeFBOc01CclV3Ry1qblpmWTFoZmEteE9sVU5DZzgyaTY3LXVmZWdscnBrU21kSktRVHQ5TlgwS3Q0bnFkQUtTQlJlbUx5ejhUTDQ5SVUtc09Ybm5DYkNuTDh3Ym5YTW9EMEpSc0kwSGJ4YTFpb0MzdFBSdTFzVHZjdF9HTG82cjdEOU1feFZGd0gxczdyMUZpb2ZIakVzVktxM2Uz?oc=5",
-      "published": "2026-11-05T08:00:00+00:00",
-      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
