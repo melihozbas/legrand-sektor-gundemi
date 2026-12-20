@@ -1,8 +1,63 @@
 {
-  "last_checked": "2026-12-19T10:25:45.451390+00:00",
-  "new_items": 19,
-  "errors": [],
+  "last_checked": "2026-12-20T10:31:12.145673+00:00",
+  "new_items": 7,
+  "errors": [
+    "Mevzuat: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "id": "2acd58e8d416c438",
+      "title": "Yapay Zeka, Veri Merkezi ve Enerji Çalıştayı: Çift Haneli Büyüme için Altyapı - Vietnam.vn",
+      "category": "Veri Merkezleri",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVzVYamNyTDhTa1RITG53TnlpUkhuS2pmMlpIOVc3cmZnYmh4TndHNEd6cFFaYXRYSk5ZRFFDUnhxZkpfbE5CSVVwaGQwbVg3cjdvbzRNeHEtNEdZRzB3MzRWNWhIeXJ4TW1pY1FyUlFkUE02QjVMekRxNVFnVExyQTdiYTVxSW41VVdMY0E4Z1pYTnhLYzFEWWdiMUVERWM?oc=5",
+      "published": "2026-12-20T05:43:50+00:00",
+      "summary": "Yapay Zeka, Veri Merkezi ve Enerji Çalıştayı: Çift Haneli Büyüme için Altyapı    Vietnam.vn",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "550b5304a935938d",
+      "title": "Resmi Gazete'de bugün: Yeni yönetmelikler ve EPDK kararları - Dosya Haber",
+      "category": "Enerji",
+      "source": "Dosya Haber",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0JERDRMQU0xd1dsZ3gydTJvd3hYM25IdUxQZ1kxU2RZV1BIbTVuOGYwXzdNUFJDS1prWFVnQmxJWkVhQlI3b2lVaXN5QVBNT3REMlVtR2VQSVlWYVgydWdETk5QdFo1dEdDY3ZMOXVrUFVPampPLXhWclJCcGktVG94aXI0ZWRWeFc2NTh1RU1JdzI3SVJGcTRMby1CUQ?oc=5",
+      "published": "2026-12-19T22:06:00+00:00",
+      "summary": "Resmi Gazete'de bugün: Yeni yönetmelikler ve EPDK kararları    Dosya Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ac1a3cde1e7af0cb",
+      "title": "Elektrik piyasasında dikkat çeken karar: Ödemeler nasıl hesaplanacak? - İmece Gazetesi",
+      "category": "Enerji",
+      "source": "İmece Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0xnWDctVmV5TUFfT2F2RElaRUhheG1QcW9TbEhwemxqalpYVmpRaEFWOWtpUG5xLWpPLU9lcVZvT2x4UTM2a2ZjRzhOYmxFMDNsZ3NKN1o0RXQ4b0hZaUNibU1xUC15aDRkN2E5OFpsREZvaWpkNWdvV1FMdkQyQ2xtQ1lXUHg1bWVTc2RxbXRUai1FYjlzcXlDRURWbW02WDZuRjVPdUVManZCV21zR3d3?oc=5",
+      "published": "2026-12-19T16:00:00+00:00",
+      "summary": "Elektrik piyasasında dikkat çeken karar: Ödemeler nasıl hesaplanacak?    İmece Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "610614c96d9037de",
+      "title": "Elektrik piyasasında yeni düzenleme! Ödeme sistemi değişti, süre 2028’e uzatıldı - İlke Kocaeli",
+      "category": "Enerji",
+      "source": "İlke Kocaeli",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXo0NTJvR0Q1SGNrX1d2V291aHpaZ1E5dXI5M3ljNWQtWlUtQWhEWkJsVXdOQkdMWVVQcjNaaHRvd2NmRnkweUw5X3hJM3B3WFF6Z3Q2YTRUYng5R0UxNzZBMlVVZlhlRlBOMm11ekVuXzdUWWZNbVBJNzVBa3IyZlRIU3BpZ3hpRXk1QlJERktiTWVmTTF5SHFVUS0yLXVIYW03RHJadjB0ZTJ4akhwdzEwQ29jazJwT0dvZw?oc=5",
+      "published": "2026-12-19T10:30:03+00:00",
+      "summary": "Elektrik piyasasında yeni düzenleme! Ödeme sistemi değişti, süre 2028’e uzatıldı    İlke Kocaeli",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "219268931e157e50",
       "title": "Tohumluk yönetmeliği değişti, ekim kuralları yenilendi - Anadolu Ekspres Gazetesi",
@@ -28,6 +83,18 @@
       "verified": false
     },
     {
+      "id": "856a7f248f804b76",
+      "title": "EPDK’dan Elektrik Piyasası İçin Yeni Düzenleme: Süre Uzatıldı - Sivas Haber Optimum",
+      "category": "Enerji",
+      "source": "Sivas Haber Optimum",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblNTYlVCbktvRVBkeHdrYl9OZ01paEZ3bjlZaXlmc2lQcExLWlh2Z1c4WWZSaWZ1S2pQYmh2ZlVSZjYya1ZtYmFnWU9KejN5TW5tTXY0TVFiS2JqbzgzU25EbndBc0tZTFJ3WXo1U3VobVgwV1lPeVNjQnpuWkM4SkY0LVh2c2pxWXdDMW02N0pkRWF5VmNWZmV2V1VvVk0x0gGmAUFVX3lxTE5PaXd4clNfS0dQVGQtbloyWmFsS3RXM255S2plTUR4ZEtHZXhNa0U2Q1d6U1JETTB0RzBSSWlxTGVHaEZ5c3JQMXRua2ppa0ktQ2hyVVF5ak81OF85S0pyTkxYR3FPUWR6M1ltY2xfWEZvc3FZTEFja3oyOGhvYkVJb0NxSDVOb2JDXzAwQU11Vk1fNGtfdTlMb0NUX0ctdXFJNy15T1E?oc=5",
+      "published": "2026-12-19T07:09:00+00:00",
+      "summary": "EPDK’dan Elektrik Piyasası İçin Yeni Düzenleme: Süre Uzatıldı    Sivas Haber Optimum",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "4f59e3cde5f73f60",
       "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
       "category": "Veri Merkezleri",
@@ -47,6 +114,18 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzVGYmp0dVIzSkUwbkxFUnFoQ3htWFRxa2hVbnEyU3FGTDJvRVdYVmM2bDluZGtJVEpCQ2hCQncweGlFZmU2VlVjYzlOSDFWenFZNDJwd096WmxRNnRWS1JBLUFpV2hrTGt6TS1tdktlWWNnOUJIWWlDR0xyS3pXNFVB?oc=5",
       "published": "2026-12-19T05:57:00+00:00",
       "summary": "EPDK'den yan hizmet ödemelerine yeni düzenleme    24 Saat Gazetesi Ankara",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7653459579c73621",
+      "title": "EPDK'den yan hizmet ödemelerine düzenleme: Uygulama süresi uzatıldı - 24 Saat Gazetesi Ankara",
+      "category": "Enerji",
+      "source": "24 Saat Gazetesi Ankara",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzVGYmp0dVIzSkUwbkxFUnFoQ3htWFRxa2hVbnEyU3FGTDJvRVdYVmM2bDluZGtJVEpCQ2hCQncweGlFZmU2VlVjYzlOSDFWenFZNDJwd096WmxRNnRWS1JBLUFpV2hrTGt6TS1tdktlWWNnOUJIWWlDR0xyS3pXNFVB?oc=5",
+      "published": "2026-12-19T05:57:00+00:00",
+      "summary": "EPDK'den yan hizmet ödemelerine düzenleme: Uygulama süresi uzatıldı    24 Saat Gazetesi Ankara",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1087,6 +1166,18 @@
           "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
         }
       ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7d485ef5adc2179b",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ1pfYll5bWNYYjV2LWlhR2JZbkk1bUJVUWphZE1obFJoUGE2Q3Rxc2NVbnZPanRONFd4cE51UDZPbzN3bk9JZHY3bjZkeVBZUEZKVm4wSnUtV2ZSd2xoN3lmYmtlTC1YeXhtRHZHNVR2RElPeXREeFpDVnB5RFV1V2hjU29zYVptMHo4Um1taVlGTGlzckRWbF9zQnEzMmc5bHZUQTFXZlllQXBXSllxRE04Y2F2T0FUY2xyTXVB?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
     },
@@ -4370,90 +4461,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEQwOVRaU0VOdndDMUI0MVVwQVlxS2JlNjVvZjJaVWNMa1dWcW9FVVQ1TVlIZU9jaGhHUHNlaUt4UVpib0hSLWlWeXJDUXplQzFuMmktMENtMXgxYjhTTTZza2Y1cmNxam5RVFNIc05XQzdQOWhyaVdNMFpKQXR4QVN4c09USUIzYnlIQnFTLUEtRE9WWTRiMkg1SWpDVnZabFBsV0JSalNVelJHdEVkc3JLSWQ0TmxEZC0zTHctSGg?oc=5",
       "published": "2026-11-09T13:36:32+00:00",
       "summary": "Veri merkezlerinde hedef 10 milyar dolar, şirketler yatırımlarında gaza bastı    Ekonomim",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "17e9408a4e09a0f9",
-      "title": "Yapay zekâ yarışı, altyapı darboğazlarını aşmak için veriliyor. - Vietnam.vn",
-      "category": "Veri Merkezleri",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBMWnpLbEVSdDF1MWs4dElNV29QTnB5b0JZV2ZSSnBWUW1JSnpUWklvaTVJY2FuaDlIVl9SdmRFcktoYWdFTHFoeEJNNXotVlkzVy1mMEJCQ18tMkhaaFNZQjlRUXcwek9pYjRzTkxZaFNVUGFIaDQ0?oc=5",
-      "published": "2026-11-09T12:59:04+00:00",
-      "summary": "Yapay zekâ yarışı, altyapı darboğazlarını aşmak için veriliyor.    Vietnam.vn",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "15a56c90dbe75867",
-      "title": "İNDİRİM VAADİ FATURAYI ŞİŞİRİR Mİ? - BARTIN HALK GAZETESİ",
-      "category": "Meslek Odaları",
-      "source": "BARTIN HALK GAZETESİ",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUUM3MU0wdTZHVWQxNVpLazBISEtHUkZtVnptRDF0d3dUZlZBMk4zSnd4WFpyTmdXNjNvV2wtc1pFZ0s2bDF6dVZGNmxld2JXdl92d0hWRWI2VzNBNmlzTDc4a3pZdjVsUzEyNUpra1VXSXIwUVBTbVo4cU9jLXk1Nm5VQQ?oc=5",
-      "published": "2026-11-09T11:00:29+00:00",
-      "summary": "İNDİRİM VAADİ FATURAYI ŞİŞİRİR Mİ?    BARTIN HALK GAZETESİ",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4b4cd16541f4a07b",
-      "title": "Elektrik faturasında indirim tuzağı: Faturanız yüzde 25 artabilir - YatırımX",
-      "category": "Meslek Odaları",
-      "source": "YatırımX",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMjVkUXFKVWhfeFZMM2pxcTFPSmVfTEpVVXpYS1Y0QV9RY2tXcXY5akJjYnlfekMtZVVDRUhHc2Mwek9QWjd2NVpJeXZoVWJjNFpRcHFaNHZnNVV1ZjJtbVozQ09TTUlUeFVKZWFrOGhKVC1qbWxUY3lKTDBnQkFldVZNaW9HM21qRGRiMnZ1bC1qN2c4dUVhcE1abExzaXFfTTBtckE3bmZhQQ?oc=5",
-      "published": "2026-11-09T09:27:38+00:00",
-      "summary": "Elektrik faturasında indirim tuzağı: Faturanız yüzde 25 artabilir    YatırımX",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "f2c4da1877b22eb0",
-      "title": "Anthropic'ten 3,4 Milyar Dolarlık Enerji Yatırımı - Finans Hattı",
-      "category": "Veri Merkezleri",
-      "source": "Finans Hattı",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOalU1Slc1Nnp5eUVDTVQtMXIwSlZrcDZ1NWVYSWxRWk1GdU0yVlp0U2E5MXgtR28xOWZ4SnJ1S0NNU05xSzY2Wkhjai1WMm41MUg1X0VYMm9Nd1FrS2tvYXQycmlSUjR3ejZjOGF4RE1UVEN3OTNHaVFyeTg3R0M2cndlTE80VWFpWGRxVmZfakdyaEk?oc=5",
-      "published": "2026-11-09T08:00:00+00:00",
-      "summary": "Anthropic'ten 3,4 Milyar Dolarlık Enerji Yatırımı    Finans Hattı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "010cec339cb80f7f",
-      "title": "'Vatandaşın kendi elektriğini üretmesi kolaylaştırılmalı' - Ekonomi Gazetesi",
-      "category": "Meslek Odaları",
-      "source": "Ekonomi Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOXRBRzhMYXM3TnFpWnJfSDhIRk1FNUc2LXNBbmlCMGl0c21BVmE0MnIwcHljcXA3Q1FoemFOLUxGSXNXdjJ3UlVPM3FOMTlqRHN0Smk2MnBzQzlvelpTMS1FaHNyR1F1UGFWVWM5UVJXZWpwdFJ6R3ZCVkJaNEp2VVVIOTJaTkM2UW9JbWc5VFQ0OUE5bjJuQmVBcVZnM3lfOWlUZQ?oc=5",
-      "published": "2026-11-09T07:59:21+00:00",
-      "summary": "'Vatandaşın kendi elektriğini üretmesi kolaylaştırılmalı'    Ekonomi Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "422f70568050ff9e",
-      "title": "Yapay zekâyı yavaşlatmak enflasyonu artırabilir mi? - Bloomberght",
-      "category": "Veri Merkezleri",
-      "source": "Bloomberght",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1lsMFBqN2lHRUR6QjNRTHNNbEllYll0TV9DZUVyOVpWc201R1pDNW1MdGxJYW53Mkt5OUU5LUxMMHhWRHFxa3hoNTNsdEVMVmFtalhYM180bGYzZ09VTXBDa3o1SVNLOWFOcGdaVlN0UUVjVVF6a0gzbzMzZmVEQThjaGx1UENwUlB4VHJqbXBxdHpVWTdFQUN2X09pZ0FfQ2pjM29nbw?oc=5",
-      "published": "2026-11-09T07:18:15+00:00",
-      "summary": "Yapay zekâyı yavaşlatmak enflasyonu artırabilir mi?    Bloomberght",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "3897d75b782417b3",
-      "title": "COP31 devam ediyor: Yapay zekanın elektriğe olan susuzluğu ve yeşil enerji sorunu. - Vietnam.vn",
-      "category": "Veri Merkezleri",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa0NpcUtkdXlOT1N0ZnFyckt0T0FxTDNPWk9MMTFDTjllQkpxT3FENHMzbHRYS2NFVDlkSS1WNHBILUZ0aUtEX0NydXpkVXdTNDBSZGlIdlBkTWkzV1ZqYkZmcU9vOTVBWlM3elQ4T1QwR3RQZlB1N1dQVW9JNW1Uc29MZlVyTjBLTGNkdHg4OXNGM0drcEk5Sw?oc=5",
-      "published": "2026-11-09T05:39:17+00:00",
-      "summary": "COP31 devam ediyor: Yapay zekanın elektriğe olan susuzluğu ve yeşil enerji sorunu.    Vietnam.vn",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
