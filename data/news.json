@@ -1,10 +1,119 @@
 {
-  "last_checked": "2026-12-20T10:31:12.145673+00:00",
-  "new_items": 7,
-  "errors": [
-    "Mevzuat: HTTPError: HTTP Error 429: Too Many Requests"
-  ],
+  "last_checked": "2026-12-21T12:30:56.212757+00:00",
+  "new_items": 13,
+  "errors": [],
   "items": [
+    {
+      "id": "8f7897332940f2c9",
+      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
+      "category": "Veri Merkezleri",
+      "source": "Yatırımlar Dergisi",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOOFNjUENPcUNqb3otdHd6cWhEN1hnek5NTzIwVWFrX1ZiMUNyZXNRdm54M19BWFF5WDR1TUdES0NUVFRrU3psX2FScVZKRmdsZEFTSmFmalBXbzRISFN5WFdyMmw0NlZOT3ZLckFVOUtTSjdyOWhqcXRNUVdYaWtkQkltd01TRnc1V29za3NTbDZTX1dTakdhLVBMMEZjdnA5ZHVSMXdlR3pZRHJ2aVVFYlpKd0RSa0FMQVV6eV9YY0JDOTI1OTJWcjFKUjRoT1lsREVwX3EyRGg0MWFpRVNrajdoRmhXblZtbTY1RVhub3o1WGhI?oc=5",
+      "published": "2026-12-21T07:24:50+00:00",
+      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "a6688105c57c392f",
+      "title": "Borsada haftanın ilk günü hareketli başladı: Milyarlık sözleşmeler KAP'a düştü - CNBC-e",
+      "category": "Veri Merkezleri",
+      "source": "CNBC-e",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelYzZzAwa0c0cTJUY1ZvNmJIRWRmYm9zZ1VvajNqSWpqMWZoTGJCc21EMno5UzVadzhpclRaRVZ6OUtFZ2NBU2Y0WkQ1UjFwQ1ZfcXFIcjZMSG01Ul9xSnhQRzMyalJvdUJocW13TGU2bDZQNkJzTS1zUnFOVUN2SVdIbzllNWRnVm9sXzBzdVJaMVVSNkt3Ykk3UFNQYlFaR2tkNU1VMkV4cDdLMXQyZg?oc=5",
+      "published": "2026-12-21T07:05:00+00:00",
+      "summary": "Borsada haftanın ilk günü hareketli başladı: Milyarlık sözleşmeler KAP'a düştü    CNBC-e",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "25ff3426b1abc6a2",
+      "title": "MİA Teknoloji'den ABD'li şirketle veri merkezi yatırımı için anlaşma - Foreks.com",
+      "category": "Veri Merkezleri",
+      "source": "Foreks.com",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPa2lta013eEpTNlJ4OHFnUGxQVFFEUm9hZG9GMy03aTZZWXFzWGNPb1RGZGFmYWl1My1seXlnVWNJaVgzNHh0SHlaNFVMNXFtUE1sQnVQU280MjN0VURvcDZCOXJyUUsyWUFUcUJkMk9mbE9KaVBJcDh3bzlTMFlHeUJad0VXM1lRMUdOY1VFS01mX3dmY0ZiZ3JZX2Fsdl9TOVVCbHVDS0YtVzVJVmQ0aE1RQkU5bVpiX1NsLU1LVWUzaEZzeXZkVXVzX0oya1RFV1ZkOFYyMWMtUWNPb0NTa1E5SQ?oc=5",
+      "published": "2026-12-21T06:53:38+00:00",
+      "summary": "MİA Teknoloji'den ABD'li şirketle veri merkezi yatırımı için anlaşma    Foreks.com",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "6b4fe58d61022913",
+      "title": "MİA Teknoloji, Tripy’nin veri merkezi anlaşmasını duyurdu - Borsa Gundem",
+      "category": "Veri Merkezleri",
+      "source": "Borsa Gundem",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMG9ja0N3UDBrV0lHR2VYMUVVV0ZaVDhrZ0xxeWtwUUdyWXlnODZqM3dtT2Q0X2lYZC16OUpHX0p2M3Nxb1BmazZsNEZPNnlaLWtNZkV2TWtPNVpxaGFvUFUxdGprOW52TkNPalpuTGJWNmNaMWlPTktGa0s2TTFHLXNUMUlTX0xtcnRmWkpDWQ?oc=5",
+      "published": "2026-12-21T06:43:00+00:00",
+      "summary": "MİA Teknoloji, Tripy’nin veri merkezi anlaşmasını duyurdu    Borsa Gundem",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "13d0714471920e9e",
+      "title": "Osmaniye’de Depreme Dayanıklı Çelik Yapılarda Yeni Kriterler - Akdeniz Gazetesi",
+      "category": "Mevzuat",
+      "source": "Akdeniz Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTEl4Z2k0dDR5MUNQVWxTMFRLOTEwRi02RlVMaDhENHZDR0VjSzA4VlZLbHNWRFBnVF91RkROQ1VKWXpWa2NuUll1SGFjbEpoZFZkOXpTVGw2UzIxN1djNXNEM3N6bHRPaFVPM0hEalVFTG9sWHZvTV9wNUZqMzlmNHNBZVJoNGMtXzFyaWZUN25vcUlvRWc?oc=5",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "Osmaniye’de Depreme Dayanıklı Çelik Yapılarda Yeni Kriterler    Akdeniz Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "939d22f2bb0a0101",
+      "title": "Dan Tri gazetesinin düzenlediği Yapay Zeka, Veri Merkezi ve Enerji çalıştayında neler olacak? - Vietnam.vn",
+      "category": "Veri Merkezleri",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcjg2eVpVdmlHLXNoVzFYcEsyWmVDQlc1QUZ1b25ZMm9tYjZpYXlMc2dtaEV6aERCSkJrUG5xc2htMC1PWE5iZW5Za0xkcjdjTk5uQU5NbEFzdHhXbUtyVjZpU3RyQlF2azlGVkFFMTJZUTZKdTd0WkM3Ni10WDhFV1RiOHFMM1Rsc2RralhGc3NnZVBOeDNn?oc=5",
+      "published": "2026-12-21T03:52:07+00:00",
+      "summary": "Dan Tri gazetesinin düzenlediği Yapay Zeka, Veri Merkezi ve Enerji çalıştayında neler olacak?    Vietnam.vn",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "b70a308b046c87fc",
+      "title": "EPDK'dan Elektrik Piyasasında Yeni Düzenleme: Elektrik Tüketiminde Esnek Yönetim Dönemi - Doğayı Dinle",
+      "category": "Enerji",
+      "source": "Doğayı Dinle",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWmp3akpxUHVoUnhDVUpNSTA3VUk2S3Z0OW1kTjdFVjliX2tfOEgxbWVMa1pORjd1alhacDhVLWJIbzFTOEdrbmlzZnNiZWt6dGdhcjVGTkRTVXdtTDM4cjNEYU9ZQ1l6OUxHQnptVkFzY0s4alctUEVWdzg0MC1zb3lRa3BfbUpVOVQtbExmSThsSmxEWmUya1I0QmFScVJfaVZkd2FDNk1HOWhHOGdpMTNJNEpxWWI0cHFRelZXR2NwX1Ez?oc=5",
+      "published": "2026-12-20T11:45:34+00:00",
+      "summary": "EPDK'dan Elektrik Piyasasında Yeni Düzenleme: Elektrik Tüketiminde Esnek Yönetim Dönemi    Doğayı Dinle",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "0aa84397b35e74c5",
+      "title": "Hafif çelik binalarda Yönetmelik 1 yıl ileri alındı - Sakarya’dan Haber",
+      "category": "Mevzuat",
+      "source": "Sakarya’dan Haber",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSkw2YV9zS3oxbExEaVBGTVFnWm5FVVlmQzY1Mm1tY0ZBRXNJWWJaTkFDYXpabXBEUWxMek0yNWRid01xUjZWWVpsSk1vcnBCTUJJU3NKRXRJdUhvVjkwcHE4N2MxVlg2bmtPemY3STFVeUo0OVlKUjdlMncxVmJQdzhTeHhXQlA1R2s1TVFNYkF4RmMzNV9zbHh6QUZSRGFhZHZSOVpn0gGrAUFVX3lxTE9wR1ZwWVVYMDZVT2tmTnEzcm94cjFVeHBicVpmN2t6ZEZPdG9Qb053a1Z2XzV3Vy1xc2JXbWkwT0VFX2tsWks0T2dIMjl1NUtCZVBoQ0FncUk5bVAwNXZlTkZKbjY5M1Y0M2RGVG52c0FCTmR2SUVRZEVUb3V5MmNLcE1DVmFiR3pHdWJQcEczU2QtQjdQc1QtSWMxdGttYXk3SHQzRmJBLTE4dw?oc=5",
+      "published": "2026-12-20T10:36:33+00:00",
+      "summary": "Hafif çelik binalarda Yönetmelik 1 yıl ileri alındı    Sakarya’dan Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "2acd58e8d416c438",
       "title": "Yapay Zeka, Veri Merkezi ve Enerji Çalıştayı: Çift Haneli Büyüme için Altyapı - Vietnam.vn",
@@ -35,6 +144,18 @@
       "verified": false
     },
     {
+      "id": "964cf17bd582f749",
+      "title": "Taksi, minibüs ve otobüs sahiplerine önemli haber! Yeni tarihler açıklandı - Aydın Ses Gazetesi",
+      "category": "Mevzuat",
+      "source": "Aydın Ses Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOR3FxR3ROdi1kMHB4MGF2eEx1NFRTem9QRXRUN00zWjdZQjhhYWZfc1VMYnllUFVac0N5SWlvSjdpN0lvbEZrQ2xxNU1NQVgzNDNWQ3RlZF9zeFR6dFBPM0dPRFhjOXdjY3h6U05vamxlbXhsU3dkaTNNOC1WT3AwQ2Vxa3ZDNC1XRkNuVjJtaUt6ZUZaa2QxaHZ5UThMWFpjZXRISlpR?oc=5",
+      "published": "2026-12-19T20:27:00+00:00",
+      "summary": "Taksi, minibüs ve otobüs sahiplerine önemli haber! Yeni tarihler açıklandı    Aydın Ses Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "ac1a3cde1e7af0cb",
       "title": "Elektrik piyasasında dikkat çeken karar: Ödemeler nasıl hesaplanacak? - İmece Gazetesi",
       "category": "Enerji",
@@ -42,6 +163,18 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0xnWDctVmV5TUFfT2F2RElaRUhheG1QcW9TbEhwemxqalpYVmpRaEFWOWtpUG5xLWpPLU9lcVZvT2x4UTM2a2ZjRzhOYmxFMDNsZ3NKN1o0RXQ4b0hZaUNibU1xUC15aDRkN2E5OFpsREZvaWpkNWdvV1FMdkQyQ2xtQ1lXUHg1bWVTc2RxbXRUai1FYjlzcXlDRURWbW02WDZuRjVPdUVManZCV21zR3d3?oc=5",
       "published": "2026-12-19T16:00:00+00:00",
       "summary": "Elektrik piyasasında dikkat çeken karar: Ödemeler nasıl hesaplanacak?    İmece Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "a5ac7fd604c0480e",
+      "title": "EPDK’dan Elektrikte Yeni Düzenleme! Kimler Ödeme Alabilecek? - Besni Ekspres",
+      "category": "Enerji",
+      "source": "Besni Ekspres",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORE1ULU1FcTFXWms2dkRZbzdQNGZmOElXbjJpT05rRnNuQUhjVlctZjJKZjl3a3ZQQ0RkTkota3VaNkdYYjR1ZG9hNV9TLXBRTElxNnIxbkJlNG1PWDQxbUsyTDJNNzhud1l1aGZzQzFUYnZseHIwMUNZZ3o1NEtvSmd0OUxCaVRKdkdfRjZOSlVVdlVnR0HSAZ4BQVVfeXFMTURGNzRRN0p6TUw0aEdTd2F6ZXVYblhPTGotSUhKQVcwV3lWQmxXM19IajhKRHBMUE5lQVFZTGJyZWd2cTRTVEpjcEVMbzNwYU11akFnWnJpZ2NMbU4tbWdQMHBteWxqTXJVbHhqRFBzZnBaTkRaaXc1Z002UUpieTFHdU84Q0lEOU1IVFNjU1hHTkpXMWFWNEVYNmI1TGc?oc=5",
+      "published": "2026-12-19T13:18:10+00:00",
+      "summary": "EPDK’dan Elektrikte Yeni Düzenleme! Kimler Ödeme Alabilecek?    Besni Ekspres",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -234,6 +367,18 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXVMYXhwX3ZQMzJMaGg2dXRCQjA2SW1VSndnYlBXRkMwYVVYSW5pLXE3X0V3YVZndUNTbE5DVWdtdm5mbzlXOHVmaHlpcTB6cXU1blVaM2Y0OHlELXdvRzVzZ0VUQkNRUmRPZnR1NHRJZ0ZkLXRXU3ZKR3RmMlEyaDFiWk5ScDdYXzNmbUdKbDZCQURsT1o2UGNFTm92Yl84ZlNPeWtZVkp3U3FQNXFYdQ?oc=5",
       "published": "2026-12-18T20:59:59+00:00",
       "summary": "Resmî Gazete'de yayımlandı: İnşaattan enerjiye, ulaşımdan medyaya yeni düzenlemeler    EKOTÜRK",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "fb5707a436a69814",
+      "title": "Turhan Çömez'den \"16 Eylül akşamı\" iddiası: 'Bavul bavul para taşındı!' - Gazete Pencere",
+      "category": "Mevzuat",
+      "source": "Gazete Pencere",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU2hZdnZXUGFSaENoM2hWN1NNNExId25QN3VTN3AycGFIaXR5NERXOHd6bjZhZDJnNTJTX1dVM0NJRldoVlROaWd6WGtaa19iMTFOeWVtNFNZVU9kRnFZRjNCM3Y4OWVqTGhsYi1RYTRvR3BIMVY5ZGFsdVMzMWVrM0V3UkFVSTczc3AwekZWM1BqcmNmNHBYOTNZcjllRHNXd284UGl6TjVlMDR4Z3c?oc=5",
+      "published": "2026-12-18T17:51:50+00:00",
+      "summary": "Turhan Çömez'den \"16 Eylül akşamı\" iddiası: 'Bavul bavul para taşındı!'    Gazete Pencere",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -458,6 +603,18 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPalhINFB3NVN1VENwUWd4WGxXZUNxTkhyZTRkcFRDaVpRcjA5b1BsbXB2cE5JR213S3hSMzV4RlZOVXMwYndpd2I5Vko0VXluN0pfdGhxS2hXLU5Lc3FjMDd4U3VQaU5tZnlINzJzcmNFYTN1NXFXTGxib2NBUVYxd3BOUl9oNjZnaDNwWjF5NFJ5QWRWNUUzVg?oc=5",
       "published": "2026-12-15T19:47:09+00:00",
       "summary": "Calcore, Yapay Zeka Veri Merkezleri İçin 31 Milyon Avro Fon Aldı    N24",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "cc53a449c1118029",
+      "title": "Oracle bilançosu beklentileri aştı: Yapay zekâ yatırımları, borç yükü ve geleceğe yönelik beklentiler - Midas",
+      "category": "Veri Merkezleri",
+      "source": "Midas",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWVZ4dk13RlVscG5jVmliX1pERFRaMUN1RmZGMkVlTVJYV0x3enpnR1AzOHlPNm41dkswM0tvb0NtY3hvSnhFUy14dUZkNGI1TzBQRFRXbjNlQVJ0N2w3R1owSkZPdWVGUGFGZk1Gd0VWMThGMERyUmZRbloyVmJaLXdyS1ZpOTlOM1dnMWdUdHc5enZQdVd5NEwwcWF5d1JsdGloTHV0YzF2WU1tZlRQeUJVZ1p1YzdEY0p0LWR6TnlEZS1JMzRmcTBuTFRiZVBsLVRiVGZLWUgyZEF0LXhhU2FZbFNuQQ?oc=5",
+      "published": "2026-12-15T14:23:22+00:00",
+      "summary": "Oracle bilançosu beklentileri aştı: Yapay zekâ yatırımları, borç yükü ve geleceğe yönelik beklentiler    Midas",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1071,6 +1228,18 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSE16X0oxdU9DM2hsaWFSeEQtMDVPeXVZUUtacG45cmp6bkpsRjBNR05BUVNfbVVTTzBzOTFHNVVHX1FyNTFtZFlJU3VUNnhkVGNpRVVBR2ZTbW9TTTVvSFhuS1dYbEtueG5OcUZjYlU1TnF2UFh4OW9hbnVZS2ZNQkxfc2J6U2dJMFA1eldWS3Q5TE5kb2NfajBBVjJkRjFPVFZUWnR6XzBzTzh1VXNld1NhamRtUzFubmUwaXI0elZSQXJBQkRPeTJmRnFObFdLQWVFMldzcnRvM2NOVkQwWW1Qd3E?oc=5",
       "published": "2026-12-08T14:08:39+00:00",
       "summary": "Ekonomist Sertaç Ekeke foreks.com için yazdı: 2027'nin kritik virajları    Foreks.com",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "2487b54781d9d25b",
+      "title": "Kore basını Türkiye'de yeni fırsat gördü - Patronlar Dünyası",
+      "category": "Veri Merkezleri",
+      "source": "Patronlar Dünyası",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQUm5OblBjdk5ZMmh5bHZpZDlPcFk2dTZrXzU2N3FfektJSGhscGZsZFJ3YU9STWg1ZHNJbEtzVWxkck5pRUxMdUJxU3hsY3FsUzg3Qjg3Q1FfUWxmZnFuajA3ckVBLWVMbTZHZE9sOGJ3UFlscTdrT3hNQ1dMVVBMb0kxOU96bEFmSlhYRVUxTVNwOGsxdUxWZWxlTGppSjFEaFVNdmY1ZW9EV0lBYlhDc0dadUtUV0tzOTN5cUtmenFXUWJKcDhGY2lhVVZLcnV0cjNRakRldmNoX0o4VXZFZkp5ZHlDTlp5NTBLMzZ5QVNJWWVmd01LMnBOMWZwUQ?oc=5",
+      "published": "2026-12-08T13:37:21+00:00",
+      "summary": "Kore basını Türkiye'de yeni fırsat gördü    Patronlar Dünyası",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4290,177 +4459,6 @@
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUkRReUdWeHoyY25XVWFzWXktOUxsTXpYVk8xM0pqZ3VBUktUSUVOZ19mamczaWRyNWFUNmItSFVMOWJtb1JCbUUtSEp4MnlrSlhyaHpZckZuU1RSNi1UdGx2N1hHWndVRHZjcmVJV0RsOFhhZ2NRdGk4bzRjSWptdlhEVVRkTGZWekJJLTZyOGZkRHBVaHluTlhVcjQ4RW1KTkUwQ0NWWFlDUW9KaERVcngwZmlVRmFvbXZ4OFNkenZKd1R2VHl0RnNPWi1tMlFBUlVJ?oc=5",
       "published": "2026-11-10T15:07:00+00:00",
       "summary": "EMO Antalya'dan COP31’de ‘enerji yoksulluğu’ uyarısı! ‘Yurttaş faturasını ödeyemez hale gelecek’    Akdeniz Gerçek",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "8cf2ace7a9272859",
-      "title": "Elektrik Faturası 1.923 TL’ye Çıkabilir! 14 Günlük Cayma Hakkına Dikkat - Yeşil Afşin Gazetesi",
-      "category": "Meslek Odaları",
-      "source": "Yeşil Afşin Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbWNWM1hqaEtjSlQ0eE1IZ1pLU2ZLdzVFTm1PU2F0cEFuZzJqN1ctY2lVWHM1VnhlLXE1a3FHTDhFY1VvV0s1eXEzTTZOU3ZUX1BUZ3VrV0tiay0wS0RhSkx5TE43eEpXTlpBblYzbTdTZF96RWR3TzV1UDR4VmZjMDRJWW5VVk9uaURYZm5hOXo5ejNPZmtDeWFkaw?oc=5",
-      "published": "2026-11-10T13:41:00+00:00",
-      "summary": "Elektrik Faturası 1.923 TL’ye Çıkabilir! 14 Günlük Cayma Hakkına Dikkat    Yeşil Afşin Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "7081aa85a688dec1",
-      "title": "Elektrik Mühendisleri Odası uyardı Yüzde 15 indirim tuzağı var - Malatya Net Haber",
-      "category": "Meslek Odaları",
-      "source": "Malatya Net Haber",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVlJyOTl3Mm4waHhnTTY0dXJlN2tHVnpxRmtwSTlkM0dfaVFLYldmd1lKM2gtXzNaMXMwVXhQWlJDS2stQWZIdTJOdUFBQUR0TjRJR3FtckhHbWV0MFpsTjJWQTRXNy00SkhtdW55UElXeTliVDZaQWxKZlFzTFd4YjZCbVBlZ3UzOWs1N1ZyWThkNVpvWlZZVjhSVWlpMFhReXZreUVINkw?oc=5",
-      "published": "2026-11-10T09:53:57+00:00",
-      "summary": "Elektrik Mühendisleri Odası uyardı Yüzde 15 indirim tuzağı var    Malatya Net Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "71913d825e53e5c1",
-      "title": "SpaceX, 24 milyar dolara doğal gaz santrali ve veri merkezi kuracak - DonanımHaber",
-      "category": "Veri Merkezleri",
-      "source": "DonanımHaber",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQaHFkMTItdlN2MGxxbUZDYWExR19CaS1XWERJaEtUd1RRUTdKclluTXlYZFYyX01fUEJqTVR2MEhycGtyR0dZSmc0U0hwNUtHcWdWaklld1JxeHVCV3A1T0hjZWJGWEt1MmRYRm9wYS04STZTLXllTzI1WVR2NTJjZ1A3Q09kZmRwR2RfSkdzSkJwM3lGZzh5Tjh3?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "summary": "SpaceX, 24 milyar dolara doğal gaz santrali ve veri merkezi kuracak    DonanımHaber",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "a4e3ea433b89ec2c",
-      "title": "Elektrik faturalarında yeni sözleşme tehlikesi - Gaziantep27 Gazetesi",
-      "category": "Meslek Odaları",
-      "source": "Gaziantep27 Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KVDc3OERhTnY4aHNNdnVqbXdrNXc5M1FrOXNYQkNBS0R4RkZpYkJHVW1Gc05WWVdOaXNFMGFJaGhLZWFISHF2clVqREczZE5GcFlUU2laSXBZMVRuTlQwUmZYNmNpTS0yTEtlVjQyVDlqczhydUxPdVVrR1AzVW8?oc=5",
-      "published": "2026-11-10T07:51:00+00:00",
-      "summary": "Elektrik faturalarında yeni sözleşme tehlikesi    Gaziantep27 Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "3ded7c8e9d4dbc47",
-      "title": "Elektrik faturasında yüzde 15 indirim tuzağı! İmza atan daha fazla ödeyebilir... - Bursada Bugün",
-      "category": "Meslek Odaları",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU41eGRkUTNnRlAtSjdFMzJnc210aWFRblhkbjJ2REtHVU1pWUVVc1Q1ME5hRDRaOG83QUFNdkNUOTRzQjFYNTRmSnNjRmNfMHFfZEhhbURQaUZfQURSeExqSGY3TnE2VVBxTGpMT19Ud0ppOFloUHQyMlRZbUxRWjdpMTRNU0h5UkdwN05LWWRuclBGUG9HdDZvTEhLUzJScUxVRHE4bDEyemdwY01KSkt1SHF2TmZuaTRmbGx3TDNucGJC0gHEAUFVX3lxTE5NTjV4ZGRRM2dGUC1KN0UzMmdzbXRpYVFuWGRuMnZES0dVTWlZRVVzVDUwTmFENFo4bzdBQU12Q1Q5NHNCMVg1NGZKc2NGY18wcV9kSGFtRFBpRl9BRFJ4TGpIZjdOcTZVUHFMakxPX1R3Smk4WWhQdDIyVFltTFFaN2kxNE1TSHlSR3A3TktZZG5yUEZQb0d0Nm9MSEtTMlJxTFVEcThsMTJ6Z3BjTUpKS3VIcXZOZm5pNGZsbHdMM25wYkI?oc=5",
-      "published": "2026-11-10T07:15:17+00:00",
-      "summary": "Elektrik faturasında yüzde 15 indirim tuzağı! İmza atan daha fazla ödeyebilir...    Bursada Bugün",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "b7c94ba968d69743",
-      "title": "Elektrik faturasında yüzde 15 indirim tuzağı! İmza atan daha fazla ödeyebilir... - Bursada Bugün",
-      "category": "Meslek Odaları",
-      "source": "Bursada Bugün",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTzk3aDBsMnp5WVlETHVZNnJQNWF0UUFfRmFzZXlWLTJlR0NHSHozZVZmWjN4X2V1SEEzT3EyenZ5OTM5OENYT0NSN2phX3M3Y295ODFwM3AxeGhPUF9FOGJUbWxGUWEtS3ROUExOelFjZVloTjloNjF2T2g4UVo4enYzMTkwZVMyU3gzaGlLQmN3SWR6X2VFdWdwMExCclR4Q0xzRWJ5TjJGTUdMMGI4Z1FRR0xJYnQxZUdTS1lmZ19jQdIBxAFBVV95cUxOTU41eGRkUTNnRlAtSjdFMzJnc210aWFRblhkbjJ2REtHVU1pWUVVc1Q1ME5hRDRaOG83QUFNdkNUOTRzQjFYNTRmSnNjRmNfMHFfZEhhbURQaUZfQURSeExqSGY3TnE2VVBxTGpMT19Ud0ppOFloUHQyMlRZbUxRWjdpMTRNU0h5UkdwN05LWWRuclBGUG9HdDZvTEhLUzJScUxVRHE4bDEyemdwY01KSkt1SHF2TmZuaTRmbGx3TDNucGJC?oc=5",
-      "published": "2026-11-10T07:15:00+00:00",
-      "summary": "Elektrik faturasında yüzde 15 indirim tuzağı! İmza atan daha fazla ödeyebilir...    Bursada Bugün",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "b43632ea50d17da0",
-      "title": "Vatansever: COP31’de Türkiye İçin Beş Kritik Dosya Öne Çıkıyor - KLASS Magazin",
-      "category": "Veri Merkezleri",
-      "source": "KLASS Magazin",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWklRSVNLTGVQU3pKa2ZkWGVsTGJpNGNDZWY5VzVZMnh3TGVqME1lbWF3Z3IzMWtpMnVmZjZTR2RmU0JJM1dZZFB3WkxfS2hiYld5OEd1NHZzdnJoNmtRVE9SUXlfdVhqRXktazA4dnVoNmRNN245NHJ4Ym41alc1VzlJVjRxd3dVM042VHpPT05JYXc?oc=5",
-      "published": "2026-11-10T06:43:25+00:00",
-      "summary": "Vatansever: COP31’de Türkiye İçin Beş Kritik Dosya Öne Çıkıyor    KLASS Magazin",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "6d80eb85d24deee3",
-      "title": "KYK yurtlarında yeni kurallar Resmî Gazete'de yayımlandı - Haber Ege",
-      "category": "Mevzuat",
-      "source": "Haber Ege",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNkVXU0h6QmFyejVjYTlaTTVFNkdhS3BWdHcyRXdMdTd1MktBeDF3X1huQk9LOEZUSkJ2UU1Ebk1scjVLbHJoMnU1dmJZb3hDeDItZ0hmUjd6a0lzT3lrUjQyNXhVdWZJNDNZa1ViZjZiRXh6eDM4eVJEaWRfeXp4cjh0NGozVGloREVkLXN3RnJwSzJV?oc=5",
-      "published": "2026-11-10T06:42:30+00:00",
-      "summary": "KYK yurtlarında yeni kurallar Resmî Gazete'de yayımlandı    Haber Ege",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "7f7d78f86a447d14",
-      "title": "Dev açık sonrası bakanlar harekete geçti: Çinli şirketlere yatırım çağrısı - Notbir",
-      "category": "Veri Merkezleri",
-      "source": "Notbir",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaGhheHltcFh2aFk0a09QQ0swaHNOamNVbElUSnJRSzdFLTJyQ0pieTFvUlp2NkhtVXB6ckNNbWFvMF9yR3RWc1pZZWtINGNxSXNnbEdxRl8teTdidXR6U3hQa3BHdXFQOWhpVTRUV0syYUhxUFVIUVJYZXR0UzJtRnVYcDdpX2JVZlZwZ1o2cUxvcFp0S0tFbHBqOTVQQklnRTZ0MkpB?oc=5",
-      "published": "2026-11-10T04:25:35+00:00",
-      "summary": "Dev açık sonrası bakanlar harekete geçti: Çinli şirketlere yatırım çağrısı    Notbir",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4c4d8babe566d844",
-      "title": "Bakan Bayraktar: Mersin’de, Türkiye’nin en büyük veri merkezi hedefleniyor - Dünya Gazetesi",
-      "category": "Veri Merkezleri",
-      "source": "Dünya Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRDRLaEk5Mk9FeUd3ejVsa1B5MWhITmJ6NFdTOU9Qa2ZaVDdWcVZ4dGFSZjFFMVVpVllNemF5MEFRNUhsYmVvcHNfWFptSjl2RnBNNEZqRi0tbGdWeFdlUDNWS25nVDNHMVhUWW9GRHpzTEVJRVY4OTVtQVQ2Rm54cnc5MEhEMVBqNkhBaGpKaVFyemgzUWtNYnBXd0pnZk1JMlFIUGpSYVg4aUZfRF9lQVltUHo?oc=5",
-      "published": "2026-11-09T21:00:00+00:00",
-      "summary": "Bakan Bayraktar: Mersin’de, Türkiye’nin en büyük veri merkezi hedefleniyor    Dünya Gazetesi",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "749fc858ecb8bc51",
-      "title": "Anthropic, veri merkezi elektriği için 3,4 milyar dolar ayırdı - n24.com.tr",
-      "category": "Veri Merkezleri",
-      "source": "n24.com.tr",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmtoLU5tX0tkd2lLLUt5WXZvWGlCcE40WDVId1pnYnNKNDRwSGJIaG9JcHByOU1kWENRTjloNmxjVV9KZjZrd2QxcGJOZHY2ZXJhTk9US28tOU12SDhJb3AwU002b1p4bUNCbjZrNEstem80VUhsNElkQi01Mllrc0pxSFJUU2NaYTdXQTVwM1hSZDA?oc=5",
-      "published": "2026-11-09T15:55:00+00:00",
-      "summary": "Anthropic, veri merkezi elektriği için 3,4 milyar dolar ayırdı    n24.com.tr",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "77316844ffbbdd4b",
-      "title": "Türk Telekom'dan COP31'de iki büyük hamle: Yeşil enerji yatırımı ve 5G akıllı liman - İstanbul Ticaret Gazetesi",
-      "category": "Veri Merkezleri",
-      "source": "İstanbul Ticaret Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQT19VR2gyZ0Z0TDBXamFNbkZoVl95NzVuNGwyQllFbHVIWG55UkhSOFZLaVlFSHR3NlprT2tjVXpIeEdVd1FhbUZxTmQ1ZjN4bGl5ZnBuaWNLQmVDSW5UbXZFclN5djRfcjU2MkduTnprRUJJRXpLYkRMSi05dzdYcllJRzloQzhrYlNLTkItOFpzMXc5UUN3X0dZUl94WGRldm9Rbk5SajVyVkxoMTk0aVNlYzM3X3c?oc=5",
-      "published": "2026-11-09T14:49:55+00:00",
-      "summary": "Türk Telekom'dan COP31'de iki büyük hamle: Yeşil enerji yatırımı ve 5G akıllı liman    İstanbul Ticaret Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "f24d78d389cdae03",
-      "title": "Veri merkezlerinde hedef 10 milyar dolar, şirketler yatırımlarında gaza bastı - Ekonomim",
-      "category": "Veri Merkezleri",
-      "source": "Ekonomim",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSEQwOVRaU0VOdndDMUI0MVVwQVlxS2JlNjVvZjJaVWNMa1dWcW9FVVQ1TVlIZU9jaGhHUHNlaUt4UVpib0hSLWlWeXJDUXplQzFuMmktMENtMXgxYjhTTTZza2Y1cmNxam5RVFNIc05XQzdQOWhyaVdNMFpKQXR4QVN4c09USUIzYnlIQnFTLUEtRE9WWTRiMkg1SWpDVnZabFBsV0JSalNVelJHdEVkc3JLSWQ0TmxEZC0zTHctSGg?oc=5",
-      "published": "2026-11-09T13:36:32+00:00",
-      "summary": "Veri merkezlerinde hedef 10 milyar dolar, şirketler yatırımlarında gaza bastı    Ekonomim",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
