@@ -1,8 +1,47 @@
 {
-  "last_checked": "2026-12-26T11:23:45.238087+00:00",
-  "new_items": 17,
-  "errors": [],
+  "last_checked": "2026-12-27T11:32:17.967722+00:00",
+  "new_items": 8,
+  "errors": [
+    "Enerji: HTTPError: HTTP Error 429: Too Many Requests",
+    "Akıllı Binalar: HTTPError: HTTP Error 429: Too Many Requests"
+  ],
   "items": [
+    {
+      "id": "9987103fbac7f7b5",
+      "title": "27 Aralık 2026 Resmî Gazete'de neler var? İşte kararlar - Manşet Haber",
+      "category": "Mevzuat",
+      "source": "Manşet Haber",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWWFJc2o2TUg2NjhGd1RERkFRUy05M3U5MWRMSE8wRE9MWG80d2k5OUJLM0ZKUzZJSlNWYjM1T3lVTkhub2l2cEVScmVoU2F6eUQwZklFRVQ2U1dsMEcwRTlGRW43eHRoMzFObTVWZXlyMjhDdkxQbHFIQjFLaVpuUk52b3N6MGc4bEJmMWFvMC1MaFRaZmc?oc=5",
+      "published": "2026-12-26T21:14:38+00:00",
+      "summary": "27 Aralık 2026 Resmî Gazete'de neler var? İşte kararlar    Manşet Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e42e201058e7a328",
+      "title": "Elektrikte tüketim sınırı 1 Ocak'ta düşüyor: EMO yüksek fatura riskini hesapladı - Ekonomim",
+      "category": "Meslek Odaları",
+      "source": "Ekonomim",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQX3YzS0ozU2xGNE45bUJlVnZzeF95LVRuUXlCYm4wRUpBSUQ1dk1uVnRGeVJZNGZWeXozdkdjSUlvekRDX3MtYlROS29tV0pPUUxINUVsRm9QNi1kQzhDZVcwd0JDc2lMLVVUemFCTkFpSjBUaTZvaUZKMENZZlVGNmVndnZKQjdvYVFmZXY5VkJpMHNBR05vV1dfODg2U0lyZ01mWGpEWVVlVC1oYmtQRk1OVVl6d0dqamV3Rk5acklGT29pSER3bC1JSk5WMWM?oc=5",
+      "published": "2026-12-26T17:33:00+00:00",
+      "summary": "Elektrikte tüketim sınırı 1 Ocak'ta düşüyor: EMO yüksek fatura riskini hesapladı    Ekonomim",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "4ff28aa2d7fa217c",
+      "title": "EMO'dan elektrik faturası uyarısı: \"Karanlık ve soğuk bir yıla giriyoruz\" - Anka Haber",
+      "category": "Meslek Odaları",
+      "source": "Anka Haber",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWVV1Y3B1QnNMd0NkZTlRNERhOEJHUy1qbGlJbEhzSXl1YS1wN0NLbjJjYkh1Z1pxamdEenhqdVpTbFpQVEs0amUwQ1B0OHhtd2t3V3UxcU1wbG5pRzdFT0xITXFKVjlOWUljSFYxampyRUZzQ21tOHVPejVmU0NDODRiQkJ6d0Rnb0REYXRDczcyQVM2Um5qRVAzakxKSEFRUEdvSUh3YzFmV2s?oc=5",
+      "published": "2026-12-26T16:29:40+00:00",
+      "summary": "EMO'dan elektrik faturası uyarısı: \"Karanlık ve soğuk bir yıla giriyoruz\"    Anka Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "99bb4471bba070ae",
       "title": "1 Ocak elektrik İNDİRİM uyarısı '839 TL 1.732 TL'ye çıkıyor' - Enerji Ekonomisi",
@@ -59,6 +98,18 @@
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbkwzS3RvVHBLN2NPV0Z4OWJoX0xhWFV0UVVJdTNhTGkxbXlISzQ5TjBIeWZMLUVBS0tRVmc0ZW91RThXRlBiM0VIYmVNRGRtREZnVGVmY0czVjRWbkdCOUJnTEMxS0g1R3hGS2RaSUR3Yk5qYjVBN1FPa3FnQ3NTWE5aNA?oc=5",
       "published": "2026-12-26T04:23:27+00:00",
       "summary": "İmar Yönetmeliği Değişti: Önce Ne Vardı, Şimdi Ne Oldu?    Bodrum Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "df175e3e82995b3d",
+      "title": "10 yılını dolduran elektrik sayaçları yenileniyor: Değişim sürecinde ücret ödenecek mi? - İş'te Mersin",
+      "category": "Meslek Odaları",
+      "source": "İş'te Mersin",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORE51SWRXbmlSdW5WdjZQcnR6bjBPQm1lblpCOS1IaTRPOFk3MnpXR2dDQTVubVg5YjVxNHZwYklvdWMzUllkTjVqWXpqb0pRZmJUTlcxelRObjg1d0I5OFdQaE5Kd2RRMVVYOXg1ZE9jd2hKNVBfUWtiS0VPdEdsTnZseWNCdmFwYkxCVEtxZldiNmFRZDNTVkZERHZRa1kzRU16alRVRGtWS09zNjVyT3VyVFFPY2VnbXNlOWV6LU9sTWU2UVHSAcsBQVVfeXFMUEtZLTBKWEMwN0NoT0tRRlA5Nks2V1h2LXNXU1lQeVZuM0cxTFZxOTVvTFQ0NGxWRDJNSTg1LV9LajVSZFJDMEhFamFGMk90SURTZWl2dG9BWHl2VHZfcFZfZENNRlZ5cTZXeGVFTXJYYm53bWRNaFRqam5nYnRNLWtERHdZOGhVXzFFZjVxUEtKRVlkY1ZZYmpoRGw2NGE2S1hmNDFQaThEM3lVUk5UV0JOb2U2UUx2RmlZcVd5RHJ6Z3lnTEpSTHBpRGM?oc=5",
+      "published": "2026-12-26T04:00:00+00:00",
+      "summary": "10 yılını dolduran elektrik sayaçları yenileniyor: Değişim sürecinde ücret ödenecek mi?    İş'te Mersin",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -398,6 +449,18 @@
       "verified": false
     },
     {
+      "id": "8dbbf75d83bd9da5",
+      "title": "Resmî Gazete'de yeni karar: Cam balkon, çatı terası ve tadilat kuralları değişti - Manşet Haber",
+      "category": "Mevzuat",
+      "source": "Manşet Haber",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSklzYXNqa2FxMF9Ock5IOElwaFI5TnlFZkpoMkRDT3AzbDdBUkhMRU1vV3E3MFNINTFkQU1WemhDNTUwVm1za3VVaS1YOHVqQWotSnpKaXZnMl9nVGVDRFg0VlJucjFDVV8xSy1CQWQ1SE1UVXZKT2kxVWM1T2s4SnJNTjNIRTc4a3RCUnRub0M2SFBoYTNvWTd3WC1aYUFnVTF3cHF2cWpDYUpDSlpKbllPeWM?oc=5",
+      "published": "2026-12-24T06:17:00+00:00",
+      "summary": "Resmî Gazete'de yeni karar: Cam balkon, çatı terası ve tadilat kuralları değişti    Manşet Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "9cad1985d16fa402",
       "title": "Ev sahiplerini ilgilendiren yeni düzenleme! Cam balkonlara 4 şart getirildi - Uzmanpara",
       "category": "Mevzuat",
@@ -458,6 +521,18 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFhWVWlCUG5YeFN4YUx2OHZtSTJwUGlCcXhxUG0zWW82RS1TWk1GQUExYU1WN1lXVHJMOXV4c3BPOU0walZWelc4LTV5VG94clRnbFBwQU96OEpkZjRld0xXOUhGVllPTUhmZDJENXIteXdLcFI0bTlDcDN6R1AyU0VLbVZFdUZ5S1pXY2YyQTQxZFlzVWFjem1n?oc=5",
       "published": "2026-12-23T21:26:19+00:00",
       "summary": "Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik    Alomaliye",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "0c54cd8ee4caa1f0",
+      "title": "24 Aralık 2026 Tarihli ve 33470 Sayılı Resmî Gazete - Çanakkale Kalem Gazetesi",
+      "category": "Mevzuat",
+      "source": "Çanakkale Kalem Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeHkzYnlWcWlGQ01rdDM5Vzd2RnRtcnBBYmZJU19VZGxHVkZZTVRNVjlsZTZKaDlMVElYa3pKN056akNOWjFPbHgtSTE4U1VWYUVzQmxkTE54cDZoZFFueklhOGpzcFlrLU1hWlhnNVB4VE5CN3lDbTkyaEFBMHNES3RTR3RaQVM5VmF1Tm9KNloyLVNxcXhOMjlQU0ZPdw?oc=5",
+      "published": "2026-12-23T21:00:00+00:00",
+      "summary": "24 Aralık 2026 Tarihli ve 33470 Sayılı Resmî Gazete    Çanakkale Kalem Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -554,6 +629,18 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcFowazd2bzVXZ01CR2c0aFFad05HRENUMXlTTWgzak5PT0dzTzRDSlNOU1JvQ1BxbjdrRnlFTm92TE1qSjdFVlcyamppQjdkb183aG9zSXMyTjJHaWpINlhoMERmT0pkS2VhTVlTcXFhZ1BqZDUxLURQVmJWVm0tVnpOWExPUzBzLWZnQzV4SXNMaGhVV1HSAZsBQVVfeXFMTnJYMzJ4SFd5M1VuNTFhNGpqTHpESkE0MDVXeUpQTzhoeDB6QUZyX3oycUZJRVVYU2QycUh2NmswVjFNR1ZHVHVFd2M0T0tHa1NjcVZhRDMzN3RvU0VhaGU4SmFMWmxiMU1zelg4OEVFb011RUdaVUJVMVBaRi03b2tINm1uYlVVZ1RyX2ZhbmQwbVd1dUsySzB4VE0?oc=5",
       "published": "2026-12-21T14:02:00+00:00",
       "summary": "Denizli’de paratonerlerin mevzuattaki yeri tartışıldı    Gazetesehir",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "58fdbcc397417c5b",
+      "title": "Hisseleri tabana oturdu, şirket Borsa İstanbul'a 'kararı gözden geçirin' dedi - Gazete Pencere",
+      "category": "Veri Merkezleri",
+      "source": "Gazete Pencere",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGRsOW1TQUU2ZTBTMzM0Q1lBbmtUY0V4ZlpiWXZXLUpHWWUtZFdDTXBuTE96OVB0M21STEMxX2Q4SWhrVk1YZGMtdnpzdmlHT0t0azVvbFI3Nm9WeUhmZ1JSNnYyaFpMX0FJU3pJYWJ1dnZKSXVEVXJkUVBCSGhOTnhkN1pyUVk0Vl9MUlF3Tk5nRGY0ekZqTzhrRy1qN3ZEcjRkaU5EMGlmNmhsLWFjNGhBa0h2R3JoVkdn?oc=5",
+      "published": "2026-12-21T12:07:00+00:00",
+      "summary": "Hisseleri tabana oturdu, şirket Borsa İstanbul'a 'kararı gözden geçirin' dedi    Gazete Pencere",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -1030,6 +1117,18 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYXVMYXhwX3ZQMzJMaGg2dXRCQjA2SW1VSndnYlBXRkMwYVVYSW5pLXE3X0V3YVZndUNTbE5DVWdtdm5mbzlXOHVmaHlpcTB6cXU1blVaM2Y0OHlELXdvRzVzZ0VUQkNRUmRPZnR1NHRJZ0ZkLXRXU3ZKR3RmMlEyaDFiWk5ScDdYXzNmbUdKbDZCQURsT1o2UGNFTm92Yl84ZlNPeWtZVkp3U3FQNXFYdQ?oc=5",
       "published": "2026-12-18T20:59:59+00:00",
       "summary": "Resmî Gazete'de yayımlandı: İnşaattan enerjiye, ulaşımdan medyaya yeni düzenlemeler    EKOTÜRK",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "54420481ff1c1dcc",
+      "title": "YENİ Parti'den BDDK kararına sert tepki: 'Vatandaşa tefeci faizi dayatılıyor' - Gazete Pencere",
+      "category": "Mevzuat",
+      "source": "Gazete Pencere",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdGhFcy1tMExNcnZsUWFEbDA3YkRObWE2OEdjY3pDZWdMWE9FRkh0TjY1T3Vjam14QXhjblJjSHNfSTdwd1BXMktqY2dNRkJXTWhHYnJyc1JtLUVuRmlKbDVONERnVUFMWGxRbEN3YWRkSUZpd3ppaUJ0RlUwTDNuYlVGWFhiMEJrMld6R2xHMTFleDlrMXJpREFKMzJENm9Tc0E5WGxIRl9xOGg2cVBoNGNVYlVPR0hNUXc?oc=5",
+      "published": "2026-12-18T20:56:22+00:00",
+      "summary": "YENİ Parti'den BDDK kararına sert tepki: 'Vatandaşa tefeci faizi dayatılıyor'    Gazete Pencere",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4358,102 +4457,6 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOE92Q2ZzR2kyMWt3MmUzXzlwdkdSelZEOVl0a1JZUFNsWjZxOVlaRzYtSFV5azhDV20zanhMSnQzNUdJUFpqVFpPbjhtM1d4VEJSWTBmWXdoWVB6bVNxTnJEckJYM3RfenRaOWtQdFlralJyczdIWkZZeDdGZEh2cE5ELWMxVjRnWW1SRnJMcGtwYlQyMkpmdGVIaFpHQ2NHUF9UeG9RMm9yQUtIWlFQStIBsAFBVV95cUxOOE92Q2ZzR2kyMWt3MmUzXzlwdkdSelZEOVl0a1JZUFNsWjZxOVlaRzYtSFV5azhDV20zanhMSnQzNUdJUFpqVFpPbjhtM1d4VEJSWTBmWXdoWVB6bVNxTnJEckJYM3RfenRaOWtQdFlralJyczdIWkZZeDdGZEh2cE5ELWMxVjRnWW1SRnJMcGtwYlQyMkpmdGVIaFpHQ2NHUF9UeG9RMm9yQUtIWlFQSg?oc=5",
       "published": "2026-11-19T07:20:03+00:00",
       "summary": "SHY-1 Yönetmeliği değişti... Pilot lisansı alacaklara yeni kriterler    Pembe Pusula",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "511dd34deac8692e",
-      "title": "Elektrik faturası 2027: Yıllık tüketim sınırı 3.000 kWh'ye düştü - Adapazarı Akşam Haberleri Gazetesi",
-      "category": "Meslek Odaları",
-      "source": "Adapazarı Akşam Haberleri Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQakdyN3M0aFl6TmJwNTN1N2VNZWVSQTFBSUJMWEZhX3NLU1RIbnUtMkFPWkNyS0ZuYjBRMWxtNDBuN0wzU1ZzUlM1cWtfY1ROY3BMaVc1S0k1NUZETGRGVVZMMWJZR1AwdXRjUjJVU1VrbkctOUt2UVpaU21kdFY0S2RQME9UOHBxQWxlWFFSU2lvQy02MUlTbHhKNNIBoAFBVV95cUxOcnZCZWVyS25lSlluNnJObWliTURQaTQ1cUVQbHNxTHZVSE9HLWk5bHhIekl0VDE4UEUxQkVfQlBqLS10VXp6U2RqX3IzZmZzbEV5VHUydG9qSkRQWndKZzFPcko1N01GZnZWUHZGWXFfaXZBZHpZQ1JxM1F4T3MtTElkSGxub0FhX0laOXlQR2VCeDJjOE1UMGtVbWJXS3RB?oc=5",
-      "published": "2026-11-19T07:19:00+00:00",
-      "summary": "Elektrik faturası 2027: Yıllık tüketim sınırı 3.000 kWh'ye düştü    Adapazarı Akşam Haberleri Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "d07b80290045bb33",
-      "title": "Pilot Lisans Yönetmeliği'nde değişiklik - Gün Haber",
-      "category": "Enerji",
-      "source": "Gün Haber",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeW1CeFd2MFUxVGVaS3U1WU1RVlBFVW9JbWNvbFItV1VjSlR6c2RyMk5DeEtSWkJzNFV3V3VlbkdVeEE0Nzl0WE1FVmRBMHZteVFhNkhFdV80c0JLdVRYbXBlV0xwZHZjQmdyal9qdlhtMTc5MENTNEk5Z1pjckVTc25BWDlYRVdG?oc=5",
-      "published": "2026-11-19T05:11:00+00:00",
-      "summary": "Pilot Lisans Yönetmeliği'nde değişiklik    Gün Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "f4b3a8a456b53d9a",
-      "title": "Pilot lisansı için hüküm şartı getirildi; yönetmelik Resmi Gazete'de - Haber Ege",
-      "category": "Mevzuat",
-      "source": "Haber Ege",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQMGQ4QXdtUFoyakk5cUM4a2VTY0oyZmpDNEtWOFhwUXEzektERll4Y1E0T3FWcWxZdzFneHRPSGdfZklxZHB6RkJPSlh5VXlJWjB3NFJqT3hOOGdxUEc1dEptVEV6TThWMW9kWUlHMUtlODFkLTVmeDE4dEphMGJpVWxLYW5PTjlqM0Fzc2U4Y0htVGdwcDZIa0s0ZHcya1RMWm1Keg?oc=5",
-      "published": "2026-11-18T23:55:36+00:00",
-      "summary": "Pilot lisansı için hüküm şartı getirildi; yönetmelik Resmi Gazete'de    Haber Ege",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "ebc4cf4c11f3d6b1",
-      "title": "19 Kasım 2026 Resmi Gazete Yayımlandı - Afyon Türkeli Gazetesi",
-      "category": "Mevzuat",
-      "source": "Afyon Türkeli Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaG5iSEtvSkZua3J5R3hkeklXSjNJaXkybEhDQjV2WGxNMkdZcUlMRWVQNi1KRHZYRXMwX0tVXzU4bFJPSjU0cVlIWWNMU0pBNTdacDVpS0I1R0xqZkxHYmZuNkhPSU5FcDE0VmY4UW1pa1kwSFN1M1pfMTM2UGt5RkdBQllsd0ZR?oc=5",
-      "published": "2026-11-18T23:05:12+00:00",
-      "summary": "19 Kasım 2026 Resmi Gazete Yayımlandı    Afyon Türkeli Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "fe8cff90b13639d9",
-      "title": "Pilotlukta yeni dönem! Resmi Gazete'de yayımlandı: O suçları işleyenler asla pilot olamayacak - Son Mühür Haber",
-      "category": "Mevzuat",
-      "source": "Son Mühür Haber",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRWZIVVhMcDlDNEVRNk8zNEJkV3RpZHRIQU5LNVBUZDhScFRBdERkeTEyUlVoc0tjeENTQ00zbnhfWUlIME8yWm4tWm5SVEZqclRlNFd5N0cxQWJ3cUtwaTZCTjRqU1VESFFLczU0RkhqSjM0UGc5aGFaa2JLR0o5X1BDUmkwZ25MR3Y4ZW54TVRKS3RKYmQzY3QxT012MHFEMU9vRG9Jc18zbnB3VHFvUGI5VWJ1UQ?oc=5",
-      "published": "2026-11-18T21:46:00+00:00",
-      "summary": "Pilotlukta yeni dönem! Resmi Gazete'de yayımlandı: O suçları işleyenler asla pilot olamayacak    Son Mühür Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "6c212898dfbd0cb0",
-      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
-      "category": "Veri Merkezleri",
-      "source": "Yatırımlar Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQN210VU5FVDBYbGFPNHd0YURBLVlGTXpHMEpyQ2w1RXljYVNRVFkycnF6Q3hwcU90bENtN0NQTjR1SnZGai1QUzlJbnFIRUlsanFkQTcwVDBpODJUTFpmSjlfeXFNZHV0YkRVQnNZZGl1SUJTRTRodF9QUlYwU3N1N3JMZjgza3NYZ0VQUzFKbnl2Vlc0WEE?oc=5",
-      "published": "2026-11-18T17:55:15+00:00",
-      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "d4d4cdd9ac5a5c19",
-      "title": "T.C. Sanayi ve Teknoloji Bakanlığı - T.C. Sanayi ve Teknoloji Bakanlığı",
-      "category": "Veri Merkezleri",
-      "source": "T.C. Sanayi ve Teknoloji Bakanlığı",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOSGZTVDNqenJxaHBiNFFKY2VmelpVR1RWNDVNR0F4ellSekRHUGxxWFhhQ1pxTXQzOC13RkVSUl9fLXdITU5sVTkzUE1IeUE5aEY0X3JBZGtsVUJsNFVtZGtGakVnSjdWdjQyY20tRkVpWF9KOHlIUVAzRHBwWXZlVUF1NA?oc=5",
-      "published": "2026-11-18T12:02:38+00:00",
-      "summary": "T.C. Sanayi ve Teknoloji Bakanlığı    T.C. Sanayi ve Teknoloji Bakanlığı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "8923defc2f6a9c4f",
-      "title": "Bakan Kacır: Yatırım Taahhütlü Avans Kredisi Programı'yla 85 projenin önünü açtık - Anadolu Ajansı",
-      "category": "Veri Merkezleri",
-      "source": "Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTm1JMmdwc0tqQVA0VXROMFFZZ0tJUEtzZTd5RG9IOUZxQnRqSVo4S2FBVHVCQnhuMkRqMUNQUEZ1dEd0akMzdW1BV2N5SVBlT0t3QmN1Ql9zLUYzVnFET2lNWC0wVkFGQnVkdkhNc1NrVERLNU5nVEtENXp3Zy1ESG9oWXcyNGhDZW9BcEVXcmQ3dUdvU082VEZqWEpURDlsN3RJZG1vUE1SS2hWTEw4QkVCVTdsYjFjNjdJ?oc=5",
-      "published": "2026-11-18T11:34:03+00:00",
-      "summary": "Bakan Kacır: Yatırım Taahhütlü Avans Kredisi Programı'yla 85 projenin önünü açtık    Anadolu Ajansı",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
