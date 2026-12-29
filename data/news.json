@@ -1,8 +1,32 @@
 {
-  "last_checked": "2026-12-28T13:50:22.710203+00:00",
-  "new_items": 21,
+  "last_checked": "2026-12-29T13:14:26.378321+00:00",
+  "new_items": 10,
   "errors": [],
   "items": [
+    {
+      "id": "f51b6fe42cc1b814",
+      "title": "Resmi Gazete'de yayımlandı: İcra ihalelerinde kurallar değişti haberi - Finans Gündem",
+      "category": "Mevzuat",
+      "source": "Finans Gündem",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDlHODY2dEFZa0p1ZXRBY3ItTDBZbWRtTkhuZTVzM2tONXBUcGVLQVVDdFpBcHBqcVFjVnMxOGxUVm5wb0dvZG5GZ2FEX0ZCTGp5U2xjUmMwQkc0QkxLMGdIWlF2TFRlTVhxUW15MTFiOHVJY0MwLWNwcjJoMk1aaDRWTU1Sa2NXWU5WOG1Jbm9qaWI0SEtURTlzSXF0d01YdEhKOE85aHIyQQ?oc=5",
+      "published": "2026-12-28T22:34:14+00:00",
+      "summary": "Resmi Gazete'de yayımlandı: İcra ihalelerinde kurallar değişti haberi    Finans Gündem",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "8071e47d627f0f41",
+      "title": "Yapay zekâ yatırımları ABD’nin dış ticaret açığını büyütürken Türk sanayicilerine 8 milyar dolarlık transformatör ve fiber optik kablo pazarı açılıyor - Patronlar Dünyası",
+      "category": "Veri Merkezleri",
+      "source": "Patronlar Dünyası",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOZUo4elZuRXZnMVJkNHVNUlo2V0swM0pqMmVZVWlyUWdkaVNpeEJCZ1loR3dTT0NsUDlEU3NIT21CQVZZanNSVy1rT3hQZHZma3BXSDNhR2xSdUtYbHFQZm56SnFpYTV4VUlPSEY3ZkVUODRKdmx1Tlk0eXVDbmxnQVZfYzV2eXNPNFpleXdfZW5lUnAwM0NUakFEa3RTbi1HZk1qTHk4ZTRxOC1yOUlVdGc0Ym1fUkpNQzBQZHBZdnA5WG1iRU1TdWZTenF5aGZzZ1BnbVV3U1UxVHg4VDlxYU5tblhPZ01zRmdaNFNwTG81MFdBMWU4aktOZDBMVnoyLXVvRWtzVWZvbXllLURJ?oc=5",
+      "published": "2026-12-28T20:01:00+00:00",
+      "summary": "Yapay zekâ yatırımları ABD’nin dış ticaret açığını büyütürken Türk sanayicilerine 8 milyar dolarlık transformatör ve fiber optik kablo pazarı açılıyor    Patronlar Dünyası",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "45a7fce294d98a37",
       "title": "Türk Telekom’un 2027 rotasında 6G, Yapay Zekâ ve Milli Teknolojiler var - ITNetwork",
@@ -16,6 +40,18 @@
       "verified": false
     },
     {
+      "id": "a87c71d7fa7c5e9c",
+      "title": "EPDK 2027 OSB elektrik dağıtım bedellerini açıkladı: Sanayide enerji maliyetleri nasıl değişecek? - Doğayı Dinle",
+      "category": "Enerji",
+      "source": "Doğayı Dinle",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNNVVGTWZ3RVhDVEhUakZyRXRMalhlRGd2VktqU0VscklTSVphUTRicmM4dDNKTjYwMDQ5OVB6UmFpd3ZsTVFRMW4xTlozLW94UHFQb0wtZkhuUlBXaEd5eVo2OW90d2RHZVIxNl93SlJWclYtYTZLb0NyRVhmN25oMEZEYmtqNGdQa3hDVnBySklYbUNYZDNJa3dRbkhWOWhSOTdNdnQxUklZWjFNcmJDN1RhcHBKX1ZSZkFmeEhPYjZZdHFXenNLSWtDUGhhZ013UlE?oc=5",
+      "published": "2026-12-28T09:01:37+00:00",
+      "summary": "EPDK 2027 OSB elektrik dağıtım bedellerini açıkladı: Sanayide enerji maliyetleri nasıl değişecek?    Doğayı Dinle",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "2a53530f37f52ad3",
       "title": "Mersin'de elektrik kesintisi tepkisi: EMO, Toroslar EDAŞ'tan açıklama istedi - Mersin Portal",
       "category": "Meslek Odaları",
@@ -23,6 +59,18 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUDJPZFo1bkpnSXdhSUtXeHdjQXhkTkFNempwbWRIbXd0aVZOYWhianB5TnJhcTJGUm51aTd1YmxwVVFXSmF0emVJQXU4YlhlcGZEWk1UWnhKc2RzWGctd3ZNa2tQLTEwODFZRjlzcEpDazJDall0aGFDaDhDTE52X1JSN0dLU3laa1Zzc3N6U1BwczZRa0c4djVaeXlGWmFXa1pV?oc=5",
       "published": "2026-12-28T07:00:00+00:00",
       "summary": "Mersin'de elektrik kesintisi tepkisi: EMO, Toroslar EDAŞ'tan açıklama istedi    Mersin Portal",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "2f27a0e6be808f7c",
+      "title": "Japonya Merkez Bankası'nın yapay zekâ endişesi, para politikası toplantısının özetine yansıdı - Patronlar Dünyası",
+      "category": "Veri Merkezleri",
+      "source": "Patronlar Dünyası",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdzFwc3ZaVm1Vell0QXlDTXBLUWVMNlQxYnA2Q2dMSkFZM3U0dlhhM01NcTJVWHlVUlEzczB1VGZhdlVNVURIbW9BbmRfLTlJRXZvYUFWejhla3lLMDIwT1RJeGdqV2Zna2ZPNmZwaWZhRzNiak5oa0xIejZCLTZCQVI2RnJTMlBBQ3o1Ym5YRUs4X0tiVkh0TTB4SWxhSGNONzFZXzN3azlkc2RlOHlZTm95NS1GR1BMODFEU2k1cWNqQQ?oc=5",
+      "published": "2026-12-28T06:36:42+00:00",
+      "summary": "Japonya Merkez Bankası'nın yapay zekâ endişesi, para politikası toplantısının özetine yansıdı    Patronlar Dünyası",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -119,6 +167,18 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWTRPUFY4N2U1a25keE1KemF2YzdWQTd2eUE0R081TThQWWU4RFhFTU1wMWhlYy1wM2RRUVZTY1VpN29ENERJUmlOdy1lWENabDFfUG1RbjBxblBYNy1PcWwydXpfa0phRjk0Mzk0Rlo2R0w2dDJXU05nVkpNajhrRVZMN2hDMVJ0c1RjRVlWX2stc2RFTU1peldaQllncWNkUFJKcjg4NFl2ZE92YVhieUlJU0dDdw?oc=5",
       "published": "2026-12-26T21:38:00+00:00",
       "summary": "İstanbul Topkapı Üniversitesi öğretim üyesi alıyor: 85 dil puanı şartı    Çanakkale Kalem Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "45230be8540a805a",
+      "title": "Samsun’da elektrik tedarikçisi seçme sınırı 300 kWh oldu - Gerçek Taraf",
+      "category": "Enerji",
+      "source": "Gerçek Taraf",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVVN1TE9lMlNrTXhEbTVwVVlXRXRCTnh0NTd3M2t5ODZGUGRCTEg0SWFqV2NjV2pqeFVOdjRXRVk5RjJScTJCZnViRWNhTFBvMC1lZ1BsN3pDSS1qV3FUY1RJemRacUNzZDRkUmlyeDlmWHVUclRrVlpIS0lKVGpwdEVUVTBNVzVYT2ozNFNnNA?oc=5",
+      "published": "2026-12-26T21:15:02+00:00",
+      "summary": "Samsun’da elektrik tedarikçisi seçme sınırı 300 kWh oldu    Gerçek Taraf",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -422,6 +482,18 @@
       "verified": false
     },
     {
+      "id": "1be0583ab5b41b00",
+      "title": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti - EKOTÜRK",
+      "category": "Mevzuat",
+      "source": "EKOTÜRK",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdEFsVGYxYlZlU0dPNVp5YXZkeWx0aldLVTROWEhCU2lUUkFTQjR5dDY5Si1Jc2lFWjI5YjFrelpyazZWMHdSVllxNGVQUzJSSHp2Rnc5SWgydHlOcVEybjJCd015OVVWYnR2dUhnUkphQmhxRGkzMmszWW1kbGZiaTN3Q2VzeTRwNWt5RFRmTGlxbjNmZkZ3UQ?oc=5",
+      "published": "2026-12-25T02:51:05+00:00",
+      "summary": "İkinci el araç satışında 6 ay 6 bin kilometre şartı değişti    EKOTÜRK",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "c3647cab1bff73ef",
       "title": "Enerji yatırımları için Cumhurbaşkanlığı Genelgesi yayımlandı! Kamu kurumlarına TEİAŞ ve BOTAŞ talimatı - CNBC-e",
       "category": "Veri Merkezleri",
@@ -525,6 +597,18 @@
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXVRRlBaRkE3YWhrNG1fQ1JOdkFQNHM1T0NwcExUSkxEVFE3LWtINWQ3VFl0d2ZBNDdraWNvTjJHZGdPd2YwSzFkRmFwRlVYaGxxaHRoamZuZV9vZG5jNGRNM19DRjF1YmtVYTYyZXZCcnptVS1vSjgwdDNSRGxKNV9LOXpUQVRBbjBKeGhsdDUwZzgwZWNfd0JiR0p1MGFoTzA1WmZIWEVWNmd4VmNlWHBLdjkyeDVmR1lN?oc=5",
       "published": "2026-12-24T08:22:00+00:00",
       "summary": "İmar yönetmeliğinde değişiklik: Ev sahiplerini ilgilendiren kararlar Resmi Gazete'de    BirGün Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "c4ff086f6371a8ca",
+      "title": "Konutlarda tadilat kuralları değişti! Cam balkon ve pergola yaptıracaklar dikkat - Haber 7",
+      "category": "Mevzuat",
+      "source": "Haber 7",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFN2bHFPVENGVUxhVXliazVLNWxvNUN3ZmR3RGtCUC1QdWRXbVVTSDNWRzlJWGxuZUZjYWM5cjEzaEllYVN6U2h2V3dZWkxoak11cUxEb3ZtNnhiMmhVTXR1NlBBYU5NTFp3ZW1FV280eGI0UmdVWkh5MnlVcUZ4UnRoam9BaDhWekhsYlZfVXE3b3hSQk5YX0I2aEMxb2VPc1AwZnQ1akFPeWJ3RFlfZmx6c3ZhcmQtVUdsR3l2alFkb29mV1FR0gHKAUFVX3lxTE9jeVJpWDNkQWVkVnR2ZThKeHktcDhaODhaT1lfcjdIbnE4cXE4U3R1TXY5dzlUYnctTFl3NWx1OXR2bGk2X2VjdUswZzA3ejZnVld6Vk1kQ3BzQjFoaUk2U0d2N1U0OVFrQllmTEg4MXF2MkdISHV1MndsVzJ1WHFoQ2lSRjBhZ0laS0h1d3EzdjJCSEgzVmZWUWN3NHVqTzZoQ0tsZ201RlptYnpsMkFlSGFtT2w3dHlhdGtTMDQ5UGItdWxZOXZTMXc?oc=5",
+      "published": "2026-12-24T08:11:19+00:00",
+      "summary": "Konutlarda tadilat kuralları değişti! Cam balkon ve pergola yaptıracaklar dikkat    Haber 7",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -823,6 +907,30 @@
       "verified": false
     },
     {
+      "id": "ef689e94b96afaf0",
+      "title": "23 Aralık 2026 Resmî Gazete yayımlandı: İşte atama kararları - Ortadoğu Gazetesi",
+      "category": "Enerji",
+      "source": "Ortadoğu Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNnRnS2V5ZlNNdnlsMjUwMWxfS0RTamVHVEk0c1U4d19vQTRDVlRTTlgzWkFIWkcwS3ZNUWFuMjdYeTFHazM3U2pBZjlwQ2x4OXlLcks3UDhMZXE4ODFwOUc4QVVud0RSM2lhS0ZhcE1xdXRJUUFPczBPUmMwVGZwd1Q1UVhNemdkSjVKa1ZKX3JxVHJESWRlUWZFYjdWbE5RUHNNRWZoR2g?oc=5",
+      "published": "2026-12-22T21:15:11+00:00",
+      "summary": "23 Aralık 2026 Resmî Gazete yayımlandı: İşte atama kararları    Ortadoğu Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5b038b1d1c4b588a",
+      "title": "Konutlarda Tüketilen Doğal Gaz Bedellerinde Kademelendirme Uygulaması Su ve Elektrik Tarifelerinde Olduğu Gibi Düzenlenmelidir - Mahmut ESEN, E. Mülkiye Başmüfettişi - Alomaliye",
+      "category": "Enerji",
+      "source": "Alomaliye",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSklqYWhvSWV1Qnp3YjdZeTR5WlBkRmJjVHVGX0U5djFJbTRyTWhkNEU4Z3ZxSU8xaHZSQ1hhWHVQWjl4VkVwUVRwa0R3dWlxWUlwNXMtdVFzeHFadzRmdGc4LWhCaGxPeHYxckYyTXB4THFCY3h0ck84YzJ5em9jTWEyZDRYU1AyYXZ6M3ZDOWo0UGdmZTl2V1V1WjY?oc=5",
+      "published": "2026-12-22T20:45:34+00:00",
+      "summary": "Konutlarda Tüketilen Doğal Gaz Bedellerinde Kademelendirme Uygulaması Su ve Elektrik Tarifelerinde Olduğu Gibi Düzenlenmelidir - Mahmut ESEN, E. Mülkiye Başmüfettişi    Alomaliye",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "1025d6074be4f13b",
       "title": "19 Aralık Resmi Gazete: Servis ve Ticari Araçlarda Kamera ve Takip Cihazı Takvimi Değişti - Gaziantep'in Habercisi",
       "category": "Enerji",
@@ -914,6 +1022,18 @@
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelYzZzAwa0c0cTJUY1ZvNmJIRWRmYm9zZ1VvajNqSWpqMWZoTGJCc21EMno5UzVadzhpclRaRVZ6OUtFZ2NBU2Y0WkQ1UjFwQ1ZfcXFIcjZMSG01Ul9xSnhQRzMyalJvdUJocW13TGU2bDZQNkJzTS1zUnFOVUN2SVdIbzllNWRnVm9sXzBzdVJaMVVSNkt3Ykk3UFNQYlFaR2tkNU1VMkV4cDdLMXQyZg?oc=5",
       "published": "2026-12-21T07:05:00+00:00",
       "summary": "Borsada haftanın ilk günü hareketli başladı: Milyarlık sözleşmeler KAP'a düştü    CNBC-e",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "78f8cbaffb858572",
+      "title": "Günün KAP haberleri: Borsada bir şirketten yüzde 270 bedelsiz sermaye artırımı kararı! - CNBC-e",
+      "category": "Veri Merkezleri",
+      "source": "CNBC-e",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdHZaY1RjS2tuQU1KZDJnTV80ODJQUjVvZjllS2pMdGtWNG81bmxzb3ZCUlhLS2FQQUpuMU1LX1dYRURoZHR1VkZQbmQwSUF2VFhOZzQ1eW9YNnBCSXFxRTJBVU96NTEzMkp2bDJTVHpaSWVFZ2RneTJDb1h5Q2FtUGdkRHZmR09xVDVaV18xTTU5MXYzSjVDbFk2Mm5nTlhQT3d5ZHJTbTZCeERpRG9zTDVMYTRLVUVLckJZ?oc=5",
+      "published": "2026-12-21T07:05:00+00:00",
+      "summary": "Günün KAP haberleri: Borsada bir şirketten yüzde 270 bedelsiz sermaye artırımı kararı!    CNBC-e",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4314,136 +4434,6 @@
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWdxb2JSZHVlOXRvWUNzVksxaG0zamxpMUZQQ0tnVTdNdjFDeUw1UFZoSXVpT3ZRZHFpb1cySENTb0F0bEs0dFhPYmdFNW1DWkE1bnZmc3YxdURDWXRMeDlRNklJOXQ2NDk3bEY1NTItM0JQRzVzdzNXYXRzTEF2WXBGT01Dc0RQa2JRWlRWZlNTVXl3V2lWVkVCY1I3S096MkJ5S1NMOXp0Mkdka0NseGg3VURBNTZCOFFnMElyX29XN21RUndHeFdOUkZqZFV5clJZOGxrRmJOZmwzS1E?oc=5",
       "published": "2026-11-23T03:40:02+00:00",
       "summary": "Ondokuz Mayıs Üniversitesi İşçi Alımı Yapacak! Fakülte İŞKUR üzerinden personel alacak! Samsun Personel alımı    Gazeteniz Olsun",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4e2c37e721e6406b",
-      "title": "Türkiye’nin yeni yatırım sahası - Para Dergi",
-      "category": "Veri Merkezleri",
-      "source": "Para Dergi",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTVhYN1ZneHRzNEctcThrWEZxcTd3dU54anBwN0JTNndybzRwZEM1bVdSdjdUZndMYjd0NUNNazFvM1dPNTV3MHlfVEhBRzFsa1JqaWhZOWthQi1WMzQyajdQcVJCOWRpSElZWFVfcVZZUUxiSS14NXZmOG1uazI2NU5FYjIwRG_SAYwBQVVfeXFMTXcyMFh4Nkg5bmdqRE5IWHJxalN5SmdKRVdpejlqZVk5c3lKVW51akhfMHNuSW52NUZjZG42ZllQbXpMM0xJTGJfbWNwWHV6SUR6Vi1fNlhtRjcyaXpFeVBtOG1sQjNZZFVObEd4QlpaN2dqTzdPWFBiWlltZUxpTEJvR1l0TWhvUjJHMXc?oc=5",
-      "published": "2026-11-22T21:01:03+00:00",
-      "summary": "Türkiye’nin yeni yatırım sahası    Para Dergi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "3928539515f9ac8d",
-      "title": "Warum Steuerdrohungen die Energieprobleme nicht lösen: Trump fordert mehr Rechenzentren in den USA – doch Anwohner wehren sich - Xpert.Digital - Konrad Wolfenstein",
-      "category": "Veri Merkezleri",
-      "source": "Xpert.Digital - Konrad Wolfenstein",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmaGJIcWphWGtOYUlEZFQyTmRxLUF0VHJBRXBGYW05TkpoVTk1c05fdUZSalhmNlEzd1FZdXVqTGh5Vzg2M09kZGhlWUpIakpfTVdyeWFYQUo4MWJUN1EzaWt3dlo0Z9IBbkFVX3lxTE1jUU9CS1k1VTVsZ3cxUzM2YnhHejUzVFVqOHh1UnJuWTN0LXdZYW1iMGFkYUNPWnhkS0s2dUNKblNyZFJTXzkzUjBYOWhCNnFrMEJEYXQ0S29admZ4Xy1Gb195TzcxZ3EyV29aYVB3?oc=5",
-      "published": "2026-11-22T13:49:12+00:00",
-      "summary": "Warum Steuerdrohungen die Energieprobleme nicht lösen: Trump fordert mehr Rechenzentren in den USA – doch Anwohner wehren sich    Xpert.Digital - Konrad Wolfenstein",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "2abe2206543a1d85",
-      "title": "AI ve Veri Merkezleri Portekiz'in Gücüne Bağlanıyor - The Portugal News",
-      "category": "Veri Merkezleri",
-      "source": "The Portugal News",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPajhFUGpSM1JOM3NkZUNKeTdUUXItckZqdFdWM2htaEp3X0dBTmp6Zmo3NmMwc3hPZFdLdTQ4SFU3U1Y4NXJ3WVlOSFQ3R3EzTlV4WVIxS3djQmFGa25saHB3eC0tb2xLdWtONVJvNTJpdVZvdHBQNVRpLU5oVHVmSXVINGZtaEUwT3dXUkIzVVNub3UyMWpDT2M0Qjl6Y0NmaWdLaUxleWdCTW0tZlpBcEotZTNMSzZx?oc=5",
-      "published": "2026-11-22T13:06:28+00:00",
-      "summary": "AI ve Veri Merkezleri Portekiz'in Gücüne Bağlanıyor    The Portugal News",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "9c5aefc3bcf18381",
-      "title": "Zehra ÖNEY | Yeni Ekonominin Güç Savaşı: Enerji, Çip ve Veri - Ekonomi Dünya",
-      "category": "Veri Merkezleri",
-      "source": "Ekonomi Dünya",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVp4aUtDcVA4UDVJTWFBUFFQMENINFgwSmhrLVVLempXX3pZb1pQejFZNVljU0MyWEZoSHBBdGM2Y1pxTVNiZVpTZ21BSUxJZ0JEM1VnWjY2eUVfRU1RN0RoXzdpQVpyNnlXb0RGbVBrT0tZbkNXTWxRbms0Um9CcVJianZxVTJxSTZrZ2Y1enVaVmMtelFwVEJmMkNtT2RmcDI4?oc=5",
-      "published": "2026-11-21T11:41:58+00:00",
-      "summary": "Zehra ÖNEY | Yeni Ekonominin Güç Savaşı: Enerji, Çip ve Veri    Ekonomi Dünya",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "ace62da06455a1b9",
-      "title": "Trump, Yurt Dışında Veri Merkezi Kuran ABD Şirketlerine Vergi Uygulayacak - ÇözümPark",
-      "category": "Veri Merkezleri",
-      "source": "ÇözümPark",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHR1aFpYTW5yOFhRMnBZZEJZdVdpNFc4dlNaNHFNUlFfQUpsYzBoVVo5QlpTZzZZaWp5Zm51Nk1yNjB0U2MxLUFubEQ3d2FRbVVBc3J4OHlrOHJYS2dRcVZhaGlhNUVYMWQ0RGtxUzM1Ql91bzdJYmFnckRRUVdWRUtzU3FnQmJoWElBUWZJRlZyYVV6OVZ5TEdyUUtpd2pD?oc=5",
-      "published": "2026-11-21T11:01:35+00:00",
-      "summary": "Trump, Yurt Dışında Veri Merkezi Kuran ABD Şirketlerine Vergi Uygulayacak    ÇözümPark",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "d4b457faf0b49c1c",
-      "title": "Türkiye’de Elektrikli Araç Sayısı [Ekim-2026] - Enerji Ajansı",
-      "category": "Enerji",
-      "source": "Enerji Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0weDQybnNLRDRGRjZPWnhDYnZ3czRxMldKMFVOUmFPaDhteXFzVTVTaGdtX1BzZ0stLVV5ckVnSUFzY0U5V0tjMy0yY2VwMzBvcHo1cGxLV2lvSDl4WlNtUU9CeGFnVFl1d09SMFdR?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Türkiye’de Elektrikli Araç Sayısı [Ekim-2026]    Enerji Ajansı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4261739547ea8c35",
-      "title": "Türkiye’de Şarj İstasyonu Sayısı [Ekim-2026] - Enerji Ajansı",
-      "category": "Enerji",
-      "source": "Enerji Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5sM0xRbXh5aTBjZXd2Wk1mejVsWnFFb0t5LWdGUm5jcWJzRnJxS0tpQUJpWUdpdm4yNWRLZXdzS3FwM2xhOFpzTW12WGlvaUlhaGdDQ2trQ0RUaGRwa2RPaFJSOFhmTGN5T1kxRw?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Türkiye’de Şarj İstasyonu Sayısı [Ekim-2026]    Enerji Ajansı",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "ceb513a9141c2dc7",
-      "title": "Trump, Yurt Dışında Veri Merkezi Kuran ABD Şirketlerine Vergi Uygulayacak - CozumPark",
-      "category": "Veri Merkezleri",
-      "source": "CozumPark",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWHR1aFpYTW5yOFhRMnBZZEJZdVdpNFc4dlNaNHFNUlFfQUpsYzBoVVo5QlpTZzZZaWp5Zm51Nk1yNjB0U2MxLUFubEQ3d2FRbVVBc3J4OHlrOHJYS2dRcVZhaGlhNUVYMWQ0RGtxUzM1Ql91bzdJYmFnckRRUVdWRUtzU3FnQmJoWElBUWZJRlZyYVV6OVZ5TEdyUUtpd2pD?oc=5",
-      "published": "2026-11-21T08:00:00+00:00",
-      "summary": "Trump, Yurt Dışında Veri Merkezi Kuran ABD Şirketlerine Vergi Uygulayacak    CozumPark",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "e1a826efb23f5859",
-      "title": "Enflasyon beklentisi yüzde 30'un altına indi - Sanayi Gazetesi",
-      "category": "Veri Merkezleri",
-      "source": "Sanayi Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fbXh1ZjJ4aVdzb0xrYlBWSDdVOWsyRFRlendzMF9DYzlOeF9uRWtoVFdldjVfdHNla2wzTk8zamVoeEdvY3k1NnlKRzJTNDlsZ3hDNUhSOEwxTG4tN2Ixd2ptX3NSR2lyTWRKV3VxNlB3ZTJZeXRBZldvcGdKUQ?oc=5",
-      "published": "2026-11-21T06:54:10+00:00",
-      "summary": "Enflasyon beklentisi yüzde 30'un altına indi    Sanayi Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "268405be7d185efb",
-      "title": "9 yıl sonra onay çıktı! Türkiye ile Pakistan arasında petrol ve LNG döneminin kapısı açıldı - Sanayi Gazetesi",
-      "category": "Veri Merkezleri",
-      "source": "Sanayi Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcmtKbVplWVNXZURsSi1uX2FkeFJIUkJCWWgxd2F0WE1wWXZGcWFjVVpNRWpRcEFGaG8xakd2cVU3a3BST2NEZGZKMzdGYTd5M3IwZEtjQTJSTEMwN292dGZPQ2NXZHNFUFBTMTd2TzIwelNQVVZ0X1UwUzNpODJncXg0U3FwTnpNa2xvMmMwYklJSXZ4TElqaTBBRXd1RWtLRkp1Q2h4dFBEX2VXTFhKZGllVUd4NWZVQTBBVQ?oc=5",
-      "published": "2026-11-21T06:30:56+00:00",
-      "summary": "9 yıl sonra onay çıktı! Türkiye ile Pakistan arasında petrol ve LNG döneminin kapısı açıldı    Sanayi Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
