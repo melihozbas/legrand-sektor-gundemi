@@ -1,8 +1,174 @@
 {
-  "last_checked": "2026-12-29T13:14:26.378321+00:00",
-  "new_items": 10,
+  "last_checked": "2026-12-30T12:28:31.814808+00:00",
+  "new_items": 19,
   "errors": [],
   "items": [
+    {
+      "id": "d50960cfadfa8d1f",
+      "title": "Ev alıp satacakları ilgilendiriyor! Değer Bilgi Merkezi ile fiyatlar şeffaflaşacak - A Haber",
+      "category": "Mevzuat",
+      "source": "A Haber",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSHQxS0M1MGRuNTRpRE95eWhZcUo3RkprQ0p5QTVaNnIzYzlEWktTY1NDMWhwRkFCRDRiaDdOQWRzOFJkYWY2a1E0UkpnMjNkOWF2empwcHlGc0Yya25vNUpFX01RNlM0UXd5Y2V6T3RhQTBlbXJUWFk4SndxaVlPNXFna1pCdl93MF9HNXNJMlBZZ3FtRmE1ZHo4bWtTTFVaVWdKSzFUV2RCNm8wR3lQUVFB?oc=5",
+      "published": "2026-12-30T11:18:57+00:00",
+      "summary": "Ev alıp satacakları ilgilendiriyor! Değer Bilgi Merkezi ile fiyatlar şeffaflaşacak    A Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e0aaeb9744af17e7",
+      "title": "Konut ve gayrimenkul ekspertizinde kurallar değişti. Resmi Gazete'de yayımlandı - Nefes Gazetesi",
+      "category": "Mevzuat",
+      "source": "Nefes Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZWdkdG9TRVdrZ3ZvOFF6WkE3cEZPdEhNMjF3RlRfWkhNXzVjV2wwX1dCVDRMYVlic3ZTVl9BRjBDYWY1cG9US0hTWV92V29XQ2NmRWRWYXhJYTVwNXVrQVF2NEtGSkE3T01vbHlacTZFUWpsekZib3kyN1NpZTFwaW1oRW93ZFpZczg5OE9rZnFjeE5JdUJIVkpzQ1VuV245REgzMUJrR1pWeldVcEE?oc=5",
+      "published": "2026-12-30T06:56:58+00:00",
+      "summary": "Konut ve gayrimenkul ekspertizinde kurallar değişti. Resmi Gazete'de yayımlandı    Nefes Gazetesi",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "de8da5abd3449ed1",
+      "title": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de - Yeni Mesaj",
+      "category": "Mevzuat",
+      "source": "Yeni Mesaj",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWEF5MTZXbzBLMlpncFowUFBrcGZ5YV9ORTJEWmR4c1gyZ0dFWGhNY0NfN2tON3ZvRlpwOTZILU5Vd2RuVE0yVXNuX09ZalRpMjl0NlBaOW1IZWJMUWxPWjV1SXl0TmU5Rm5fZGpzMTljbmVIZDJXdnFBZGFYeGg1Yl91RV9oNHg4eFdCRjNCVFBoenNZVk9ubWhHR2FXWnctVU42Mzhaaw?oc=5",
+      "published": "2026-12-30T03:00:00+00:00",
+      "summary": "Hasta Hakları Yönetmeliği'nde yapılan değişiklik Resmi Gazete'de    Yeni Mesaj",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "9e271d4d63152614",
+      "title": "Tarsus'ta yükümlülere doğal gaz montaj kursu - Haber 7",
+      "category": "Mevzuat",
+      "source": "Haber 7",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObEhuMzNQT01Fd055WGUyc2VaSWJCM084WFpZdUgtU1N5ckdKQlZUajM5M0dWVm40azVNNTRJZUhsVzduR19BbHVNRWlLRW1rNFBOZmtrdDI1cm1ib0NlckUtcEVYT3plc0VuQTM1alRjYi1jSU1USWZxQThxRmE0WWE0Wnh5T2lrY2dXbVpB?oc=5",
+      "published": "2026-12-29T22:08:00+00:00",
+      "summary": "Tarsus'ta yükümlülere doğal gaz montaj kursu    Haber 7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "9d2951a8cbaee630",
+      "title": "Resmî Gazete'de bugün: 2027 yılı ücret tarifeleri, idari para cezaları ve yeni düzenlemeler - EKOTÜRK",
+      "category": "Mevzuat",
+      "source": "EKOTÜRK",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQWpCc0dhQV9LcDc4RjVRYkc0eURRcjl3SnlnQnpRVTkyUGl3Tjlyc0VYZDVjLW1hUjIyUExWMnAyTVhaamxiQWVRUFViNjA3TS01cEo0NlQ4a1EzbGFFNVl4OTQ2YlNqZnFuMVczQ21qQ0cwWlE4clNFSWp3akZra293WUlpd2I5YnpkaFlrQ0g1Y1ZaVWlETUtLTklSaHVScHdaeXQzdEUzNEZ5VEc5WmViUkg5a2E5Zm1B?oc=5",
+      "published": "2026-12-29T21:39:16+00:00",
+      "summary": "Resmî Gazete'de bugün: 2027 yılı ücret tarifeleri, idari para cezaları ve yeni düzenlemeler    EKOTÜRK",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "aada346ef1f2e0ca",
+      "title": "Konut ve gayrimenkul değerlemelerinde yeni dönem: Ekspertiz verileri için yeni karar - CNBC-e",
+      "category": "Mevzuat",
+      "source": "CNBC-e",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZ0hJWnZtNzNmNkJLb0pCQkFBRlRwVnRTeGRBSGstOXZoYTBjaDlBbkdjZ0RoTmtTdHhHZ2R3WGt5RzFXUF9tNm1LcFRsZ2JEVEQ1anZ6ajBORXdxQmZkN0NFR214WTNlVVFJMHNSckE4SmZDNHVWZ1N4Mm1DRDlqSDU0UkF2LVAtNkJSOUpSVHB4dWxfV2tzN29HdnFrdjJIQjNQVGlDTEh1cEhoV2NaOGhWMGR5b2hReUVyYWxEUDZrZw?oc=5",
+      "published": "2026-12-29T21:16:14+00:00",
+      "summary": "Konut ve gayrimenkul değerlemelerinde yeni dönem: Ekspertiz verileri için yeni karar    CNBC-e",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "02a2fe8dfe2064c5",
+      "title": "Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik - Hukuki Haber",
+      "category": "Mevzuat",
+      "source": "Hukuki Haber",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQak9CMld6LVBRMWVPUm1tMWR2djI1TEtFWENsbHRmNTFqOUg0YTRERklubTVPUTZmZVZJSHZ6MVgtR1ZVMHVyVXZraXpCdF9NSDF3TTQyNTVZMldWMVZXVHNYYXhQSUQ2bHdNc2twbDJ3UnlfeHJBdGhKMU1pOFJYMGw5U1Q4eWxGVzdfRXJoanlKQmJNcV9zdm5FTUF3RHU3Y2hZSEVfVk1ydHc0dF9pYk1Fd21hMk1EQW1YY3RueXEyTWtsM3BRV0hEQzBYQUZyVkR0eFQtdExPQ0NDMS14N2kxbnBPVnQ0?oc=5",
+      "published": "2026-12-29T21:03:00+00:00",
+      "summary": "Taşınmaz Değerleme Raporu Verilerinin Tapu ve Kadastro Genel Müdürlüğüne Elektronik Ortamda Gönderilmesine İlişkin Yönetmelik    Hukuki Haber",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "57866afe18cc4cc1",
+      "title": "Goldman Sachs: Yapay zekada en büyük darboğaz enerji, veri merkezi maliyetleri 70 milyar dolara çıkabilir - Foreks.com",
+      "category": "Veri Merkezleri",
+      "source": "Foreks.com",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPLUItRWtHZGRoMEZ6OU9hR2xIcy0zc0VMak9yZFBwenZMZEFtdmFyX2NRNW95Vlc0NzVfcldLeHdjQ0VXNVRpWnUxZ21sTmU0bTEzS3dHYUNZS1dudGo5QnRTQmVPZC1zcGh1OWhRUXdONXcydDR3THhERGNWSXduSy1Qcm1xNVZPUWJ2dkpoMGlpRE1LSzZqLWlTZG1LTFpieFlucE5LOV81c1Q4YlE5a3JMOTlwZW5tbnVzTWtCbXU3dUFsN1dZQlBXNnZMSl9NWTJHcjZsRWNEUlZadFNucjQ5cmdkTlM4Z1dnUWw5LXRrOWJwQWFuTmcwNEk3RXZmOTdrVmVjVW85NmZObnFqU1hn?oc=5",
+      "published": "2026-12-29T21:00:10+00:00",
+      "summary": "Goldman Sachs: Yapay zekada en büyük darboğaz enerji, veri merkezi maliyetleri 70 milyar dolara çıkabilir    Foreks.com",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "d1c5b5c9032a4f02",
+      "title": "ORGE Enerji’nin 2027’de Rotası Yeni Nesil Elektrifikasyon - Enerjimagazin",
+      "category": "Veri Merkezleri",
+      "source": "Enerjimagazin",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOemVPUW5WXzU2VmI2ZjM2N3BqRU41WXBuUWVsYUhGNkJaaS1KU3lpODRobzBCVlFqMjF1X2lTd21KTDBiLWNjdFI2QTVibjlXSThNVENnd1R2Vk5rc3ZLeWp5WGlpRi1PZWNKNWNJVk5GTFJCejAzWlQtSFM1WEp0ZjBzTG5CU202eG9JNTBhUlBna0FMb2xGYlFCdGI5Y0JGWVFEV0lDUQ?oc=5",
+      "published": "2026-12-29T17:46:48+00:00",
+      "summary": "ORGE Enerji’nin 2027’de Rotası Yeni Nesil Elektrifikasyon    Enerjimagazin",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "e34f507db5befaab",
+      "title": "Yapay zekâ yatırımları Türk enerji ve kablo sektörüne yaradı - Doviz.com",
+      "category": "Veri Merkezleri",
+      "source": "Doviz.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYXpwRjdsQ0xxTF95VzFLX2RlZGl3TE9UcjdrVnlIZlRKWXBMckoxQ3RCVjFGV3BrSXVHaGNkQ1BVeDBrSTVlNVNjdnhlRnZIVEtpVGZRMlZlUWpaRnl5LWtueUc1bjdXMmdNWDNRTUVhZHB1aVBtWlRmLVNCLTB0WXFWQnN3dlVBWm9BdmROMUJaNTBfSXc5dkJxSVlILThyNHgtM3UzZ3plVU9MZDIzOUEzSURXd2gybkdTMW930gHDAUFVX3lxTFAzRjY0ekRPbC16Vko2bDE3YjVtZkZGMXBBOWp4SGhWTnJRZnlEVGNhX2VxNGU2V0JaNmk0b3RLVXdfNnluRjNqMmlWNjFoYUt5TWhUTTlaY3l5QVhzYlVZa3FEU2c5Yzc3VzBRS19tREVTMlZBSWZuNEtMRzRwaldwYkJrWTZ0em5RSFd6YXdHSzUxTTVDQmZWVF9fOEtET0VCY0FFYkdJZGtzMzBJeDN3LWJYSnU5bVllQ1J5WmthUjI1WQ?oc=5",
+      "published": "2026-12-29T15:49:22+00:00",
+      "summary": "Yapay zekâ yatırımları Türk enerji ve kablo sektörüne yaradı    Doviz.com",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "92595080b334b069",
+      "title": "Küresel Sermayenin 2027 Rotası Belli Oluyor! - https://www.ticarigm360.com/",
+      "category": "Veri Merkezleri",
+      "source": "https://www.ticarigm360.com/",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBoaENkdkRzbWJUSWV6ak92eUZCMENWcGFFS21ZM2ZlUkVibUVreVZ2dUdOcEZKMjlkcC1yd0tDM01YWjcyS0d0cjNhMUQwaThxdy1mTGNwVkcwVFVmUllHeHJXeERzVlp3b1JfWHBrbGRtb3dfb2hCN1hDQzg?oc=5",
+      "published": "2026-12-29T14:18:08+00:00",
+      "summary": "Küresel Sermayenin 2027 Rotası Belli Oluyor!    https://www.ticarigm360.com/",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "7ed907883f61f7d8",
+      "title": "Veri merkezi, temiz üretim: MEYINPARK Hung Yen'e yatırım çekmek için iki yön. - Vietnam.vn",
+      "category": "Veri Merkezleri",
+      "source": "Vietnam.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVkdIcTdEUFRMVXNGWGxKcjFPMEd4V1VnTGl0eEtwa0Jsd3gyNWk4NDNwUlgwdmwzOGFybS1ycERjdlhObkwxSTROWlF6ZnRoTTUwMFgwTlBkWVJNbC12WHRtUXlYUDVhc3ItTXc5ZnVqV2gxWmhpV2o4Umw1R0FSRFJSVlBhWWR4bmVHWk5FMkxid05UMDVwQW03SGVldVBBZll5aUFaaVI?oc=5",
+      "published": "2026-12-29T04:35:26+00:00",
+      "summary": "Veri merkezi, temiz üretim: MEYINPARK Hung Yen'e yatırım çekmek için iki yön.    Vietnam.vn",
+      "products": [
+        {
+          "name": "Veri merkezi çözümleri",
+          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
+        }
+      ],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "ac2700c900b373a7",
+      "title": "Resmi Gazete 29 Aralık 2026 Salı kararları yayımlandı! Resmi Gazete kararları nelerdir? - Habertürk",
+      "category": "Mevzuat",
+      "source": "Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc2JkX0tkWllqdXNWWnV2ZVNqNFJsUDVlaVg4UW5zQXdZSnZSN3Q3eENUMjA1T1JxZjE2anpPbUtZS2Z5YTRsVXdyVXRCSEs2M0N4WjIxTDlCSlljTDlTOTV1UW5lNlZtU0RUQVp0SFJqcXZhcldlYlBvZXpkQ19NR3VvNENVRmV2NDBoU2lBME11bTQ3dmQ1ZFpIR3ExZXhKajFOQ280MmE1a00?oc=5",
+      "published": "2026-12-28T22:44:44+00:00",
+      "summary": "Resmi Gazete 29 Aralık 2026 Salı kararları yayımlandı! Resmi Gazete kararları nelerdir?    Habertürk",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
     {
       "id": "f51b6fe42cc1b814",
       "title": "Resmi Gazete'de yayımlandı: İcra ihalelerinde kurallar değişti haberi - Finans Gündem",
@@ -155,6 +321,30 @@
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNjAxS19qNTlsXy1Lbjh3X0xJR1NQenJlSnFwSE9ST2szbEo5UDNieVc4RGpZb3lfZ2ZidGZHRjQ5WFpVTW8xVGxPOUM2LXF6eHBsSFpHS1JiUldUSkY4ZURzeTFHTWZwams5enFtcTlDdFNQVERuZzBfbGJWb0NwYkFyb0N4Zl9LejhXR1Ewcmo3clg0MThGRg?oc=5",
       "published": "2026-12-27T08:31:00+00:00",
       "summary": "Biga ve Çanakkale OSB’nin 2027 elektrik dağıtım tarifesi belli oldu    Medya Lokum",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "5479b21835c4a5ed",
+      "title": "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak - Anadolu Ajansı",
+      "category": "Enerji",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPSmVZZWxTc1doS3lWOWFoc1J3Wk1MaG9lUHFGUUZjZ0RnUU0zX3ZrU0U2dlpBTkFIWDYtVXJwZ2MtaHRiM054VDlmZzZnUnpaeU5rQjc5X2ZHSHhCMFp6aUpsZVJjRlFlU2tMM25JSm0zZkVjRlY0eDFqTlgtUHhTQXpLaGExdFBxYlREaEtHa3hqOHV6NUh6ejlqcnJrUk1GT0htQ2JqSmxxNUtmSUFOU0pqWFZLeWRraVBDWnpJT3VLZi1sRHdSaWU3T3ktOTlaOXlQdW5tQ05xUHdjb1RnTE4zN2gtQlZ3eGtvdXdlYnpEaW5MQ01fNjREaDR2TDlrbE5qMDlBcEtZSjdfTDkwMWp2TDY?oc=5",
+      "published": "2026-12-27T08:00:00+00:00",
+      "summary": "Elektrikte serbest tüketici limiti 2027'de 300 kilovatsaat olacak    Anadolu Ajansı",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "140192ffbcfbcedb",
+      "title": "EPDK açıkladı: Elektrik piyasasında 2027 lisans bedelleri belli oldu - BirGün Gazetesi",
+      "category": "Enerji",
+      "source": "BirGün Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSkZkMzRvV1FlY0lWYVZPMVZ3RWFGYm54enY2WkxjbHVCb2JPR2FkTjIyQV93cGNsQVg2bUtPN2pWMHZKWE1fek1FM2VjaTBWRDJFR0Q5MU1Ld2FJeXZ3S3N4eFY5Zm5GV2RTZV9FV09lRi1mRURRMUlLb1k1RHRXOUZrTUtVby1UcFc2OUkwMDB2SzBpaXYyanU5T1l3VHM0NVpEYndn?oc=5",
+      "published": "2026-12-27T06:07:00+00:00",
+      "summary": "EPDK açıkladı: Elektrik piyasasında 2027 lisans bedelleri belli oldu    BirGün Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -424,6 +614,18 @@
       "verified": false
     },
     {
+      "id": "f070fde34ec67703",
+      "title": "Japonya Bakanlar Kurulu, Yapay Zekâ ve Çiplere Yönelik Beş Yıllık Yatırım Planını Onayladı - Unite.AI",
+      "category": "Veri Merkezleri",
+      "source": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYl91OHQwS0RqeFpJOUliVWh1YzBqVlNBUWNJTkxCc0dwVG12dHBQc0NjX204RkgyOVdQV2ZyRThZaXNGdVpoTm5GY3dRdURCcEQteGpFRm1LMWRfLXRZZ05tWm84d3RXMjRKQkJEQkd2UzFiWUJhV01XakdkQlRYb1JtcHZJT1dySXR1dkZjMA?oc=5",
+      "published": "2026-12-25T08:02:05+00:00",
+      "summary": "Japonya Bakanlar Kurulu, Yapay Zekâ ve Çiplere Yönelik Beş Yıllık Yatırım Planını Onayladı    Unite.AI",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "99740cdf0133fb51",
       "title": "Sertaç Ekeke foreks.com için yazdı: Sermayenin yeni yönü ve Türkiye'nin fırsat penceresi - Foreks.com",
       "category": "Veri Merkezleri",
@@ -542,6 +744,18 @@
       "verified": false
     },
     {
+      "id": "773d27325e010d09",
+      "title": "Ölçü aletleri ve sayaçlarda 2027 muayene ücretleri belli oldu - Yorumla.Net",
+      "category": "Enerji",
+      "source": "Yorumla.Net",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVGE1LUEtcW9WcHVZM1hzRnViVk1TV0k4VGluQm5pWl93LUY5bDk0bWE2X2VDbUFmajJhSE9XUndVa0gxWWM0aXJVY1JYRUJSUW9ackZyN0hoTmJqVFBnYUZkMENHMkg0Z29VS01CbWJZSHlRQU5pMXhXNlpudElHOFRLWHZFcUVJR1UzcmFCMlV0V1cybi1Sa3Z0VS1uUGpyejhxa05nVXpIQQ?oc=5",
+      "published": "2026-12-24T10:16:24+00:00",
+      "summary": "Ölçü aletleri ve sayaçlarda 2027 muayene ücretleri belli oldu    Yorumla.Net",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
       "id": "f04c364f81cbb97c",
       "title": "Hazine ve Maliye Bakanlığında üst düzey görev değişiklikleri - EKOTÜRK",
       "category": "Mevzuat",
@@ -609,6 +823,18 @@
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWFN2bHFPVENGVUxhVXliazVLNWxvNUN3ZmR3RGtCUC1QdWRXbVVTSDNWRzlJWGxuZUZjYWM5cjEzaEllYVN6U2h2V3dZWkxoak11cUxEb3ZtNnhiMmhVTXR1NlBBYU5NTFp3ZW1FV280eGI0UmdVWkh5MnlVcUZ4UnRoam9BaDhWekhsYlZfVXE3b3hSQk5YX0I2aEMxb2VPc1AwZnQ1akFPeWJ3RFlfZmx6c3ZhcmQtVUdsR3l2alFkb29mV1FR0gHKAUFVX3lxTE9jeVJpWDNkQWVkVnR2ZThKeHktcDhaODhaT1lfcjdIbnE4cXE4U3R1TXY5dzlUYnctTFl3NWx1OXR2bGk2X2VjdUswZzA3ejZnVld6Vk1kQ3BzQjFoaUk2U0d2N1U0OVFrQllmTEg4MXF2MkdISHV1MndsVzJ1WHFoQ2lSRjBhZ0laS0h1d3EzdjJCSEgzVmZWUWN3NHVqTzZoQ0tsZ201RlptYnpsMkFlSGFtT2w3dHlhdGtTMDQ5UGItdWxZOXZTMXc?oc=5",
       "published": "2026-12-24T08:11:19+00:00",
       "summary": "Konutlarda tadilat kuralları değişti! Cam balkon ve pergola yaptıracaklar dikkat    Haber 7",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "15cb1be34ea3045b",
+      "title": "Elektrik sayaçlarında 10 yıl kuralı - Habertürk",
+      "category": "Mevzuat",
+      "source": "Habertürk",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMV80V0I2TC1oU1paaEt2cHBaYU9RSm84b2QtVVVLeGNCWTEtMEZkdUVFYlFhTzVzakxvTkVFVVpNR1FPTlljT1ZCUkdrdDMwRk9fWkd2dEtfbERDbWxYNHZ3cThlVFhlU09KS1pYVFZCTjRKQnQ3dUJvT3VJdUl3UklOMA?oc=5",
+      "published": "2026-12-24T08:02:39+00:00",
+      "summary": "Elektrik sayaçlarında 10 yıl kuralı    Habertürk",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -782,6 +1008,18 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUFhWVWlCUG5YeFN4YUx2OHZtSTJwUGlCcXhxUG0zWW82RS1TWk1GQUExYU1WN1lXVHJMOXV4c3BPOU0walZWelc4LTV5VG94clRnbFBwQU96OEpkZjRld0xXOUhGVllPTUhmZDJENXIteXdLcFI0bTlDcDN6R1AyU0VLbVZFdUZ5S1pXY2YyQTQxZFlzVWFjem1n?oc=5",
       "published": "2026-12-23T21:26:19+00:00",
       "summary": "Planlı Alanlar İmar Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik    Alomaliye",
+      "products": [],
+      "status": "Sektörel haber / otomatik kayıt",
+      "verified": false
+    },
+    {
+      "id": "cf59b5ed5fe357d8",
+      "title": "Elektrik, su ve gaz sayaçlarında 2027 dönemi: Değişim süresi ve yeni ücret tarifesi belli oldu - Kocaeli Gazetesi",
+      "category": "Enerji",
+      "source": "Kocaeli Gazetesi",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOY2c0cW5JTjh2LUplaUowa3VlQU5sNDN5aEFCeElFM1Y1Vjhsd3Qya09YUy1OMEU1NWdmWDQyTDktY0F1YVRWRWwtOGtVRkZGZThfQTlySHg1RWpoXy0wdVlUWUUxSVBTbF9iVk1qMVNtMXQ4TnRQX09aVHEwX1dLUlpXQ2pwRVVBUlpjQ2JLby1mVlhYUUlkaE1mcER6VG81NmJZWXdtbmxlcXEyWUhYd3dqbndTZG5lVk85WXdqZGo0VmgtaGpGeWJKX0pBakpJYVpzNWlWbDRnZ9IB3wFBVV95cUxPWmpsVzhRN2dKUU5vWmZrV1M0ODdkUDVxRm5ISm1yOFpIVndmVXF1MjJBclNEUkQzc2x4MkJYTVdWZEc0aVpYQ1RzTXJhYlhRWnFyU3JMcE9KX1VYMGJ4NHdDTThqa1BrVHVjVG9Rb2pNNWJUOEJNcVFPeGxzTWJ3cnFXeklicFhMaHpvVHl6N0JnRjRPUFZKUDJQTi0xYm5zcmlwamJGa2VxSmhlSmp6eHE4c3ZtRjl3UG1DOXhMM0VfWDluTldfTjdUOUNneS00QWd6cDBwaFREMURKZmdr?oc=5",
+      "published": "2026-12-23T21:10:00+00:00",
+      "summary": "Elektrik, su ve gaz sayaçlarında 2027 dönemi: Değişim süresi ve yeni ücret tarifesi belli oldu    Kocaeli Gazetesi",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
@@ -4196,244 +4434,6 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNGZPbC1Cc1NwYjZXOE1LSjk0cy1BVkpMYm0wdndMMTZrYVZXTTJTWjN3SXhhOF9fbVBYSjBiN0VLNnY5ZVhjUk5rNlpoZUdySDVaSkl1UHI3bWcxbkpTeUVlXzJWSUQ3SjJnN0JYY2tDSzV2VG1odmsxOHhUV3Z1eURfejFMTjExM3hYbXRRSDlod181ZXdEZFM4bUJqRGt4LTgtb0JZdHctWVpscXhycHJB?oc=5",
       "published": "2026-11-27T07:15:00+00:00",
       "summary": "Resmi Gazete'de yayımlandı: LPG'li araçlar AVM otoparklarına bu şartlarla girebilecek    Yayla Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "1f499ce243acb01f",
-      "title": "Otoparklardaki şarj istasyonlarının tümü değişecek. 2 yıl süre verildi - NTV Haber",
-      "category": "Mevzuat",
-      "source": "NTV Haber",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOR2ExMnZPNGdjWENxOS1lc1EwUGRoelNWTnh2RjBVdDlLajNDMVEtdGNxc1F5dW1GTUZWM3dublZ4WVFsY29DQ1h1TWFBaWFrMnN4RjJCTEZndHJmSTY4NFlEYWo4OFowOEtmdFgwNkFWQlVISVdTUUxSOTFGd0djQmIwRzRSTUxLT3ZvQnJVU09DVlJxTV93T2J2YTBVRHpRNnc0S0lXbE1uX3lL0gGyAUFVX3lxTE1WeE5hRWRZbEVRdUc3M0ZoQ2RLOEd0VEtpYWh2YXRKOGg3aVZCSmZ3YWxWZ0xWaEZpdmJQTVVFNVd1LTJWYWV1U3ppWWYweWNmNGl3dFN5S1BVb2swSWxaaWpSNEVXSmtSOUM0MC1qZEpaMm9MQlI3UGdpd09MMHVadHBPUGRVYUYzOW9mU3B6UVFFUEktQUhwN2FFRjJQTGVRM1AxakR0emFWZDg3TVVPMmc?oc=5",
-      "published": "2026-11-27T06:45:51+00:00",
-      "summary": "Otoparklardaki şarj istasyonlarının tümü değişecek. 2 yıl süre verildi    NTV Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4b664e7e9767163c",
-      "title": "LPG'li araç sahipleri dikkat! AVM otoparklarına girişte yeni dönem: 6 şart açıklandı - Uzmanpara",
-      "category": "Mevzuat",
-      "source": "Uzmanpara",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPeWZ5SldQdm5nUnYwNEFrX2hWdTJReGVHMExTOVo3Q2FFVDlHQzFzMmM3NGU0VWp4cHNyY0t0TzhWRkt5ZU1IQ1p0aERIa3FVUG5BTjZCTGhEcUQwOHNCeDBSSUJTOHZ4cmxKSHpPZHA2OHp5NGdkXzBlbDZTNjFFcWJiU3E1V0hpUGdBcEQ2SXVUNXJZNDU4aGRzNUIzWjlaN0ttYzVOZDc3T1F4VXlUSkRYWkxCZVJWWHJJUGxpaTRVTlRNZHBmMzUtd0pNZw?oc=5",
-      "published": "2026-11-27T06:41:00+00:00",
-      "summary": "LPG'li araç sahipleri dikkat! AVM otoparklarına girişte yeni dönem: 6 şart açıklandı    Uzmanpara",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "ee45e1ae12f7e4ab",
-      "title": "LPG'li araç sahipleri dikkat, Resmi Gazete'de yayımlandı: AVM otoparklarına 6 kritik şart geldi - OGÜN Haber",
-      "category": "Mevzuat",
-      "source": "OGÜN Haber",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZVNDc3drYlJrdGFxVWZZeG1WVUhFXzZfU3pFdUxVeVNYM3QxNWJCdXR4S3BxSjl2Z0dpaDdYeFhyeURQY2x6V0VldV9FVU9BaDFMaVV0NWFLeFdNRHZmNGRhQ2ZMaDIzXzZteWJ5b01wX19HQ3R6OWh2WndMNlZHTjE5TnlvTVBKRlFGLUFOTzZNdzJwWEZMX2g4LWRvVFpCRlRkbkZmNkthb2FJTktKNmdCbW1DUUNUOWxxR1VKWkhWSlk0Vm5LMU9SaHRQTHpfNHN3?oc=5",
-      "published": "2026-11-27T06:13:27+00:00",
-      "summary": "LPG'li araç sahipleri dikkat, Resmi Gazete'de yayımlandı: AVM otoparklarına 6 kritik şart geldi    OGÜN Haber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "f5f41de87399a906",
-      "title": "LPG'li Araçların AVM Otoparklarına Girişi İçin Aranan Şartlar Yeni Yönetmelikte Yer Aldı - Onedio",
-      "category": "Mevzuat",
-      "source": "Onedio",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS1M1cFFqbGlsejI3eFFveUR2V0RMcGVFUE9qSlU0NHRTNmNlRGI2WlFIMEI1TmZSbFlibDFYSlJwR0RTREJjU0tqb3ZTbkxoU1M1T1BvUFNSMklKSXQ2ZWNZb1NUSVJMV0FnMEppUy1qODRNbHRheVdpbFpXMF8zVUo2c3BzYmxXYmpNaHNUNWVNdk5kNnV3TEc5MEI3VzMxSENNR3RlcktXSDRxX25OWTVCbUdaNDJRbEt3MFBB?oc=5",
-      "published": "2026-11-27T05:47:40+00:00",
-      "summary": "LPG'li Araçların AVM Otoparklarına Girişi İçin Aranan Şartlar Yeni Yönetmelikte Yer Aldı    Onedio",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "babc2361b1027468",
-      "title": "LPG'li araç sahipleri dikkat, AVM otoparklarına giriş için şartlar açıklandı - Doğruhaber",
-      "category": "Mevzuat",
-      "source": "Doğruhaber",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVXlKR3RPOFBLQVJKSXp0M2dQcl9RdHl2clRLQmdoZnFOUDJrdFdsdkdOdmNBSTNzRnZyV2xIQjNmZzI5R1RtenJqblNrS3pSR1pYekQ0VW1jeTBMOXlZdlVwMFdrSGhXbzBDakV4Ym1XNER4bktSeEpKNFRjY1M0Z25ETlVyX1NOdmtLTDJ1UXhKR0d0Rzk2THkxSmh0eldDZ2c?oc=5",
-      "published": "2026-11-27T05:46:00+00:00",
-      "summary": "LPG'li araç sahipleri dikkat, AVM otoparklarına giriş için şartlar açıklandı    Doğruhaber",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "23847df59a181c5b",
-      "title": "LPG'li araç sahipleri dikkat! Şartlar açıklandı! Milyonlarca kişiyi ilgilendiren düzenleme - Haber 7",
-      "category": "Mevzuat",
-      "source": "Haber 7",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQb05rU1B3T0dmdVNta3IzU2VES0l2ZVZ5dGowQWhBOHlYU1lxa1lvVXdwQVNaa2VrR21aV2d2c1N4WEtWQllIVVNsRG1OUUFOTldQNTVCb09NQk5YS1NnREdnanMweG9pYkRvZXBhZk5JRFRuVE92bncwR0NUc0FueGUxVFAyZGhSUTUyeUh3TDVMdHhIUEhlSGVCdVJ0SENqRjY1N2plbDROQ3VuUE10RnZFblVWRHV5MTR3elZIN25fVkJKNFRzV1ZFZTBqZw?oc=5",
-      "published": "2026-11-27T05:37:00+00:00",
-      "summary": "LPG'li araç sahipleri dikkat! Şartlar açıklandı! Milyonlarca kişiyi ilgilendiren düzenleme    Haber 7",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "8c87ef69753a8342",
-      "title": "AVM otoparkına LPG'li araçlar girebilecek: İşte şartlar... - Sözcü Gazetesi",
-      "category": "Mevzuat",
-      "source": "Sözcü Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNc2w3dnF6SWVzWVl3TG5HQ3NEcW1ITlluV0hTYmxIaXZjb3hETENhcWJBTnhCM2xFYUZlRDVBS2E2Qm15dlRoc0phTmJyX3dmX1A3eVdJeTZ6MXRFdl8yS2JScjB5YjVLZlJkZVpZZVJ0clFZNjM0RkZ6VzF2WlFDOURqbUxnd1dqZHVvVHItci12TjNMZ2c?oc=5",
-      "published": "2026-11-27T05:26:00+00:00",
-      "summary": "AVM otoparkına LPG'li araçlar girebilecek: İşte şartlar...    Sözcü Gazetesi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "c2ca1fd6e8a42bcd",
-      "title": "AVM otoparklarında yeni dönem - AVMDergi",
-      "category": "Mevzuat",
-      "source": "AVMDergi",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15Rk9DM25GWE16UVNMNVFYbWlGdlluMnZ6c2NueUNreTFkdlpxUExUR0tHWW5uYkRELWdObUxJcWRmaGF2d1EzT0ZIRndxYVVGSmpoN1NpNEE0RDZOTG1JaGIzOTVqd3pF?oc=5",
-      "published": "2026-11-27T04:06:23+00:00",
-      "summary": "AVM otoparklarında yeni dönem    AVMDergi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "e7fe3fd79dd32bdf",
-      "title": "Yangın yönetmeliği değişti: Konut, otopark ve iş yerlerine yeni kurallar - BirGün Gazetesi",
-      "category": "Mevzuat",
-      "source": "BirGün Gazetesi",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYzhKaG1DMXpCb1RGOFdaNWVyb2djMkNHV2hScGFYZ0UtVklMRXBPdkxWWnV2bHF1N3VpMEt4cjJxOXRmYVpnX3RKYUxmWkswOUtlanAyaWpQaURLLVJlWlJMYjlkR0U4TnpfdnFXMXd3VkdEVUM3RUFnSTRSNm9PRlhvUDBiRFIxWkFpaVhQMW5TUFM5TF93UjlBY2NlamJIaUY5M0F3VXFZQQ?oc=5",
-      "published": "2026-11-27T00:38:00+00:00",
-      "summary": "Yangın yönetmeliği değişti: Konut, otopark ve iş yerlerine yeni kurallar    BirGün Gazetesi",
-      "products": [
-        {
-          "name": "AFDD / DX³ Stop Arc",
-          "action": "Elektriksel yangın güvenliği üzerine teknik eğitim hazırlanması değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "a41a020d032bd6a2",
-      "title": "Sinan TAVUKCU - Mekke Savunma İttifakı: ABD ve Çin Arasında Üçüncü Bir Jeoekonomik Güç Merkezi Mümkün mü? - Stratejik Düşünce Enstitüsü",
-      "category": "Veri Merkezleri",
-      "source": "Stratejik Düşünce Enstitüsü",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPV0RNUmF3ZHI4UVNoSlJkZ2o3Z2lnUldPbnUtRzVUVFFUbDdtUEZPbE5zd1FiMkttTGJTckNuZFFnN2xTZ1RFcFV0YXJkVTN3MHlrUDNSeGZZSjJ0d1V4SGJBeXh0dEo1dkwzRmViRy05TWhSaFRxOHh1d3RPZTdaeXloZEJvZnBCTDJLZy1UWTVSLVJ0TkRScmtROTdSVXlrMjZHd1lwbTV3ZEJBYVQwdVJYS3gwRlFLbTRMc29BSDVCalJjalBmN1pUeWpWVnY1X2t0UWVQWGNsWFhzWDZLTFpR?oc=5",
-      "published": "2026-11-26T17:00:05+00:00",
-      "summary": "Sinan TAVUKCU - Mekke Savunma İttifakı: ABD ve Çin Arasında Üçüncü Bir Jeoekonomik Güç Merkezi Mümkün mü?    Stratejik Düşünce Enstitüsü",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "306af09149142a39",
-      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
-      "category": "Veri Merkezleri",
-      "source": "Yatırımlar Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZWhSVzNiVTVoQlFjR21TUW9ydmdZcFZTWDFwZGwxcTB2LXQ2VHNnRHUzU2lrQ21yYkNhU0UwZmxBMThBMlhaczVDR2sxN3JuRVE4Tl9TWDVZWEFRMU9IdXFzLTlGdjN1X3R0aWZIZC05Q04tNzgxZDgzNkpLSTAxcDZfamJhbE81b3JGSE5MbWdTRVNObzBBZkxsMkdyWWlPNnJHWVhNZlRqUFhvZlEwb1VDMA?oc=5",
-      "published": "2026-11-26T13:25:13+00:00",
-      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "4c736ca64ac075db",
-      "title": "Nexent Capital, Kuantum Çağına Hazır Yapay Zekâ ve Enerji Varlıkları İçin Fon Başlattı - Unite.AI",
-      "category": "Veri Merkezleri",
-      "source": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUVl1QUZQRjk0YWxSeUJmY29tUmZvRTFycFZITjZ3M1lWYm9oTDJMakN2WlV0N3U0aGpvTW41MTczTTA3N1ZRQjl3VmlSYmIzcDBOVmhpb0g1dGhVeFpVZ3h3alpNbTEzMHBRU1N6d0draV9wUTg1LWpmTG1wWUc1WDNKX3BWbjNJMzBkNEpuV2JBdHhpLVNN?oc=5",
-      "published": "2026-11-25T14:41:04+00:00",
-      "summary": "Nexent Capital, Kuantum Çağına Hazır Yapay Zekâ ve Enerji Varlıkları İçin Fon Başlattı    Unite.AI",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "57e1649f1fe14fb1",
-      "title": "Kazakistan'ın Alatau projesi: robotlar, hava taksiler ve dijital yatırımlar için şehir - Euronews.com",
-      "category": "Veri Merkezleri",
-      "source": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNei1aVWdWcEtWRUxKcDNrdE1uY090TDY4YTN6VUNrN192QmNTM1Zwd01zc1N3Nk01b2FPdUdKVVVmaVhDX0dsUlY3V0RmQWoyTzB0Mi0yWlFUV0duZ04zYVFXNEZQOHlQQlNzY3FmcDdZamhxQ1NUNFlyVkQ0b1huQWthOXpqRzFKTHRwNEtFWjM1VFVWeURLdWFxeVRsYlFTZk5YS3dhTjRRcHZldG1fZWlNWkFUVlNUMUE?oc=5",
-      "published": "2026-11-25T14:00:12+00:00",
-      "summary": "Kazakistan'ın Alatau projesi: robotlar, hava taksiler ve dijital yatırımlar için şehir    Euronews.com",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "1d197c9e99952134",
-      "title": "B.Grimm ve NTT, Tayland’da 400 MW’lık yapay zekâ veri merkezi fırsatını değerlendirmek için çalışıyor - Unite.AI",
-      "category": "Veri Merkezleri",
-      "source": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdTFPNjVQYzEzaEhURnJBLWhYaWlEdkhYY1FZZm9WWjQyOFRqNWVEVk5VeXRsTlRsQjhlN2xhcnRBV2VJMklIWHdhSVZMb0JLMkNyNk5mWDNod09kbS1TOEdqdTlqYUVhc2xpbkdxdmVlQW1WR1UzcEFyamdnMnFhanYwUzgzUnpoVW8yNnp0R3JxdldXUWhneg?oc=5",
-      "published": "2026-11-24T12:21:03+00:00",
-      "summary": "B.Grimm ve NTT, Tayland’da 400 MW’lık yapay zekâ veri merkezi fırsatını değerlendirmek için çalışıyor    Unite.AI",
-      "products": [
-        {
-          "name": "Veri merkezi çözümleri",
-          "action": "Veri merkezi altyapı çözümleri için hedef kitle bilgilendirmesi değerlendirilebilir."
-        }
-      ],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "ab39e28d2b46ebd8",
-      "title": "Yapay zeka altyapısı alanında faaliyet gösteren Marlowe, 277 milyon dolar yatırım aldı - Webrazzi",
-      "category": "Veri Merkezleri",
-      "source": "Webrazzi",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWkp4Sktzalo2VlFqa0lnc0Y4UnA0dHVjeUxNa0pXeENTS0JJcTBvb0t3a01tYVFsSF9qN294bDVETzRIQk55akIteGVJUktqTlVHcmpEbVBWRm5uTkNYbzRkYmFrOVZMbTVQX3kyY2QwbkVMMTZ6VmxkX05pZHRoZnh5QWpObE5fUUlKdFRfblliamNta25panItYklmWlhwU1dPVHVfazJIZHA5bFE1NkJoVGo3a2d4ekE?oc=5",
-      "published": "2026-11-24T11:04:30+00:00",
-      "summary": "Yapay zeka altyapısı alanında faaliyet gösteren Marlowe, 277 milyon dolar yatırım aldı    Webrazzi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "400c651eb34f23e3",
-      "title": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi",
-      "category": "Veri Merkezleri",
-      "source": "Yatırımlar Dergisi",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQTA4bzhSdjRXV2I2R1U0NUJ0TEp4LU14ajZBelAtcnVIQXFldnM5cWlDb3pkX2hUUnRxVExxUGNkRFItUlFoYl8yTUIzdmx3VDRwampicUFHZ2JXTm5GNl91Qlh3Y3Vmd1dLUlJESl9XY05iVDRYdmF2dEdNd2xFa3ZvV3k1aHF0TlVGVVR3UUotc3VJaGdqZ2VDR3E?oc=5",
-      "published": "2026-11-24T07:51:21+00:00",
-      "summary": "İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni    Yatırımlar Dergisi",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "e60b857a9a9b766c",
-      "title": "Resmî Gazete'de yayımlandı! 2026 yılı yeniden değerleme oranı belli oldu: İşte yeni oran - Genç Gazete",
-      "category": "Mevzuat",
-      "source": "Genç Gazete",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSXR5ak1pNmFxRVRHcUI5NFNUc3U4ZWVQeXFlQm5heUxSZnpMMmhWajg5NjFiTjV0UVAyaUVCZmRxZEZSN3FleDlBdzQxRG8ySFhKWHRiS2V3ejNmX09sRExvcV9JOGhYVllqRkJPU0RUdTZpLWl6RDEwbjM3MkRnWG5qaE8yTkhvb1BoTE50VERlakVERWZLeVMwU0tZV2tOc1ZpY0JkbVNYSVdUb3hzVExn?oc=5",
-      "published": "2026-11-23T21:15:00+00:00",
-      "summary": "Resmî Gazete'de yayımlandı! 2026 yılı yeniden değerleme oranı belli oldu: İşte yeni oran    Genç Gazete",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "1a105195244ffac5",
-      "title": "Küresel yapay zeka ekosistemindeki yatırım dengeleri analizlerle ortaya konuluyor. Paylaşılan değerlendirmelerde Avrupa'nın yapay zeka yatırımlarında ABD'nin gerisinde kaldığı belirtiliyor. ABD merkezli şirketlerin teknoloji ve enerji altyapısına ayırdığı yüksek - Instagram",
-      "category": "Veri Merkezleri",
-      "source": "Instagram",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5CbzBpT0FDWHEtanEwX3Fhdk5wSzZHUFZqR0NDemtuMExKOUlaYjEtWXU4RHg4THNNejgyUXowekIwb2Ztcm9zYUNxakdvMDRldFE?oc=5",
-      "published": "2026-11-23T07:40:03+00:00",
-      "summary": "Küresel yapay zeka ekosistemindeki yatırım dengeleri analizlerle ortaya konuluyor. Paylaşılan değerlendirmelerde Avrupa'nın yapay zeka yatırımlarında ABD'nin gerisinde kaldığı belirtiliyor. ABD merkezli şirketlerin teknoloji ve enerji altyapısına ayırdığı yüksek    Instagram",
-      "products": [],
-      "status": "Sektörel haber / otomatik kayıt",
-      "verified": false
-    },
-    {
-      "id": "2d51554719d45056",
-      "title": "Ondokuz Mayıs Üniversitesi İşçi Alımı Yapacak! Fakülte İŞKUR üzerinden personel alacak! Samsun Personel alımı - Gazeteniz Olsun",
-      "category": "Mevzuat",
-      "source": "Gazeteniz Olsun",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYWdxb2JSZHVlOXRvWUNzVksxaG0zamxpMUZQQ0tnVTdNdjFDeUw1UFZoSXVpT3ZRZHFpb1cySENTb0F0bEs0dFhPYmdFNW1DWkE1bnZmc3YxdURDWXRMeDlRNklJOXQ2NDk3bEY1NTItM0JQRzVzdzNXYXRzTEF2WXBGT01Dc0RQa2JRWlRWZlNTVXl3V2lWVkVCY1I3S096MkJ5S1NMOXp0Mkdka0NseGg3VURBNTZCOFFnMElyX29XN21RUndHeFdOUkZqZFV5clJZOGxrRmJOZmwzS1E?oc=5",
-      "published": "2026-11-23T03:40:02+00:00",
-      "summary": "Ondokuz Mayıs Üniversitesi İşçi Alımı Yapacak! Fakülte İŞKUR üzerinden personel alacak! Samsun Personel alımı    Gazeteniz Olsun",
       "products": [],
       "status": "Sektörel haber / otomatik kayıt",
       "verified": false
